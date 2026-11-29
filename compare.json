@@ -422,27 +422,6 @@
    },
    "notes": "Dunelm own-brand; not sold elsewhere"
   },
-  "jl-le-creuset-oven-dish-set": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.5,
-     "count": 38,
-     "url": "https://www.johnlewis.com/le-creuset-stoneware-square-oven-dish-set-of-2/volcanic/p5025150"
-    }
-   ],
-   "checkedRetailers": [
-    "Harrods",
-    "Selfridges",
-    "Lakeland"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "kitchen"
-   },
-   "notes": "No UK retailer product page found for this exact set/colour outside John Lewis"
-  },
   "boots-boss-bottled-night-edt-100ml": {
    "offers": [
     {
@@ -1153,34 +1132,6 @@
    "blocked": [],
    "similar": {
     "category": "sport"
-   }
-  },
-  "very-cod-modern-warfare-4-ps5": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 47.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/playstation-5-pre-order-games/call-of-duty-modern-warfare-4-ps5/p/263098",
-     "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 48.99,
-     "url": "https://www.argos.co.uk/product/9673627",
-     "inStock": null,
-     "checked": "2026-11-29T06:35:00Z",
-     "note": "Reduced from £58.99 at Argos"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Smyths Toys",
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
    }
   },
   "boots-boss-bottled-edt-100ml": {

@@ -39,7 +39,7 @@
      "was": 30.0,
      "url": "https://www.argos.co.uk/product/9130263",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -219,7 +219,7 @@
      "was": 20.0,
      "url": "https://www.argos.co.uk/product/8560140",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     }
    ]
   },
@@ -252,7 +252,7 @@
      "was": 60.0,
      "url": "https://www.argos.co.uk/product/8513692",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     }
    ]
   },
@@ -295,7 +295,7 @@
      "was": 55.0,
      "url": "https://www.argos.co.uk/product/8788111",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     }
    ]
   },
@@ -316,7 +316,7 @@
      "was": 22.0,
      "url": "https://www.argos.co.uk/product/9231643",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     }
    ]
   },
@@ -554,7 +554,7 @@
      "was": 41.99,
      "url": "https://www.very.co.uk/nintendo-sports-resort-nintendo-switchnbsp2/1601289079.prd",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z",
+     "checked": "2026-11-29T12:30:00Z",
      "note": "Flash Deal, ends 1 Dec per Very's listing"
     }
    ]
@@ -600,7 +600,7 @@
      "was": 39.99,
      "url": "https://www.very.co.uk/nintendo-minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/1601289058.prd",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z",
+     "checked": "2026-11-29T12:30:00Z",
      "note": "Flash Deal, ends 1 Dec per Very's listing"
     }
    ]
@@ -638,7 +638,7 @@
      "was": 47.99,
      "url": "https://www.very.co.uk/playstation-legoreg-batmantrade-legacy-of-the-dark-knight-playstationreg5/1601175519.prd",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     }
    ]
   },
@@ -668,7 +668,7 @@
      "was": 47.99,
      "url": "https://www.argos.co.uk/product/9585076",
      "inStock": null,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z"
     },
     {
      "retailer": "Very",
@@ -821,11 +821,12 @@
     },
     {
      "retailer": "Very",
-     "price": 47.99,
-     "was": 59.99,
+     "price": 59.99,
+     "was": 0,
      "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
      "inStock": true,
-     "checked": "2026-11-29T06:35:00Z"
+     "checked": "2026-11-29T12:30:00Z",
+     "note": "Back to £59.99 at midday check"
     }
    ]
   },
