@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:30:00Z",
+ "updated": "2026-11-29T06:35:00Z",
  "deals": {
   "dunelm-rainbow-blanket-hoodie": {
    "offers": [],
@@ -136,7 +136,7 @@
      "price": 25.0,
      "url": "https://superdrug.com/p/592758",
      "inStock": false,
-     "checked": "2026-11-28T06:35:00Z",
+     "checked": "2026-11-29T06:35:00Z",
      "note": "No longer available online"
     }
    ],
@@ -157,14 +157,14 @@
      "price": 24.99,
      "url": "https://www.smythstoys.com/uk/p/255613",
      "inStock": null,
-     "checked": "2026-11-28T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     },
     {
      "retailer": "Argos",
      "price": 60.0,
      "url": "https://www.argos.co.uk/product/8177131",
      "inStock": null,
-     "checked": "2026-11-28T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -333,23 +333,6 @@
    },
    "notes": "Sports Direct result was its US storefront; Next result was a different (pullover) hoodie"
   },
-  "ms-glass-fluted-table-lamp": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "M&S",
-     "stars": 4.4,
-     "count": 5,
-     "url": "https://www.marksandspencer.com/glass-fluted-table-lamp/p/hbp60916251"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "home"
-   },
-   "notes": "M&S own-brand; not sold elsewhere"
-  },
   "jl-bosch-ergomixx-hand-blender": {
    "offers": [
     {
@@ -364,8 +347,7 @@
      "price": 34.99,
      "url": "https://www.argos.co.uk/product/8136921",
      "inStock": null,
-     "checked": "2026-11-28T06:35:00Z",
-     "note": "Argos shows was £69.99"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -628,7 +610,7 @@
      "source": "John Lewis",
      "stars": 4.0,
      "count": 20,
-     "url": "https://www.johnlewis.com/le-creuset-essentials-cast-iron-24cm-skinny-square-grill/satin-black/p4209508"
+     "url": "https://www.johnlewis.com/le-creuset-essentials-cast-iron-24cm-skinny-square-grill/p4209508"
     }
    ],
    "checkedRetailers": [
@@ -704,7 +686,7 @@
      "price": 24.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/marvels-spider-man-gaming/marvels-spider-man-2-ps5/p/229427",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -733,7 +715,7 @@
    "ratings": [
     {
      "source": "Sephora",
-     "stars": 4.12,
+     "stars": 4.1,
      "count": 595,
      "url": "https://www.sephora.co.uk/p/dior-addict-lip-glow-oil-6ml"
     }
@@ -777,7 +759,7 @@
      "price": 14.99,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/5-surprise-mini-brands/mini-brands-really-works-vinyl-series-1-playset-by-zuru/p/255865",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -817,16 +799,15 @@
      "price": 29.99,
      "url": "https://www.johnlewis.com/lego-batman-legacy-of-the-dark-knight-switch-2/p115001899",
      "inStock": false,
-     "checked": "2026-11-27T06:35:00Z",
-     "note": "Currently out of stock online"
+     "checked": "2026-11-29T06:35:00Z",
+     "note": "Out of stock online"
     },
     {
      "retailer": "Very",
      "price": 32.0,
      "url": "https://www.very.co.uk/nintendo-legoreg-batmantrade-legacy-of-the-dark-knight-nintendo-switch-2/1601175563.prd",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z",
-     "note": "Seen on Very's LEGO games listing (was £47)"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -850,15 +831,15 @@
      "retailer": "John Lewis",
      "price": 30.0,
      "url": "https://www.johnlewis.com/lego-batman-legacy-of-the-dark-knight-ps5/p114817098",
-     "inStock": true,
-     "checked": "2026-11-25T12:55:19Z"
+     "inStock": null,
+     "checked": "2026-11-29T06:35:00Z"
     },
     {
      "retailer": "Smyths Toys",
      "price": 29.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/lego-games/lego-batman-legacy-of-the-dark-knight/lego-batman-legacy-of-the-dark-knight-standard-edition-ps5/p/256454",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [],
@@ -892,7 +873,7 @@
      "price": 29.99,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/clickeez/clickeez-clickable-bubble-pops-keyboard-mega-pack/p/259351",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -956,7 +937,7 @@
      "source": "Argos",
      "stars": 4.8,
      "count": 83,
-     "url": "https://www.argos.co.uk/product/4466341"
+     "url": "https://argos.co.uk/product/4466341"
     }
    ],
    "checkedRetailers": [
@@ -976,21 +957,21 @@
      "price": 41.49,
      "url": "https://www.argos.co.uk/product/8995973",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     },
     {
      "retailer": "Smyths Toys",
      "price": 41.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/nintendo-switch-2-pre-order-games/nintendo-switch-sports-resort-switch-2/p/263443",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     },
     {
      "retailer": "John Lewis",
      "price": 41.99,
      "url": "https://www.johnlewis.com/sports-resort-switch-2/p115500656",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [
@@ -1030,20 +1011,28 @@
      "price": 39.99,
      "url": "https://www.argos.co.uk/product/9914379",
      "inStock": null,
-     "checked": "2026-11-26T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
     },
     {
      "retailer": "Smyths Toys",
      "price": 37.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/nintendo-switch-2-pre-order-games/minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/p/263445",
      "inStock": null,
-     "checked": "2026-11-27T06:35:00Z"
+     "checked": "2026-11-29T06:35:00Z"
+    },
+    {
+     "retailer": "John Lewis",
+     "price": 37.99,
+     "url": "https://www.johnlewis.com/minecraft-dungeons-ii-deluxe-edition-switch-2/p115540807",
+     "inStock": null,
+     "checked": "2026-11-29T06:35:00Z"
     }
    ],
    "ratings": [],
    "checkedRetailers": [
     "Smyths Toys",
-    "Argos"
+    "Argos",
+    "John Lewis"
    ],
    "blocked": [],
    "similar": {
@@ -1162,6 +1151,65 @@
     "Nike"
    ],
    "blocked": [],
+   "similar": {
+    "category": "sport"
+   }
+  },
+  "very-cod-modern-warfare-4-ps5": {
+   "offers": [
+    {
+     "retailer": "Smyths Toys",
+     "price": 47.99,
+     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/playstation-5-pre-order-games/call-of-duty-modern-warfare-4-ps5/p/263098",
+     "inStock": null,
+     "checked": "2026-11-29T06:35:00Z"
+    },
+    {
+     "retailer": "Argos",
+     "price": 48.99,
+     "url": "https://www.argos.co.uk/product/9673627",
+     "inStock": null,
+     "checked": "2026-11-29T06:35:00Z",
+     "note": "Reduced from £58.99 at Argos"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Smyths Toys",
+    "Argos"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "gaming"
+   }
+  },
+  "boots-boss-bottled-edt-100ml": {
+   "offers": [
+    {
+     "retailer": "Superdrug",
+     "price": 91.0,
+     "url": "https://www.superdrug.com/p/622027",
+     "inStock": false,
+     "checked": "2026-11-29T06:35:00Z",
+     "note": "No longer available online"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Superdrug"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "nike-air-max-tl-2-5-mens-fz4110-002": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [
+    "JD Sports"
+   ],
    "similar": {
     "category": "sport"
    }
