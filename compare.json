@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:32:12Z",
+ "updated": "2026-11-30T12:59:21Z",
  "deals": {
   "dunelm-rainbow-blanket-hoodie": {
    "offers": [],
@@ -189,36 +189,6 @@
    "similar": {
     "category": "toys"
    }
-  },
-  "nike-club-fleece-kids-oversized-hoodie": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 34.39,
-     "url": "https://www.johnlewis.com/nike-kids-club-fleece-oversized-hoodie/black-white/p115651330",
-     "inStock": null,
-     "note": "Nike Kids' Club Fleece Oversized Hoodie, Black/White; Nike style code not shown on page",
-     "checked": "2026-11-23T12:00:00Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.9,
-     "count": 20,
-     "url": "https://www.nike.com/gb/t/sportswear-club-fleece-older-oversized-hoodie-4ncVZOpI"
-    }
-   ],
-   "checkedRetailers": [
-    "John Lewis",
-    "Next",
-    "JD Sports"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Nike page shows 4.9 stars from 20 reviews"
   },
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -843,48 +813,6 @@
     "category": "toys"
    }
   },
-  "very-switch-sports-resort-switch-2": {
-   "offers": [
-    {
-     "retailer": "Argos",
-     "price": 41.49,
-     "url": "https://www.argos.co.uk/product/8995973",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "Smyths Toys",
-     "price": 41.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/nintendo-switch-2-pre-order-games/nintendo-switch-sports-resort-switch-2/p/263443",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "John Lewis",
-     "price": 41.99,
-     "url": "https://www.johnlewis.com/sports-resort-switch-2/p115500656",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.7,
-     "count": 21,
-     "url": "https://www.argos.co.uk/product/8995973"
-    }
-   ],
-   "checkedRetailers": [
-    "Argos",
-    "Smyths Toys",
-    "John Lewis"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
-  },
   "footlocker-nike-air-max-phoenix-gs-black": {
    "offers": [],
    "ratings": [],
@@ -1005,19 +933,6 @@
      "stars": 4.5,
      "count": 66,
      "url": "https://www.nike.com/gb/t/air-max-nova-older-shoes-TjVvK4zh/FN4446-002"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "nike-vomero-5-younger-kids-im9465-001": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.8,
-     "count": 24,
-     "url": "https://www.nike.com/gb/t/vomero-5-younger-shoes-with-reflective-design-accents-zZ45liQM/IM9465-001"
     }
    ],
    "checkedRetailers": [],
