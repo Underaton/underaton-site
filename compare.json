@@ -23,60 +23,6 @@
    },
    "notes": "Very stocks other Liberty House tents (Jungle, Princess, Space) but no Arctic product page found"
   },
-  "ms-flat-head-rechargeable-lamp": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "M&S",
-     "stars": 4.6,
-     "count": 7,
-     "url": "https://www.marksandspencer.com/flat-head-small-rechargeable-table-lamp/p/hbp61231541"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "home"
-   },
-   "notes": "M&S own-brand; not sold elsewhere"
-  },
-  "jl-lancome-hypnose-mascara": {
-   "offers": [
-    {
-     "retailer": "Sephora",
-     "price": 31.0,
-     "url": "https://sephora.co.uk/p/Lancome-Hypnose-Custom-Wear-Mascara-62g",
-     "inStock": false,
-     "checked": "2026-11-25T06:32:51Z",
-     "note": "01 Black out of stock at £31; 02 Brown is £21.70"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Sephora",
-     "stars": 4.73,
-     "count": 1482,
-     "url": "https://sephora.co.uk/p/Lancome-Hypnose-Custom-Wear-Mascara-62g"
-    },
-    {
-     "source": "John Lewis",
-     "stars": 4.7,
-     "count": 3892,
-     "url": "https://www.johnlewis.com/lancome-hypnose-mascara/01-noir/p1093266"
-    }
-   ],
-   "checkedRetailers": [
-    "Sephora",
-    "Boots",
-    "LOOKFANTASTIC",
-    "Next"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   },
-   "notes": "Boots product page not found via search; LOOKFANTASTIC and Next only showed different Hypnose variants"
-  },
   "boots-davidoff-cool-water-edt-75ml": {
    "offers": [
     {
@@ -723,41 +669,6 @@
    "blocked": [],
    "similar": {
     "category": "beauty"
-   }
-  },
-  "very-cod-modern-warfare-4-ps5": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 59.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/playstation-5-pre-order-games/call-of-duty-modern-warfare-4-ps5/p/263098",
-     "inStock": null,
-     "checked": "2026-12-01T06:35:00Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 48.99,
-     "url": "https://www.argos.co.uk/product/9673627",
-     "inStock": null,
-     "checked": "2026-12-01T06:35:00Z",
-     "note": "Was £58.99 at Argos"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 5,
-     "count": 15,
-     "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "Smyths Toys",
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
    }
   },
   "very-lego-marvel-super-heroes-2-switch": {
