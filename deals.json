@@ -1,47 +1,6 @@
 {
- "updated": "2026-11-30T12:59:21Z",
+ "updated": "2026-12-01T06:35:00Z",
  "deals": [
-  {
-   "id": "dunelm-rainbow-blanket-hoodie",
-   "title": "Dunelm Printed Rainbow Fleece Oversized Blanket Hoodie",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/printed-rainbow-fleece-oversized-blanket-hoodie-1000203733",
-   "price": 8.0,
-   "was": 16.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-17T22:27:30Z",
-   "note": "Black Friday price, half price",
-   "category": "fashion",
-   "for": [
-    "her",
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
-   "id": "dunelm-sherpa-funnel-neck-top",
-   "title": "Dunelm Sherpa Oversized Funnel Neck Top",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/sherpa-oversized-funnel-neck-top-1000301664",
-   "price": 9.0,
-   "was": 18.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-17T22:27:30Z",
-   "note": "Black Friday price, half price",
-   "category": "fashion",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
   {
    "id": "very-lego-horizon-adventures-switch",
    "title": "LEGO Horizon Adventures, Nintendo Switch (PEGI 7)",
@@ -49,9 +8,9 @@
    "url": "https://www.very.co.uk/nintendo-lego-horizon-adventures-nbspnintendo-switchnbsp/1601221144.prd",
    "price": 9.99,
    "was": 34.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-27T06:35:00Z",
-   "note": "PEGI 7; save £25; Very Flash Deal, ends 01.12.26 per Very's listing",
+   "note": "PEGI 7; save £25; in stock on Very",
    "category": "gaming",
    "for": [
     "kids",
@@ -70,9 +29,9 @@
    "url": "https://www.dunelm.com/product/liberty-house-kids-arctic-play-tent-1000250223?defaultSkuId=30960923",
    "price": 12.0,
    "was": 24.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-22T06:30:23Z",
-   "note": "Black Friday price, half price",
+   "note": "Half price at Dunelm",
    "category": "toys",
    "for": [
     "kids"
@@ -90,9 +49,9 @@
    "url": "https://www.dunelm.com/product/liberty-house-toys-floor-rocker-1000292825?defaultSkuId=31057741",
    "price": 14.0,
    "was": 24.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-27T06:35:00Z",
-   "note": "Black Friday price; checked on Dunelm's Black Friday kids listing (27 Nov)",
+   "note": "Save £10 at Dunelm",
    "category": "toys",
    "for": [
     "kids"
@@ -110,9 +69,9 @@
    "url": "https://www.argos.co.uk/product/9231643",
    "price": 14.65,
    "was": 22.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-27T06:35:00Z",
-   "note": "Save 1/3; rated 4.5/5 on Argos; stock depends on postcode",
+   "note": "Save 1/3; stock depends on postcode",
    "category": "toys",
    "for": [
     "kids",
@@ -132,7 +91,7 @@
    "url": "https://www.argos.co.uk/product/8560140",
    "price": 15.0,
    "was": 20.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-23T17:57:59Z",
    "note": "DreamToys 2026 top toy; stock depends on postcode",
    "category": "toys",
@@ -146,34 +105,13 @@
    ]
   },
   {
-   "id": "nike-academy-older-kids-football-pants-hj3720-494",
-   "title": "Nike Academy Older Kids' Dri-FIT Football Pants, Blue Void",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/academy-older-kids-dri-fit-football-pants-An0qPaRV/HJ3720-494",
-   "price": 16.49,
-   "was": 32.99,
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); check your size",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ],
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-26T12:55:00Z",
-   "ends": "2026-12-01T08:00:00Z"
-  },
-  {
    "id": "ms-flat-head-rechargeable-lamp",
    "title": "M&S Flat Head Small Rechargeable Table Lamp",
    "retailer": "M&S",
    "url": "https://www.marksandspencer.com/flat-head-small-rechargeable-table-lamp/p/hbp61231541",
    "price": 17.5,
    "was": 25.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
    "note": "30% off selected lighting",
    "category": "home",
@@ -194,9 +132,9 @@
    "url": "https://www.dunelm.com/product/marvel-spider-man-cuddle-cushion-1000223522?defaultSkuId=30835594",
    "price": 17.6,
    "was": 22.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-25T06:32:51Z",
-   "note": "Black Friday price, 20% off; rated 4.8/5 on Dunelm",
+   "note": "20% off at Dunelm",
    "category": "home",
    "for": [
     "kids"
@@ -208,37 +146,15 @@
    ]
   },
   {
-   "id": "dunelm-cosy-cotton-electric-blanket-single",
-   "title": "Dunelm Cosy Cotton Electric Blanket, Single",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/cosy-cotton-electric-blanket-1000246448?defaultSkuId=30908927",
-   "price": 21.0,
-   "was": 42.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-21T12:55:36Z",
-   "note": "Black Friday price, half price",
-   "category": "home",
-   "for": [
-    "home",
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "housewarming",
-    "mothers-day"
-   ]
-  },
-  {
    "id": "jl-lancome-hypnose-mascara",
    "title": "Lancôme Hypnôse Custom-Wear Volume Mascara, 01 Noir",
    "retailer": "John Lewis",
    "url": "https://www.johnlewis.com/lancome-hypnose-mascara/01-noir/p1093266",
    "price": 20.15,
    "was": 31.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
-   "note": "35% off (John Lewis price match); rated 4.7/5 on John Lewis",
+   "note": "35% off (John Lewis price match); 01 Noir in stock",
    "category": "beauty",
    "for": [
     "her"
@@ -257,7 +173,7 @@
    "url": "https://www.argos.co.uk/product/9130263",
    "price": 22.5,
    "was": 30.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-23T17:57:59Z",
    "note": "DreamToys 2026 top toy; save 25%; stock depends on postcode",
    "category": "toys",
@@ -276,7 +192,7 @@
    "url": "https://boots.com/davidoff-cool-water-eau-de-toilette-spray-75ml-10012062",
    "price": 22.5,
    "was": 45.0,
-   "checked": "2026-11-30T06:32:12Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Half price; in stock",
    "category": "beauty",
@@ -292,33 +208,13 @@
    ]
   },
   {
-   "id": "adidas-sst-tracksuit-kids-kh0848",
-   "title": "adidas Originals SST Tracksuit Kids, Night Indigo",
-   "retailer": "adidas",
-   "url": "https://www.adidas.co.uk/sst-tracksuit/KH0848.html",
-   "price": 22.75,
-   "was": 35.0,
-   "note": "35% off; adidas page says this offer is valid until 30 Nov",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-23T12:55:42Z",
-   "ends": "2026-11-30T22:59:00Z"
-  },
-  {
    "id": "argos-magna-tiles-clear-32",
    "title": "Magna-Tiles Clear Colours 32 Piece Magnetic Set",
    "retailer": "Argos",
    "url": "https://www.argos.co.uk/product/4077792",
    "price": 23.0,
    "was": 35.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-20T06:30:00Z",
    "note": "Save 1/3; rated 4.8/5 on Argos; stock depends on postcode",
    "category": "toys",
@@ -337,7 +233,7 @@
    "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
    "price": 24.99,
    "was": 59.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-21T12:55:36Z",
    "note": "Save £35; in stock; Very Flash Deal, ends 01.12.26",
    "category": "toys",
@@ -350,97 +246,13 @@
    ]
   },
   {
-   "id": "sephora-dior-addict-lip-glow-oil",
-   "title": "DIOR Addict Lip Glow Oil 6ml",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/dior-addict-lip-glow-oil-6ml",
-   "price": 26.4,
-   "was": 33.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-25T06:32:51Z",
-   "note": "20% off; shades 097 Splash and 098 Lemon Glow, low stock; rated 4.1/5 on Sephora",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "mothers-day",
-    "thank-you"
-   ]
-  },
-  {
-   "id": "nike-academy-older-kids-tracksuit-hj3715-410",
-   "title": "Nike Academy Older Kids' Dri-FIT Football Tracksuit, Midnight Navy",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/academy-older-dri-fit-football-tracksuit-5ZQFpPJW/HJ3715-410",
-   "price": 27.49,
-   "was": 54.99,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-25T12:55:19Z",
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); check your size",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "ends": "2026-12-01T08:00:00Z"
-  },
-  {
-   "id": "nike-air-max-nova-older-kids-fn4446-002",
-   "title": "Nike Air Max Nova Older Kids' Shoes, Black/Cool Grey",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/air-max-nova-older-shoes-TjVvK4zh/FN4446-002",
-   "price": 27.49,
-   "was": 54.99,
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); sizes UK 13.5-6",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-26T12:55:00Z",
-   "ends": "2026-12-01T08:00:00Z"
-  },
-  {
-   "id": "adidas-essentials-fleece-3-stripes-fz-hoodie",
-   "title": "adidas Essentials Fleece 3-Stripes Full-Zip Hoodie, Black",
-   "retailer": "adidas",
-   "url": "https://www.adidas.co.uk/essentials-fleece-3-stripes-full-zip-hoodie/GK9051.html",
-   "price": 27.5,
-   "was": 55.0,
-   "ends": "2026-12-03T22:59:00Z",
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-20T12:56:14Z",
-   "note": "Half price in the adidas Black Friday sale",
-   "category": "sport",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day"
-   ]
-  },
-  {
    "id": "footlocker-nike-air-max-90-baby-black",
    "title": "Nike Air Max 90 Baby Shoes, Black",
    "retailer": "Foot Locker",
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
    "price": 28.0,
    "was": 59.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Price dropped from £59.99; baby sizes 1.5-9.5",
    "category": "sport",
@@ -459,7 +271,7 @@
    "url": "https://www.charlottetilbury.com/uk/product/pillow-talk-love-frequency-kit",
    "price": 28.5,
    "was": 38.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-20T12:56:14Z",
    "note": "Lip plumper + 10ml perfume; reduced from the kit's own £38 price",
    "category": "beauty",
@@ -476,35 +288,15 @@
    ]
   },
   {
-   "id": "ms-rechargeable-jute-table-lamp",
-   "title": "M&S Rechargeable Ceramic Base Jute Table Lamp",
-   "retailer": "M&S",
-   "url": "https://www.marksandspencer.com/rechargeable-ceramic-base-jute-table-lamp/p/hbp60916082",
-   "price": 29.5,
-   "was": 59.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-19T06:35:16Z",
-   "note": "Half price selected lighting",
-   "category": "home",
-   "for": [
-    "home"
-   ],
-   "occasions": [
-    "christmas",
-    "housewarming",
-    "thank-you"
-   ]
-  },
-  {
    "id": "very-lego-batman-legacy-dark-knight-ps5",
    "title": "LEGO Batman: Legacy of the Dark Knight, PS5 (PEGI 7)",
    "retailer": "Very",
    "url": "https://www.very.co.uk/playstation-legoreg-batmantrade-legacy-of-the-dark-knight-playstationreg5/1601175519.prd",
    "price": 30.99,
    "was": 47.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-25T12:55:19Z",
-   "note": "PEGI 7; save £17; in stock; Very Flash Deal, ends 01.12.26",
+   "note": "PEGI 7; save £17; in stock on Very",
    "category": "gaming",
    "for": [
     "kids",
@@ -522,7 +314,7 @@
    "url": "https://argos.co.uk/product/4466341",
    "price": 31.0,
    "was": 45.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-26T06:35:00Z",
    "note": "Save £14; rated 4.8/5 on Argos; stock depends on postcode",
    "category": "toys",
@@ -541,7 +333,7 @@
    "url": "https://www.argos.co.uk/product/9585076",
    "price": 31.99,
    "was": 47.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-25T12:55:19Z",
    "note": "PEGI 7; save £16; stock depends on postcode",
    "category": "gaming",
@@ -561,7 +353,7 @@
    "url": "https://www.argos.co.uk/product/8788111",
    "price": 33.0,
    "was": 55.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-23T17:57:59Z",
    "note": "DreamToys 2026 top toy; stock depends on postcode",
    "category": "toys",
@@ -580,7 +372,7 @@
    "url": "https://www.dunelm.com/product/kids-bluey-toy-storage-unit-1000266752?defaultSkuId=30994298",
    "price": 34.3,
    "was": 49.0,
-   "note": "Black Friday price, 30% off; click and collect only",
+   "note": "30% off at Dunelm",
    "category": "home",
    "for": [
     "kids",
@@ -590,7 +382,7 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-26T12:55:00Z"
   },
   {
@@ -600,9 +392,9 @@
    "url": "https://www.johnlewis.com/bosch-ms6ca4150g-ergomixx-800w-hand-blender-white/p4879244",
    "price": 34.99,
    "was": 69.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
-   "note": "Half price; same price at Argos; rated 4.7/5 on John Lewis",
+   "note": "Half price; same price at Argos; rated 4.7/5 on John Lewis (294 reviews)",
    "category": "kitchen",
    "for": [
     "home"
@@ -614,76 +406,15 @@
    ]
   },
   {
-   "id": "very-minecraft-dungeons-ii-deluxe-switch-2",
-   "title": "Minecraft Dungeons II: Deluxe Edition, Nintendo Switch 2 (PEGI 7)",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/nintendo-minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/1601289058.prd",
-   "price": 35.99,
-   "was": 39.99,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-26T06:35:00Z",
-   "note": "PEGI 7; save £4; Very Flash Deal, ends 01.12.26; same price at Argos",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "adidas-gazelle-bold-junior-jq7409",
-   "title": "adidas Gazelle Bold Junior Trainers, Beige/Semi Pink Spark",
-   "retailer": "adidas",
-   "url": "https://www.adidas.co.uk/gazelle-bold-shoes/JQ7409.html",
-   "price": 30.0,
-   "was": 60.0,
-   "ends": "2026-12-03T22:59:00Z",
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-21T12:55:36Z",
-   "note": "Half price in the adidas Black Friday sale; check your size",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "nike-academy-mens-tracksuit-hj3773-010",
-   "title": "Nike Academy Men's Dri-FIT Football Tracksuit, Black",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/academy-mens-dri-fit-football-tracksuit-tD1YyFpn/HJ3773-010",
-   "price": 37.49,
-   "was": 74.99,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-25T12:55:19Z",
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); check your size",
-   "category": "sport",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day"
-   ],
-   "ends": "2026-12-01T08:00:00Z"
-  },
-  {
    "id": "dunelm-2-tier-heated-airer",
    "title": "Dunelm 2 Tier Heated Airer",
    "retailer": "Dunelm",
    "url": "https://www.dunelm.com/product/2-tier-heated-airer-1000197362",
    "price": 37.5,
    "was": 75.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
-   "note": "Black Friday price, half price",
+   "note": "Half price at Dunelm",
    "category": "home",
    "for": [
     "home"
@@ -700,7 +431,7 @@
    "url": "https://www.argos.co.uk/product/7839793",
    "price": 40.0,
    "was": 60.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-20T06:30:00Z",
    "note": "Save 1/3; rated 4.9/5 on Argos; stock depends on postcode",
    "category": "toys",
@@ -719,7 +450,7 @@
    "url": "https://www.argos.co.uk/product/8513692",
    "price": 40.0,
    "was": 60.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-23T17:57:59Z",
    "note": "DreamToys 2026 top toy; stock depends on postcode",
    "category": "toys",
@@ -747,30 +478,8 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-23T12:55:42Z"
-  },
-  {
-   "id": "boots-boss-bottled-night-edt-100ml",
-   "title": "BOSS Bottled Night Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/hugo-boss-/hugo-boss-all/boss-bottled-night-eau-de-toilette-100ml-10105075",
-   "price": 45.5,
-   "was": 84.0,
-   "checked": "2026-11-30T06:32:12Z",
-   "added": "2026-11-22T06:30:23Z",
-   "note": "In stock; Black Friday fragrance offer",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ]
   },
   {
    "id": "boots-calvin-klein-defy-edp-100ml",
@@ -779,9 +488,9 @@
    "url": "https://boots.com/calvin-klein-defy-eau-de-parfum-for-men-100ml-10313419",
    "price": 49.0,
    "was": 79.0,
-   "checked": "2026-11-30T06:32:12Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-22T12:54:42Z",
-   "note": "In stock; save £30",
+   "note": "Save £30; in stock",
    "category": "beauty",
    "for": [
     "him"
@@ -792,26 +501,6 @@
     "anniversary",
     "valentines",
     "fathers-day"
-   ]
-  },
-  {
-   "id": "nike-air-jordan-1-mid-older-kids-dq8423-001",
-   "title": "Air Jordan 1 Mid Older Kids' Shoes, Black/White/Iron Grey",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/air-jordan-1-mid-older-shoes-hcd1dX/DQ8423-001",
-   "price": 50.99,
-   "was": 84.99,
-   "ends": "2026-12-01T08:00:00Z",
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-22T12:54:42Z",
-   "note": "40% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); sizes UK 3-6",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
    ]
   },
   {
@@ -821,9 +510,9 @@
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-phoenix-grade-school-shoes/197018.html",
    "price": 55.0,
    "was": 89.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-26T06:35:00Z",
-   "note": "Price dropped from £89.99; price checked on Foot Locker's Air Max listing (28 Nov); choose Black/Black/Anthracite",
+   "note": "Price dropped from £89.99; choose Black/Black/Anthracite",
    "category": "sport",
    "for": [
     "kids"
@@ -849,7 +538,7 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-26T12:55:00Z"
   },
   {
@@ -859,9 +548,9 @@
    "url": "https://boots.com/versace-dylan-blue-eau-de-toilette-100ml-10218371",
    "price": 57.99,
    "was": 87.0,
-   "checked": "2026-11-30T06:32:12Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-22T12:54:42Z",
-   "note": "In stock; save £29",
+   "note": "Save £29; in stock",
    "category": "beauty",
    "for": [
     "him"
@@ -881,7 +570,7 @@
    "url": "https://www.johnlewis.com/le-creuset-essentials-cast-iron-24cm-skinny-square-grill/satin-black/p4209508",
    "price": 69.0,
    "was": 115.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
    "note": "40% off Le Creuset",
    "category": "kitchen",
@@ -901,9 +590,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-270-men-shoes/314219204204.html",
    "price": 70.0,
    "was": 144.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-21T06:31:29Z",
-   "note": "Save £74; price checked on Foot Locker's Air Max 270 listing (28 Nov); check your size",
+   "note": "Save £74; check your size",
    "category": "sport",
    "for": [
     "him"
@@ -921,9 +610,9 @@
    "url": "https://www.dunelm.com/product/4-tier-heated-airer-1000273779",
    "price": 82.5,
    "was": 165.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-17T22:27:30Z",
-   "note": "Black Friday price, half price",
+   "note": "Half price at Dunelm",
    "category": "home",
    "for": [
     "home"
@@ -942,7 +631,7 @@
    "was": 18,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £4; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £4; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids"
@@ -964,7 +653,7 @@
    "was": 18,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £4; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £4; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids"
@@ -986,7 +675,7 @@
    "was": 23,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £5; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1010,7 +699,7 @@
    "was": 23,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £5; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1034,7 +723,7 @@
    "was": 25,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £5; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids"
@@ -1055,7 +744,7 @@
    "was": 25,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £5; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1079,7 +768,7 @@
    "was": 45,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £9; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £9; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids"
@@ -1100,7 +789,7 @@
    "was": 55,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T13:40:00Z",
-   "note": "save £11; was-price shown on TGJones's own sale page (27 Nov)",
+   "note": "save £11; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "her",
@@ -1125,7 +814,7 @@
    "was": 23,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T14:30:00Z",
-   "note": "save £5; 'was £23' shown on TGJones's own LEGO sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1148,7 +837,7 @@
    "was": 23,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T14:30:00Z",
-   "note": "save £5; 'was £23' shown on TGJones's own LEGO sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1171,7 +860,7 @@
    "was": 23,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T14:30:00Z",
-   "note": "save £5; 'was £23' shown on TGJones's own LEGO sale page (27 Nov)",
+   "note": "save £5; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids",
@@ -1194,15 +883,14 @@
    "was": 35,
    "checked": "2026-11-29T07:00:00Z",
    "added": "2026-11-27T14:30:00Z",
-   "note": "save £7; 'was £35' shown on TGJones's own LEGO sale page (27 Nov)",
+   "note": "save £7; was-price shown on TGJones's own sale page; awaiting main-session re-check",
    "category": "toys",
    "for": [
     "kids"
    ],
    "occasions": [
     "christmas",
-    "birthday",
-    "secret-santa"
+    "birthday"
    ],
    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020179%2F5702017901213.jpg&feedId=96702&k=c10a009014b2a58b5d4cc38e29453132e37d5376",
    "image2": "https://whs.dmmserver.com/media/640/57020179/5702017901213.jpg"
@@ -1214,7 +902,7 @@
    "url": "https://www.footlocker.co.uk/en/product/model/nike-air-max-90/206429.html",
    "price": 100.0,
    "was": 134.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-28T06:35:00Z",
    "note": "Price dropped from £134.99; choose Black-Black-Black (other colours vary); check your size",
    "category": "sport",
@@ -1234,9 +922,9 @@
    "url": "https://www.charlottetilbury.com/uk/product/magic-night-cream-50ml",
    "price": 75.0,
    "was": 100.0,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-28T12:30:00Z",
-   "note": "25% off in Charlotte Tilbury's Black Friday sale",
+   "note": "25% off in Charlotte Tilbury's sale",
    "category": "beauty",
    "for": [
     "her"
@@ -1254,7 +942,7 @@
    "url": "https://boots.com/boss-bottled-eau-de-toilette-100ml-10012151",
    "price": 57.0,
    "was": 84.0,
-   "checked": "2026-11-30T06:32:12Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-29T06:35:00Z",
    "note": "Save £27; in stock",
    "category": "beauty",
@@ -1269,36 +957,15 @@
    ]
   },
   {
-   "id": "nike-air-max-tl-2-5-mens-fz4110-002",
-   "title": "Nike Air Max TL 2.5 Men's Shoes, Black/Metallic Silver",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/air-max-tl-2-5-shoes-KmLByS5G/FZ4110-002",
-   "price": 82.49,
-   "was": 164.99,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-29T06:35:00Z",
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); check your size",
-   "category": "sport",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day"
-   ],
-   "ends": "2026-12-01T08:00:00Z"
-  },
-  {
    "id": "boots-prada-luna-rossa-sport-edt-100ml",
    "title": "Prada Luna Rossa Sport Eau de Toilette 100ml",
    "retailer": "Boots",
    "url": "https://boots.com/prada-luna-rossa-sport-eau-de-toilette-100ml-10298595",
    "price": 80.75,
    "was": 95.0,
-   "checked": "2026-11-30T06:32:12Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-29T12:30:00Z",
-   "note": "In stock; save £14.25",
+   "note": "Save £14.25; in stock",
    "category": "beauty",
    "for": [
     "him"
@@ -1319,7 +986,7 @@
    "price": 35.0,
    "was": 70.0,
    "ends": "2026-12-03T22:59:00Z",
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-29T12:30:00Z",
    "note": "Half price in the adidas Black Friday sale (ends 3 Dec); check your size",
    "category": "sport",
@@ -1332,57 +999,16 @@
    ]
   },
   {
-   "id": "adidas-campus-00s-black-hq8708",
-   "title": "adidas Campus 00s Shoes, Core Black/Cloud White",
-   "retailer": "adidas",
-   "url": "https://www.adidas.co.uk/campus-00s-shoes/HQ8708.html",
-   "price": 45.0,
-   "was": 90.0,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-29T12:30:00Z",
-   "note": "Half price; adidas page says this offer is valid until 30 Nov; check your size",
-   "category": "sport",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "ends": "2026-11-30T22:59:00Z"
-  },
-  {
    "id": "very-cod-modern-warfare-4-ps5",
    "title": "Call of Duty: Modern Warfare 4, PS5 (PEGI 18)",
    "retailer": "Very",
    "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
    "price": 47.99,
    "was": 59.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-30T06:32:12Z",
-   "note": "PEGI 18; save £12; in stock; Very Flash Deal, ends 01.12.26; rated 5/5 on Very",
+   "note": "PEGI 18; save £12; in stock; rated 5/5 on Very (15 reviews)",
    "category": "gaming",
-   "for": [
-    "him",
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "very-lego-pokemon-eevee-72151",
-   "title": "LEGO Pokémon Eevee Figure Model Kit 72151",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/lego-pokemon-eevee-figure-model-kit-for-adults-72151/1601272413.prd",
-   "price": 37.99,
-   "was": 54.99,
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-30T06:32:12Z",
-   "note": "Save £17; adult (18+) LEGO set; price checked on Very's LEGO Pokémon listing (30 Nov); Very Flash Deal, ends 01.12.26",
-   "category": "toys",
    "for": [
     "him",
     "her"
@@ -1399,9 +1025,9 @@
    "url": "https://www.very.co.uk/nintendo-lego-marvel-super-heroes-2-code-in-box-nintendo-switch/1600778168.prd",
    "price": 11.99,
    "was": 15.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-30T06:32:12Z",
-   "note": "PEGI 7; code in box; save £4; price checked on Very's LEGO Switch games listing (30 Nov); Very Flash Deal, ends 01.12.26",
+   "note": "PEGI 7; code in box; save £4; in stock on Very",
    "category": "gaming",
    "for": [
     "kids",
@@ -1421,49 +1047,9 @@
    "price": 33.75,
    "was": 75.0,
    "ends": "2026-12-03T22:59:00Z",
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-30T12:59:21Z",
    "note": "55% off in the adidas Black Friday sale (ends 3 Dec); kids' sizes, check your size",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "adidas-pokemon-loose-hoodie-set-kids-kr4684",
-   "title": "adidas Pokémon Loose Hoodie Set Kids, Black",
-   "retailer": "adidas",
-   "url": "https://www.adidas.co.uk/adidas-pok%C3%A9mon-loose-hoodie-set/KR4684.html",
-   "price": 26.25,
-   "was": 35.0,
-   "ends": "2026-11-30T22:59:00Z",
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-30T12:59:21Z",
-   "note": "25% off; adidas page says this offer is valid until 30 Nov; check your size",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "nike-vomero-5-younger-kids-im9465-003",
-   "title": "Nike Vomero 5 Younger Kids' Shoes, Vast Grey/Silver Lilac",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/vomero-5-younger-kids-shoes-classic-laces-wZbdZccX",
-   "price": 32.49,
-   "was": 64.99,
-   "ends": "2026-12-01T08:00:00Z",
-   "checked": "2026-11-30T12:59:21Z",
-   "added": "2026-11-30T12:59:21Z",
-   "note": "50% off in Nike Black Friday Days (offer valid until 1 Dec 09:00 CET); style IM9465-003, UK 1-13.5",
    "category": "sport",
    "for": [
     "kids"
@@ -1480,9 +1066,9 @@
    "url": "https://www.very.co.uk/playstation-5-legosupregsup-horizon-adventurestrade/1601076478.prd",
    "price": 9.99,
    "was": 30.99,
-   "checked": "2026-11-30T12:59:21Z",
+   "checked": "2026-12-01T06:35:00Z",
    "added": "2026-11-30T12:59:21Z",
-   "note": "PEGI 7; save £21; Very Flash Deal, ends 01.12.26 per Very's listing",
+   "note": "PEGI 7; save £21; in stock on Very",
    "category": "gaming",
    "for": [
     "kids",
@@ -1492,6 +1078,145 @@
     "christmas",
     "secret-santa",
     "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-air-max-90-gs-anthracite",
+   "title": "Nike Air Max 90 Grade School Shoes, Anthracite/Dark Smoke Grey",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
+   "price": 50.0,
+   "was": 89.99,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "Save £39.99; price checked on Foot Locker's kids sale listing (1 Dec); older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-adidas-gazelle-ps-magic-beige",
+   "title": "adidas Gazelle Pre School Shoes, Magic Beige/Clear Pink",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/adidas-gazelle-pre-school-shoes/316479788404.html",
+   "price": 25.0,
+   "was": 39.99,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "Save £14.99; price checked on Foot Locker's kids sale listing (1 Dec); younger kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-air-force-1-low-ps-white-black",
+   "title": "Nike Air Force 1 Low Pre School Shoes, White/Black",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-pre-school-shoes/316479882504.html",
+   "price": 30.0,
+   "was": 49.99,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "Save £19.99; price checked on Foot Locker's kids sale listing (1 Dec); younger kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-lego-ninjago-movie-game-switch",
+   "title": "LEGO NINJAGO Movie Video Game, Nintendo Switch (PEGI 7)",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/nintendo-lego-ninjago-movie-video-game-code-in-box-nintendo-switchnbsp/1600778181.prd",
+   "price": 11.99,
+   "was": 15.99,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "PEGI 7; code in box; save £4; price checked on Very's LEGO Switch games listing (1 Dec)",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "ct-airbrush-flawless-setting-spray-100ml",
+   "title": "Charlotte Tilbury Airbrush Flawless Setting Spray 100ml",
+   "retailer": "Charlotte Tilbury",
+   "url": "https://charlottetilbury.com/uk/product/airbrush-flawless-setting-spray",
+   "price": 24.75,
+   "was": 33.0,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "25% off in Charlotte Tilbury's sale",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "thank-you"
+   ]
+  },
+  {
+   "id": "dunelm-dorma-mulberry-silk-gift-set",
+   "title": "Dorma Organic Mulberry Silk Gift Set",
+   "retailer": "Dunelm",
+   "url": "https://www.dunelm.com/product/dorma-organic-mulberry-silk-gift-set-1000298625",
+   "price": 31.5,
+   "was": 45.0,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "30% off; price checked on Dunelm's sale listing (1 Dec)",
+   "category": "home",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "thank-you"
+   ]
+  },
+  {
+   "id": "dunelm-digital-kettle",
+   "title": "Dunelm Digital Kettle",
+   "retailer": "Dunelm",
+   "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
+   "price": 17.5,
+   "was": 35.0,
+   "checked": "2026-12-01T06:35:00Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "Half price; price checked on Dunelm's sale listing (1 Dec)",
+   "category": "kitchen",
+   "for": [
+    "home"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "housewarming"
    ]
   }
  ]

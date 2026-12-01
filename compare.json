@@ -1,33 +1,6 @@
 {
- "updated": "2026-11-30T12:59:21Z",
+ "updated": "2026-12-01T06:35:00Z",
  "deals": {
-  "dunelm-rainbow-blanket-hoodie": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Dunelm",
-     "stars": 4.7,
-     "count": 251,
-     "url": "https://www.dunelm.com/product/printed-rainbow-fleece-oversized-blanket-hoodie-1000203733"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "fashion"
-   },
-   "notes": "Dunelm own-brand; not sold elsewhere"
-  },
-  "dunelm-sherpa-funnel-neck-top": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "fashion"
-   },
-   "notes": "Dunelm own-brand; product page could not be fetched for ratings"
-  },
   "dunelm-liberty-house-arctic-play-tent": {
    "offers": [],
    "ratings": [
@@ -66,23 +39,6 @@
     "category": "home"
    },
    "notes": "M&S own-brand; not sold elsewhere"
-  },
-  "dunelm-cosy-cotton-electric-blanket-single": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Dunelm",
-     "stars": 4.4,
-     "count": 59,
-     "url": "https://www.dunelm.com/product/cosy-cotton-electric-blanket-1000246448"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "home"
-   },
-   "notes": "Dunelm own-brand; not sold elsewhere"
   },
   "jl-lancome-hypnose-mascara": {
    "offers": [
@@ -157,14 +113,14 @@
      "price": 24.99,
      "url": "https://www.smythstoys.com/uk/p/255613",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     },
     {
      "retailer": "Argos",
      "price": 60.0,
      "url": "https://www.argos.co.uk/product/8177131",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     }
    ],
    "ratings": [
@@ -240,46 +196,6 @@
    },
    "notes": "Sephora search result led to homepage, not a product page"
   },
-  "ms-rechargeable-jute-table-lamp": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "M&S",
-     "stars": 4.5,
-     "count": 6,
-     "url": "https://www.marksandspencer.com/rechargeable-ceramic-base-jute-table-lamp/p/hbp60916082"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "home"
-   },
-   "notes": "M&S own-brand; not sold elsewhere"
-  },
-  "adidas-essentials-fleece-3-stripes-fz-hoodie": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "adidas",
-     "stars": 4.8,
-     "count": 2675,
-     "url": "https://www.adidas.co.uk/essentials-fleece-3-stripes-full-zip-hoodie/GK9051.html"
-    }
-   ],
-   "checkedRetailers": [
-    "Amazon UK",
-    "Sports Direct",
-    "Next"
-   ],
-   "blocked": [
-    "Amazon UK"
-   ],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Sports Direct result was its US storefront; Next result was a different (pullover) hoodie"
-  },
   "jl-bosch-ergomixx-hand-blender": {
    "offers": [
     {
@@ -287,14 +203,14 @@
      "price": 54.0,
      "url": "https://ao.com/product/ms6ca4150g-bosch-ergomixx-blender-white-100271-71.aspx",
      "inStock": true,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     },
     {
      "retailer": "Argos",
      "price": 34.99,
      "url": "https://www.argos.co.uk/product/8136921",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z",
+     "checked": "2026-12-01T06:35:00Z",
      "note": "Half price at Argos too"
     }
    ],
@@ -329,30 +245,6 @@
    },
    "notes": "Currys page loaded but no price shown"
   },
-  "adidas-gazelle-bold-junior-jq7409": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "adidas",
-     "stars": 4.8,
-     "count": 641,
-     "url": "https://www.adidas.co.uk/gazelle-bold-shoes/JQ7409.html"
-    }
-   ],
-   "checkedRetailers": [
-    "Very",
-    "JD Sports",
-    "Foot Locker",
-    "Next"
-   ],
-   "blocked": [
-    "JD Sports"
-   ],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Very link redirected to homepage; JD/Next results were other colourways (Pink, Blue/Pink); Foot Locker UK product page not reachable (only IE/CZ pages surfaced)"
-  },
   "dunelm-2-tier-heated-airer": {
    "offers": [],
    "ratings": [
@@ -369,51 +261,6 @@
     "category": "home"
    },
    "notes": "Dunelm own-brand; not sold elsewhere"
-  },
-  "boots-boss-bottled-night-edt-100ml": {
-   "offers": [
-    {
-     "retailer": "The Perfume Shop",
-     "price": 71.2,
-     "url": "https://theperfumeshop.com/p/1098557",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "LOOKFANTASTIC",
-     "price": 62.3,
-     "url": "https://www.lookfantastic.com/p/hugo-boss-bottled-night-eau-de-toilette-100ml/11858217/",
-     "inStock": true,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "Next",
-     "price": 75.0,
-     "url": "https://www.next.co.uk/style/ls101116/L05882",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "Superdrug",
-     "price": 89.0,
-     "url": "https://www.superdrug.com/p/218116",
-     "inStock": false,
-     "checked": "2026-11-30T06:32:12Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug",
-    "The Perfume Shop",
-    "LOOKFANTASTIC",
-    "Next"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   },
-   "notes": "The Perfume Shop shows 872 reviews but no numeric average"
   },
   "boots-calvin-klein-defy-edp-100ml": {
    "offers": [
@@ -447,28 +294,6 @@
    },
    "notes": "John Lewis 100ml unavailable, no price shown; Next result was the EDT, not EDP; Superdrug shows 1391 reviews but no average"
   },
-  "nike-air-jordan-1-mid-older-kids-dq8423-001": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.9,
-     "count": 580,
-     "url": "https://nike.com/gb/t/air-jordan-1-mid-older-shoes-xshl11/DQ8423-001"
-    }
-   ],
-   "checkedRetailers": [
-    "JD Sports",
-    "Foot Locker"
-   ],
-   "blocked": [
-    "JD Sports"
-   ],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Foot Locker only returned category listings"
-  },
   "boots-versace-dylan-blue-edt-100ml": {
    "offers": [
     {
@@ -476,7 +301,8 @@
      "price": 78.0,
      "url": "https://www.next.co.uk/style/ls112323/r15998",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z",
+     "note": "Was £87 at Next"
     },
     {
      "retailer": "John Lewis",
@@ -502,10 +328,10 @@
     },
     {
      "retailer": "Superdrug",
-     "price": 57.6,
+     "price": 45.0,
      "url": "https://www.superdrug.com/fragrance/fragrance-for-him/mens-aftershave/versace-dylan-blue-eau-de-toilette-100ml-vapo/p/711867",
      "inStock": false,
-     "checked": "2026-11-30T06:32:12Z",
+     "checked": "2026-12-01T06:35:00Z",
      "note": "No longer available online; store collection only"
     }
    ],
@@ -589,22 +415,6 @@
    },
    "notes": "Dunelm own-brand; not sold elsewhere"
   },
-  "sephora-dior-addict-lip-glow-oil": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Sephora",
-     "stars": 4.1,
-     "count": 595,
-     "url": "https://www.sephora.co.uk/p/dior-addict-lip-glow-oil-6ml"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "argos-magna-tiles-clear-32": {
    "offers": [],
    "ratings": [
@@ -638,7 +448,7 @@
      "price": 14.99,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/5-surprise-mini-brands/mini-brands-really-works-vinyl-series-1-playset-by-zuru/p/255865",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     }
    ],
    "ratings": [
@@ -647,6 +457,12 @@
      "stars": 4.8,
      "count": 10,
      "url": "https://www.argos.co.uk/product/8560140"
+    },
+    {
+     "source": "Smyths Toys",
+     "stars": 4.4,
+     "count": 15,
+     "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/5-surprise-mini-brands/mini-brands-really-works-vinyl-series-1-playset-by-zuru/p/255865"
     }
    ],
    "checkedRetailers": [
@@ -718,7 +534,7 @@
      "price": 29.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/lego-games/lego-batman-legacy-of-the-dark-knight/lego-batman-legacy-of-the-dark-knight-standard-edition-ps5/p/256454",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     }
    ],
    "ratings": [],
@@ -736,7 +552,7 @@
      "price": 29.99,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/clickeez/clickeez-clickable-bubble-pops-keyboard-mega-pack/p/259351",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     }
    ],
    "ratings": [
@@ -756,32 +572,6 @@
    "checkedRetailers": [
     "Smyths Toys"
    ],
-   "blocked": []
-  },
-  "nike-academy-mens-tracksuit-hj3773-010": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.3,
-     "count": 3,
-     "url": "https://www.nike.com/gb/t/academy-mens-dri-fit-football-tracksuit-tD1YyFpn/HJ3773-010"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "adidas-sst-tracksuit-kids-kh0848": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "adidas",
-     "stars": 4.9,
-     "count": 47,
-     "url": "https://www.adidas.co.uk/sst-tracksuit/KH0848.html"
-    }
-   ],
-   "checkedRetailers": [],
    "blocked": []
   },
   "argos-lego-harry-potter-knight-bus-76446": {
@@ -824,42 +614,6 @@
     "category": "sport"
    },
    "notes": "Nike lists other Air Max Phoenix older kids' colourways (e.g. £62.99, was £89.99); not this exact colourway"
-  },
-  "very-minecraft-dungeons-ii-deluxe-switch-2": {
-   "offers": [
-    {
-     "retailer": "Argos",
-     "price": 35.99,
-     "url": "https://www.argos.co.uk/product/9914379",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z",
-     "note": "Same price at Argos (was £39.99)"
-    },
-    {
-     "retailer": "Smyths Toys",
-     "price": 37.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/nintendo-switch-2-pre-order-games/minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/p/263445",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "John Lewis",
-     "price": 37.99,
-     "url": "https://www.johnlewis.com/minecraft-dungeons-ii-deluxe-edition-switch-2/p115540807",
-     "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Smyths Toys",
-    "Argos",
-    "John Lewis"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
   },
   "argos-primal-hatch-megalodon": {
    "offers": [],
@@ -925,19 +679,6 @@
    "checkedRetailers": [],
    "blocked": []
   },
-  "nike-air-max-nova-older-kids-fn4446-002": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.5,
-     "count": 66,
-     "url": "https://www.nike.com/gb/t/air-max-nova-older-shoes-TjVvK4zh/FN4446-002"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
   "footlocker-nike-air-max-90-men-black": {
    "offers": [
     {
@@ -984,32 +725,21 @@
     "category": "beauty"
    }
   },
-  "nike-air-max-tl-2-5-mens-fz4110-002": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [
-    "JD Sports"
-   ],
-   "similar": {
-    "category": "sport"
-   }
-  },
   "very-cod-modern-warfare-4-ps5": {
    "offers": [
     {
      "retailer": "Smyths Toys",
-     "price": 47.99,
+     "price": 59.99,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/playstation-5-pre-order-games/call-of-duty-modern-warfare-4-ps5/p/263098",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z"
+     "checked": "2026-12-01T06:35:00Z"
     },
     {
      "retailer": "Argos",
      "price": 48.99,
      "url": "https://www.argos.co.uk/product/9673627",
      "inStock": null,
-     "checked": "2026-11-30T06:32:12Z",
+     "checked": "2026-12-01T06:35:00Z",
      "note": "Was £58.99 at Argos"
     }
    ],
@@ -1017,7 +747,7 @@
     {
      "source": "Very",
      "stars": 5,
-     "count": 13,
+     "count": 15,
      "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd"
     }
    ],
@@ -1030,16 +760,6 @@
     "category": "gaming"
    }
   },
-  "very-lego-pokemon-eevee-72151": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
-   },
-   "notes": "Other retailers not checked today"
-  },
   "very-lego-marvel-super-heroes-2-switch": {
    "offers": [],
    "ratings": [],
@@ -1049,6 +769,16 @@
     "category": "gaming"
    },
    "notes": "Other retailers not checked today"
+  },
+  "ct-airbrush-flawless-setting-spray-100ml": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [
+    "Sephora",
+    "Cult Beauty",
+    "John Lewis"
+   ],
+   "blocked": []
   }
  }
 }
