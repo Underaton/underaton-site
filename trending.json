@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:57:13Z",
+ "updated": "2026-12-04T07:40:00Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -35,11 +35,12 @@
    "offers": [
     {
      "retailer": "Argos",
-     "price": 22.5,
-     "was": 30.0,
+     "price": 30.0,
+     "was": 0,
      "url": "https://www.argos.co.uk/product/9130263",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "inStock": false,
+     "checked": "2026-12-04T07:40:00Z",
+     "note": "Argos says this item is currently unavailable"
     },
     {
      "retailer": "Smyths Toys",
@@ -64,11 +65,12 @@
    "offers": [
     {
      "retailer": "Smyths Toys",
-     "price": 69.99,
+     "price": 74.99,
      "was": 0,
      "url": "https://smythstoys.com/uk/en-gb/toys/fashion-and-dolls/fur-real/furreal-plush-toy-interactive-pet-gabby-the-grow-and-roar-tiger/p/256517",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z",
+     "note": "Price seen on Smyths' own site"
     }
    ]
   },
@@ -89,7 +91,8 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/arts-crafts-and-music/craft-sets/giftie-badge-maker-and-carry-case/p/258217",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z",
+     "note": "Price seen on Smyths' own site"
     }
    ]
   },
@@ -131,7 +134,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/construction-and-cars/hot-wheels/hot-wheels-playsets/hot-wheels-city-ultimate-t-rex-garage-playset/p/260006",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     }
    ]
   },
@@ -152,7 +155,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/brand/kpop-demon-hunters/netflix-kpop-demon-hunters-singing-fashion-doll-golden-huntr-x-rumi/p/257988",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Argos",
@@ -252,13 +255,13 @@
      "was": 60.0,
      "url": "https://www.argos.co.uk/product/8513692",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     }
    ]
   },
   {
    "id": "pokemon-tcg-30th-celebration-etb",
-   "title": "Pokémon TCG: 30th Celebration Elite Trainer Box",
+   "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
    "group": "toys",
    "pegi": null,
    "for": [
@@ -274,7 +277,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-elite-trainer-box/p/263924",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     }
    ]
   },
@@ -316,7 +319,7 @@
      "was": 22.0,
      "url": "https://www.argos.co.uk/product/9231643",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     }
    ]
   },
@@ -360,13 +363,13 @@
   },
   {
    "id": "pokemon-pokopia-switch-2",
-   "title": "Pokémon Pokopia (Nintendo Switch 2)",
+   "title": "Pok\u00e9mon Pokopia (Nintendo Switch 2)",
    "group": "gaming",
    "pegi": 3,
    "for": [
     "kids"
    ],
-   "source": "Pokémon 30th anniversary; UK top-20 seller (GfK, Nov 2026)",
+   "source": "Pok\u00e9mon 30th anniversary; UK top-20 seller (GfK, Nov 2026)",
    "rrp": null,
    "offers": [
     {
@@ -375,7 +378,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pokemon-gaming/pokemon-pokopia-nintendo-switch-2/p/255477",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Argos",
@@ -389,13 +392,13 @@
   },
   {
    "id": "pokemon-legends-z-a-switch-2",
-   "title": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition",
+   "title": "Pok\u00e9mon Legends: Z-A \u2013 Nintendo Switch 2 Edition",
    "group": "gaming",
    "pegi": 7,
    "for": [
     "kids"
    ],
-   "source": "Pokémon 30th anniversary; UK top-20 seller (GfK, Nov 2026)",
+   "source": "Pok\u00e9mon 30th anniversary; UK top-20 seller (GfK, Nov 2026)",
    "rrp": null,
    "offers": [
     {
@@ -412,7 +415,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/pokemon-legends-z-a/pokemon-legends-z-a-nintendo-switch-2/p/251722",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Argos",
@@ -426,14 +429,14 @@
   },
   {
    "id": "pokemon-tcg-30th-celebration-booster-bundle",
-   "title": "Pokémon TCG: 30th Celebration Booster Bundle",
+   "title": "Pok\u00e9mon TCG: 30th Celebration Booster Bundle",
    "group": "toys",
    "pegi": null,
    "for": [
     "kids",
     "him"
    ],
-   "source": "Pokémon 30th anniversary TCG set",
+   "source": "Pok\u00e9mon 30th anniversary TCG set",
    "rrp": null,
    "offers": [
     {
@@ -448,13 +451,13 @@
   },
   {
    "id": "pokemon-pikachu-8-inch-plush",
-   "title": "Pokémon 8 Inch Pikachu Plush",
+   "title": "Pok\u00e9mon 8 Inch Pikachu Plush",
    "group": "toys",
    "pegi": null,
    "for": [
     "kids"
    ],
-   "source": "Featured in Argos Pokémon 30th anniversary shop",
+   "source": "Featured in Argos Pok\u00e9mon 30th anniversary shop",
    "rrp": null,
    "offers": [
     {
@@ -501,7 +504,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/nintendo-switch-2/nintendo-switch-2-games/mario-kart-world-nintendo-switch-2/p/249630",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Argos",
@@ -575,7 +578,7 @@
      "was": 39.99,
      "url": "https://www.argos.co.uk/product/9914379",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -617,10 +620,10 @@
     {
      "retailer": "Very",
      "price": 30.99,
-     "was": 47.99,
+     "was": 45.99,
      "url": "https://www.very.co.uk/playstation-legoreg-batmantrade-legacy-of-the-dark-knight-playstationreg5/1601175519.prd",
-     "inStock": true,
-     "checked": "2026-12-02T12:57:13Z"
+     "inStock": null,
+     "checked": "2026-12-04T07:40:00Z"
     }
    ]
   },
@@ -650,7 +653,16 @@
      "was": 47.99,
      "url": "https://www.argos.co.uk/product/9585076",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
+    },
+    {
+     "retailer": "Very",
+     "url": "https://www.very.co.uk/browse/gaming-games/character--batman/game-title--lego",
+     "price": 32.0,
+     "was": 47.99,
+     "checked": "2026-12-04T07:40:00Z",
+     "inStock": null,
+     "note": "Price seen on Very's LEGO Batman listing"
     }
    ]
   },
@@ -694,7 +706,7 @@
   },
   {
    "id": "gta-vi-ps5",
-   "title": "Grand Theft Auto VI (PS5) – Standard Edition",
+   "title": "Grand Theft Auto VI (PS5) \u2013 Standard Edition",
    "group": "gaming",
    "pegi": 18,
    "for": [
@@ -717,7 +729,7 @@
      "was": 0,
      "url": "https://www.argos.co.uk/product/8747444",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -731,7 +743,7 @@
   },
   {
    "id": "gta-vi-xbox-series",
-   "title": "Grand Theft Auto VI (Xbox Series X|S) – Standard Edition",
+   "title": "Grand Theft Auto VI (Xbox Series X|S) \u2013 Standard Edition",
    "group": "gaming",
    "pegi": 18,
    "for": [
@@ -779,11 +791,11 @@
     },
     {
      "retailer": "Argos",
-     "price": 48.99,
-     "was": 58.99,
+     "price": 58.99,
+     "was": 0,
      "url": "https://www.argos.co.uk/product/9673627",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-04T07:40:00Z"
     },
     {
      "retailer": "Very",

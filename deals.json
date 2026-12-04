@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:30:00Z",
+ "updated": "2026-12-04T07:00:00Z",
  "deals": [
   {
    "id": "very-lego-horizon-adventures-switch",
@@ -945,6 +945,248 @@
    ],
    "checked": "2026-12-04T06:30:00Z",
    "added": "2026-12-02T12:57:13Z"
+  },
+  {
+   "id": "very-marc-jacobs-perfect-edt-100ml",
+   "title": "MARC JACOBS Perfect Eau de Toilette 100ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-perfect-eau-de-toilette-100ml/1600845854.prd",
+   "price": 49.5,
+   "was": 111,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £61.50; price checked on Very's health & beauty offers listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-marc-jacobs-daisy-murakami-edp-50ml",
+   "title": "MARC JACOBS Daisy Murakami Pink Limited-Edition EDP 50ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/1601288572.prd",
+   "price": 49,
+   "was": 90,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £41; limited edition; price checked on Very's health & beauty offers listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-jimmy-choo-fever-edp-60ml",
+   "title": "Jimmy Choo Fever Eau de Parfum 60ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/jimmy-choo-fever-eau-de-parfum-60ml/1600366341.prd",
+   "price": 54,
+   "was": 72,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £18; price checked on Very's health & beauty offers listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-oral-b-io2-duo-night-black-calm-pink",
+   "title": "Oral-B iO2 Electric Toothbrush Twin Pack, Night Black & Calm Pink",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io2-night-black-amp-calm-pink-electric-toothbrushes/1601132647.prd",
+   "price": 60,
+   "was": 170,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Two toothbrushes; save £110; price checked on Very's health & beauty offers listing",
+   "category": "beauty",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-lustre-revive-led-face-mask-pink",
+   "title": "Lustre Revive LED Face Mask, Bloom Pink",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/lustre-revive-led-face-mask-bloom-pink/1601387222.prd",
+   "price": 99,
+   "was": 199,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Half price; price checked on Very's health & beauty offers listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-olay-radiance-renewal-giftset",
+   "title": "Olay Radiance Renewal Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/7797440",
+   "price": 20,
+   "was": 70,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £50; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-olay-super-serum-retinol24-giftset",
+   "title": "Olay Super Serum and Retinol24 Night Cream Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/7818381",
+   "price": 35,
+   "was": 70,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "ct-love-frequency-perfume-set",
+   "title": "Charlotte Tilbury Love Frequency Perfume Set (100ml + 10ml)",
+   "retailer": "Charlotte Tilbury",
+   "url": "https://charlottetilbury.com/uk/product/perfume-gift-set-love-frequency",
+   "price": 71.5,
+   "was": 130,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Limited edition; was £130 on Charlotte Tilbury's own page (ignore the separate 'worth' claim)",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "jl-marshall-motif-ii-anc-earbuds",
+   "title": "Marshall Motif II ANC True Wireless Earbuds, Black",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537",
+   "price": 99.99,
+   "was": 179.99,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £80; price checked on John Lewis's headphone offers listing",
+   "category": "tech",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-shokz-opendots-one-black",
+   "title": "Shokz OpenDots ONE Open-Ear Earbuds, Black",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/shokz-opendots-one-bluetooth-true-wireless-open-ear-headphones/black/p114037919",
+   "price": 99,
+   "was": 149,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £50; price checked on John Lewis's headphone offers listing",
+   "category": "tech",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-shokz-openrun-black",
+   "title": "Shokz OpenRun Open-Ear Sports Headphones, Black",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/shokz-openrun-bluetooth-wireless-open-ear-headphones-usb-c-charging/black/p112598634",
+   "price": 89,
+   "was": 129.95,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £40.95; price checked on John Lewis's headphone offers listing",
+   "category": "tech",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-nothing-ear-a-black",
+   "title": "Nothing Ear (a) Noise Cancelling Earbuds, Black",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/nothing-ear-a-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/black/p114184127",
+   "price": 49,
+   "was": 79,
+   "checked": "2026-12-04T07:00:00Z",
+   "added": "2026-12-04T07:00:00Z",
+   "note": "Save £30; price checked on John Lewis's headphone offers listing",
+   "category": "tech",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
   }
  ]
 }
