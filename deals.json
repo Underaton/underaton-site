@@ -1,47 +1,6 @@
 {
- "updated": "2026-12-04T06:33:40Z",
+ "updated": "2026-12-05T06:31:21Z",
  "deals": [
-  {
-   "id": "very-lego-horizon-adventures-switch",
-   "title": "LEGO Horizon Adventures, Nintendo Switch (PEGI 7)",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/nintendo-lego-horizon-adventures-nbspnintendo-switchnbsp/1601221144.prd",
-   "price": 9.99,
-   "was": 34.99,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-27T06:35:00Z",
-   "note": "PEGI 7; save £25; price checked on Very's LEGO Switch games listing",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
-   "id": "dunelm-liberty-house-toys-floor-rocker",
-   "title": "Liberty House Toys Floor Rocker",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/liberty-house-toys-floor-rocker-1000292825?defaultSkuId=31057741",
-   "price": 14.0,
-   "was": 24.0,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-27T06:35:00Z",
-   "note": "Save £10 at Dunelm",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
   {
    "id": "argos-starts-with-ends-with-game",
    "title": "Relatable Starts With Ends With Game",
@@ -49,7 +8,7 @@
    "url": "https://www.argos.co.uk/product/9231643",
    "price": 14.65,
    "was": 22.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-27T06:35:00Z",
    "note": "Save 1/3; stock depends on postcode",
    "category": "toys",
@@ -65,33 +24,13 @@
    ]
   },
   {
-   "id": "dunelm-marvel-spider-man-cuddle-cushion",
-   "title": "Marvel Spider-Man Cuddle Cushion",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/marvel-spider-man-cuddle-cushion-1000223522?defaultSkuId=30835594",
-   "price": 17.6,
-   "was": 22.0,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-25T06:32:51Z",
-   "note": "20% off at Dunelm",
-   "category": "home",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
    "id": "boots-davidoff-cool-water-edt-75ml",
    "title": "Davidoff Cool Water Eau de Toilette 75ml",
    "retailer": "Boots",
    "url": "https://boots.com/davidoff-cool-water-eau-de-toilette-spray-75ml-10012062",
    "price": 22.5,
    "was": 45.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Half price; in stock",
    "category": "beauty",
@@ -107,77 +46,18 @@
    ]
   },
   {
-   "id": "very-hot-wheels-mario-rc-motorcycle",
-   "title": "Hot Wheels Super Mario Bros Wheelie Mario RC Motorcycle",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
-   "price": 24.99,
-   "was": 59.99,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-21T12:55:36Z",
-   "note": "Save £35; in stock; Very no longer shows a Flash Deal end date",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
    "id": "footlocker-nike-air-max-90-baby-black",
    "title": "Nike Air Max 90 Baby Shoes, Black",
    "retailer": "Foot Locker",
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
    "price": 28.0,
    "was": 59.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Price dropped from £59.99; baby sizes 1.5-9.5",
    "category": "sport",
    "for": [
     "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "very-lego-batman-legacy-dark-knight-ps5",
-   "title": "LEGO Batman: Legacy of the Dark Knight, PS5 (PEGI 7)",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/playstation-legoreg-batmantrade-legacy-of-the-dark-knight-playstationreg5/1601175519.prd",
-   "price": 30.99,
-   "was": 45.99,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-25T12:55:19Z",
-   "note": "PEGI 7; save £15; price checked on Very's LEGO Batman games listing",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "argos-lego-batman-legacy-dark-knight-switch-2",
-   "title": "LEGO Batman: Legacy of the Dark Knight, Switch 2 (PEGI 7)",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/9585076",
-   "price": 31.99,
-   "was": 47.99,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-11-25T12:55:19Z",
-   "note": "PEGI 7; save £16; stock depends on postcode",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
    ],
    "occasions": [
     "christmas",
@@ -201,7 +81,7 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-26T12:55:00Z"
   },
   {
@@ -211,7 +91,7 @@
    "url": "https://www.johnlewis.com/bosch-ms6ca4150g-ergomixx-800w-hand-blender-white/p4879244",
    "price": 34.99,
    "was": 69.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-17T22:27:30Z",
    "note": "Half price; rated 4.7/5 on John Lewis (294 reviews)",
    "category": "kitchen",
@@ -231,9 +111,9 @@
    "url": "https://www.argos.co.uk/product/7839793",
    "price": 40.0,
    "was": 60.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-20T06:30:00Z",
-   "note": "Save 1/3; rated 4.9/5 on Argos; stock depends on postcode",
+   "note": "Save 1/3; rated 4.9/5 on Argos (74 reviews); stock depends on postcode",
    "category": "toys",
    "for": [
     "kids"
@@ -250,7 +130,7 @@
    "url": "https://www.argos.co.uk/product/8513692",
    "price": 40.0,
    "was": 60.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-23T17:57:59Z",
    "note": "DreamToys 2026 top toy; stock depends on postcode",
    "category": "toys",
@@ -269,7 +149,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316732933904.html",
    "price": 45.0,
    "was": 69.99,
-   "note": "Price dropped from £69.99; older kids' sizes",
+   "note": "Save £24.99; older kids' sizes",
    "category": "sport",
    "for": [
     "kids"
@@ -278,7 +158,7 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-23T12:55:42Z"
   },
   {
@@ -288,7 +168,7 @@
    "url": "https://boots.com/calvin-klein-defy-eau-de-parfum-for-men-100ml-10313419",
    "price": 49.0,
    "was": 79.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Save £30; in stock",
    "category": "beauty",
@@ -310,9 +190,9 @@
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-phoenix-grade-school-shoes/197018.html",
    "price": 55.0,
    "was": 89.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-26T06:35:00Z",
-   "note": "Price dropped from £89.99; choose Black/Black/Anthracite",
+   "note": "Save £34.99; choose Black/Black/Anthracite",
    "category": "sport",
    "for": [
     "kids"
@@ -329,7 +209,7 @@
    "url": "https://www.footlocker.co.uk/product/model/adidas-samba-jp-grade-school-shoes/193610.html",
    "price": 55.0,
    "was": 74.99,
-   "note": "Price dropped from £74.99; older kids' sizes 3.5-6.5",
+   "note": "Save £19.99; older kids' sizes 3.5-6.5",
    "category": "sport",
    "for": [
     "kids"
@@ -338,7 +218,7 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-26T12:55:00Z"
   },
   {
@@ -348,7 +228,7 @@
    "url": "https://boots.com/versace-dylan-blue-eau-de-toilette-100ml-10218371",
    "price": 57.99,
    "was": 87.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Save £29; in stock",
    "category": "beauty",
@@ -360,26 +240,6 @@
     "birthday",
     "anniversary",
     "valentines",
-    "fathers-day"
-   ]
-  },
-  {
-   "id": "footlocker-nike-air-max-270-black-blue",
-   "title": "Nike Air Max 270 Men's Trainers, Black/University Blue",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/en/product/nike-air-max-270-men-shoes/314219204204.html",
-   "price": 70.0,
-   "was": 144.99,
-   "checked": "2026-12-02T12:57:13Z",
-   "added": "2026-11-21T06:31:29Z",
-   "note": "Save £74; check your size",
-   "category": "sport",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
     "fathers-day"
    ]
   },
@@ -663,7 +523,7 @@
    "url": "https://www.footlocker.co.uk/en/product/model/nike-air-max-90/206429.html",
    "price": 100.0,
    "was": 134.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-28T06:35:00Z",
    "note": "Price dropped from £134.99; choose Black-Black-Black (other colours vary); check your size",
    "category": "sport",
@@ -683,7 +543,7 @@
    "url": "https://boots.com/boss-bottled-eau-de-toilette-100ml-10012151",
    "price": 57.0,
    "was": 84.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-29T06:35:00Z",
    "note": "Save £27; in stock",
    "category": "beauty",
@@ -704,7 +564,7 @@
    "url": "https://boots.com/prada-luna-rossa-sport-eau-de-toilette-100ml-10298595",
    "price": 80.75,
    "was": 95.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-29T12:30:00Z",
    "note": "Save £14.25; in stock",
    "category": "beauty",
@@ -726,7 +586,7 @@
    "url": "https://www.very.co.uk/nintendo-lego-marvel-super-heroes-2-code-in-box-nintendo-switch/1600778168.prd",
    "price": 11.99,
    "was": 15.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-11-30T06:32:12Z",
    "note": "PEGI 7; code in box; save £4; in stock on Very",
    "category": "gaming",
@@ -747,7 +607,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
    "price": 50.0,
    "was": 89.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T06:35:00Z",
    "note": "Save £39.99; price checked on Foot Locker's kids sale listing; older kids' sizes",
    "category": "sport",
@@ -766,7 +626,7 @@
    "url": "https://www.footlocker.co.uk/en/product/adidas-gazelle-pre-school-shoes/316479788404.html",
    "price": 25.0,
    "was": 39.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T06:35:00Z",
    "note": "Save £14.99; price checked on Foot Locker's kids sale listing; younger kids' sizes",
    "category": "sport",
@@ -785,7 +645,7 @@
    "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
    "price": 17.5,
    "was": 35.0,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T06:35:00Z",
    "note": "Half price (clearance) at Dunelm",
    "category": "kitchen",
@@ -817,7 +677,7 @@
     "valentines",
     "fathers-day"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T12:52:14Z"
   },
   {
@@ -839,7 +699,7 @@
     "valentines",
     "fathers-day"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T12:52:14Z"
   },
   {
@@ -861,28 +721,8 @@
     "valentines",
     "fathers-day"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-01T12:52:14Z"
-  },
-  {
-   "id": "argos-minecraft-dungeons-ii-deluxe-switch-2",
-   "title": "Minecraft Dungeons II: Deluxe Edition, Nintendo Switch 2 (PEGI 7)",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/9914379",
-   "price": 35.99,
-   "was": 39.99,
-   "note": "PEGI 7; save 10%; new Minecraft game; stock depends on postcode",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-02T12:57:13Z"
   },
   {
    "id": "argos-lego-creator-hummingbird-31384",
@@ -902,7 +742,7 @@
     "secret-santa",
     "birthday"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-02T12:57:13Z"
   },
   {
@@ -924,7 +764,7 @@
     "mothers-day",
     "housewarming"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-02T12:57:13Z"
   },
   {
@@ -943,40 +783,19 @@
     "christmas",
     "birthday"
    ],
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-02T12:57:13Z"
-  },
-  {
-   "id": "very-marc-jacobs-perfect-edt-100ml",
-   "title": "MARC JACOBS Perfect Eau de Toilette 100ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/marc-jacobs-perfect-eau-de-toilette-100ml/1600845854.prd",
-   "price": 49.5,
-   "was": 111,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £61.50; price checked on Very's health & beauty offers listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
   },
   {
    "id": "very-marc-jacobs-daisy-murakami-edp-50ml",
    "title": "MARC JACOBS Daisy Murakami Pink Limited-Edition EDP 50ml",
    "retailer": "Very",
    "url": "https://www.very.co.uk/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/1601288572.prd",
-   "price": 49,
+   "price": 39,
    "was": 90,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Save £41; limited edition; price checked on Very's health & beauty offers listing",
+   "note": "Save £51; limited edition; price checked on Very's Marc Jacobs perfume listing",
    "category": "beauty",
    "for": [
     "her"
@@ -986,66 +805,6 @@
     "birthday",
     "anniversary",
     "valentines"
-   ]
-  },
-  {
-   "id": "very-jimmy-choo-fever-edp-60ml",
-   "title": "Jimmy Choo Fever Eau de Parfum 60ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/jimmy-choo-fever-eau-de-parfum-60ml/1600366341.prd",
-   "price": 54,
-   "was": 72,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £18; price checked on Very's health & beauty offers listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
-  },
-  {
-   "id": "very-oral-b-io2-duo-night-black-calm-pink",
-   "title": "Oral-B iO2 Electric Toothbrush Twin Pack, Night Black & Calm Pink",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/oral-b-io2-night-black-amp-calm-pink-electric-toothbrushes/1601132647.prd",
-   "price": 60,
-   "was": 170,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Two toothbrushes; save £110; price checked on Very's health & beauty offers listing",
-   "category": "beauty",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "very-lustre-revive-led-face-mask-pink",
-   "title": "Lustre Revive LED Face Mask, Bloom Pink",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/lustre-revive-led-face-mask-bloom-pink/1601387222.prd",
-   "price": 99,
-   "was": 199,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Half price; price checked on Very's health & beauty offers listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
    ]
   },
   {
@@ -1055,7 +814,7 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £50; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -1075,7 +834,7 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -1094,7 +853,7 @@
    "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537",
    "price": 99.99,
    "was": 179.99,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £80; price checked on John Lewis's headphone offers listing",
    "category": "tech",
@@ -1114,29 +873,9 @@
    "url": "https://www.johnlewis.com/shokz-opendots-one-bluetooth-true-wireless-open-ear-headphones/black/p114037919",
    "price": 99,
    "was": 149,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £50; price checked on John Lewis's headphone offers listing",
-   "category": "tech",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-shokz-openrun-black",
-   "title": "Shokz OpenRun Open-Ear Sports Headphones, Black",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/shokz-openrun-bluetooth-wireless-open-ear-headphones-usb-c-charging/black/p112598634",
-   "price": 89,
-   "was": 129.95,
-   "checked": "2026-12-04T06:33:40Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £40.95; price checked on John Lewis's headphone offers listing",
    "category": "tech",
    "for": [
     "her",
@@ -1154,13 +893,270 @@
    "url": "https://www.johnlewis.com/nothing-ear-a-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/black/p114184127",
    "price": 49,
    "was": 79,
-   "checked": "2026-12-04T06:33:40Z",
+   "checked": "2026-12-05T06:31:21Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £30; price checked on John Lewis's headphone offers listing",
    "category": "tech",
    "for": [
     "her",
     "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-oral-b-io3-duo-matt-black-ice-blue",
+   "title": "Oral-B iO3 Electric Toothbrush Duo Pack, Matt Black & Ice Blue",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd",
+   "price": 85,
+   "was": 260,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Two toothbrushes; save £175; price checked on Very's Oral-B toothbrush listing",
+   "category": "beauty",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-oral-b-io3-blush-pink-travel-case",
+   "title": "Oral-B iO3 Electric Toothbrush + Travel Case, Blush Pink",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io3-blush-pink-travel-case/1601321285.prd",
+   "price": 60,
+   "was": 160,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £100; price checked on Very's Oral-B toothbrush listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-oral-b-io-kids-disney-stitch",
+   "title": "Oral-B iO Kids Disney Stitch Electric Toothbrush",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd",
+   "price": 40,
+   "was": 100,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £60; includes travel case; price checked on Very's Oral-B toothbrush listing",
+   "category": "beauty",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-marc-jacobs-daisy-eau-so-fresh-edt-125ml",
+   "title": "MARC JACOBS Daisy Eau So Fresh Eau de Toilette 125ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml/1600313736.prd",
+   "price": 74,
+   "was": 104,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £30; price checked on Very's Marc Jacobs perfume listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-marc-jacobs-perfect-intense-edp-100ml",
+   "title": "MARC JACOBS Perfect Intense Eau de Parfum 100ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-perfect-intense-eau-de-parfum-100ml/1600631822.prd",
+   "price": 100,
+   "was": 138,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £38; price checked on Very's Marc Jacobs perfume listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-minecraft-dungeons-ii-deluxe-switch-2",
+   "title": "Minecraft Dungeons II: Deluxe Edition, Nintendo Switch 2 (PEGI 7)",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/nintendo-minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/1601289058.prd",
+   "price": 35.99,
+   "was": 39.99,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "PEGI 7; save £4; price checked on Very's Switch 2 games listing",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-lego-horizon-adventures-ps5",
+   "title": "LEGO Horizon Adventures, PS5 (PEGI 7)",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/lego-horizon-adventures-ps5/p112742370",
+   "price": 19.97,
+   "was": 24.97,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "PEGI 7; save £5; reduced to clear",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-shokz-openmove-grey",
+   "title": "Shokz OpenMove Open-Ear Wireless Headphones, Grey",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797",
+   "price": 55,
+   "was": 79,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £24; rated 4.5/5 on John Lewis (55 reviews)",
+   "category": "tech",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-carrera-first-mario-kart-racing-set",
+   "title": "Carrera FIRST Mario Kart Racing Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/9221983",
+   "price": 20,
+   "was": 35,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £15; rated 4.4/5 on Argos (161 reviews); stock depends on postcode",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-kids-backpack-20l",
+   "title": "Nike Kids' Backpack (20L)",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/kids-backpack-20l-rtN5Hv/FD2918-010",
+   "price": 20.99,
+   "was": 29.99,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £9; price checked on Nike's kids' sale listing",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-haaland-club-fleece-kids-hoodie",
+   "title": "Nike Erling Haaland Club Fleece Older Kids' Football Hoodie",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/erling-haaland-club-fleece-older-kids-nike-football-hoodie-wbjIcDWu/IO8328-477",
+   "price": 31.49,
+   "was": 44.99,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £13.50; price checked on Nike's kids' sale listing",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-younger-kids-dri-fit-tracksuit",
+   "title": "Nike Sportswear Lifestyle Essentials Younger Kids' 2-Piece Tracksuit",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/sportswear-lifestyle-essentials-younger-kids-dri-fit-2-piece-tracksuit-z8jr7t/FV3395-010",
+   "price": 24.49,
+   "was": 34.99,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Save £10.50; price checked on Nike's kids' sale listing",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-hot-wheels-mario-rc-motorcycle",
+   "title": "Hot Wheels Super Mario Bros Wheelie Mario RC Motorcycle",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/8177131",
+   "price": 18,
+   "was": 60,
+   "checked": "2026-12-05T06:31:21Z",
+   "added": "2026-12-05T06:31:21Z",
+   "note": "Less than half price at Argos (cheaper than Very's £24.99 today); stock depends on postcode",
+   "category": "toys",
+   "for": [
+    "kids"
    ],
    "occasions": [
     "christmas",

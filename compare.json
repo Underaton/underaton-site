@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:33:40Z",
+ "updated": "2026-12-05T06:31:21Z",
  "deals": {
   "boots-davidoff-cool-water-edt-75ml": {
    "offers": [
@@ -16,7 +16,7 @@
      "price": 25.0,
      "url": "https://superdrug.com/p/592758",
      "inStock": false,
-     "checked": "2026-12-04T06:33:40Z",
+     "checked": "2026-12-05T06:31:21Z",
      "note": "No longer available online; store collection only"
     }
    ],
@@ -28,46 +28,6 @@
    "blocked": [],
    "similar": {
     "category": "beauty"
-   }
-  },
-  "very-hot-wheels-mario-rc-motorcycle": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 24.99,
-     "url": "https://www.smythstoys.com/uk/p/255613",
-     "inStock": null,
-     "checked": "2026-12-01T06:35:00Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 60.0,
-     "url": "https://www.argos.co.uk/product/8177131",
-     "inStock": null,
-     "checked": "2026-12-01T06:35:00Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Smyths Toys",
-     "stars": 5.0,
-     "count": 3,
-     "url": "https://www.smythstoys.com/uk/p/255613"
-    },
-    {
-     "source": "Very",
-     "stars": 3.0,
-     "count": 2,
-     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "Smyths Toys",
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
    }
   },
   "footlocker-nike-air-max-90-baby-black": {
@@ -154,7 +114,7 @@
      "price": 7.5,
      "url": "https://superdrug.com/fragrance/fragrance-for-him/mens-aftershave/calvin-klein-defy-eau-de-parfum-100ml/p/821670",
      "inStock": false,
-     "note": "Page shows \u00a37.50 for 100ml (likely a pricing error) and says no longer available online",
+     "note": "Page shows £7.50 for 100ml (likely a pricing error) and says no longer available online",
      "checked": "2026-11-23T12:00:00Z"
     },
     {
@@ -187,7 +147,7 @@
      "url": "https://www.next.co.uk/style/ls112323/r15998",
      "inStock": null,
      "checked": "2026-12-01T06:35:00Z",
-     "note": "Was \u00a387 at Next"
+     "note": "Was £87 at Next"
     },
     {
      "retailer": "John Lewis",
@@ -195,7 +155,7 @@
      "url": "https://www.johnlewis.com/versace-pour-homme-dylan-blue-eau-de-toilette/p2873490",
      "inStock": null,
      "checked": "2026-11-25T06:32:51Z",
-     "note": "Page shows a \u00a355.50-\u00a364.32 range for 50ml/100ml; 100ml assumed to be the upper figure"
+     "note": "Page shows a £55.50-£64.32 range for 50ml/100ml; 100ml assumed to be the upper figure"
     },
     {
      "retailer": "LOOKFANTASTIC",
@@ -213,10 +173,10 @@
     },
     {
      "retailer": "Superdrug",
-     "price": 45.0,
+     "price": 48.0,
      "url": "https://www.superdrug.com/fragrance/fragrance-for-him/mens-aftershave/versace-dylan-blue-eau-de-toilette-100ml-vapo/p/711867",
      "inStock": false,
-     "checked": "2026-12-01T06:35:00Z",
+     "checked": "2026-12-05T06:31:21Z",
      "note": "No longer available online; store collection only"
     }
    ],
@@ -240,27 +200,6 @@
     "category": "beauty"
    }
   },
-  "footlocker-nike-air-max-270-black-blue": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.6,
-     "count": 2098,
-     "url": "https://www.nike.com/gb/t/air-max-270-shoes-fTat1UHa",
-     "note": "rating covers the Air Max 270 model across colourways"
-    }
-   ],
-   "checkedRetailers": [
-    "Nike",
-    "JD Sports"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Foot Locker style AH8050-036; Nike UK page did not list this colourway (other colourways \u00a372.49)"
-  },
   "argos-lego-wall-e-eve-43279": {
    "offers": [],
    "ratings": [
@@ -274,82 +213,6 @@
    "checkedRetailers": [],
    "blocked": []
   },
-  "dunelm-marvel-spider-man-cuddle-cushion": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Dunelm",
-     "stars": 4.8,
-     "count": 70,
-     "url": "https://www.dunelm.com/product/marvel-spider-man-cuddle-cushion-1000223522"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "home"
-   },
-   "notes": "Dunelm-exclusive licensed cushion; no other UK retailer page checked"
-  },
-  "argos-lego-batman-legacy-dark-knight-switch-2": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 29.99,
-     "url": "https://www.johnlewis.com/lego-batman-legacy-of-the-dark-knight-switch-2/p115001899",
-     "inStock": false,
-     "checked": "2026-12-02T12:57:13Z",
-     "note": "Out of stock online"
-    },
-    {
-     "retailer": "Very",
-     "price": 32.0,
-     "url": "https://www.very.co.uk/browse/gaming-games/character--batman/game-title--lego",
-     "inStock": null,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "Was \u00a347.99 at Very (seen on Very's LEGO Batman listing)"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.8,
-     "count": 4,
-     "url": "https://www.argos.co.uk/product/9585076"
-    }
-   ],
-   "checkedRetailers": [
-    "John Lewis",
-    "Currys",
-    "Very"
-   ],
-   "blocked": []
-  },
-  "very-lego-batman-legacy-dark-knight-ps5": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 29.99,
-     "url": "https://www.johnlewis.com/lego-batman-legacy-of-the-dark-knight-ps5/p114817098",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
-    },
-    {
-     "retailer": "Smyths Toys",
-     "price": 29.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/lego-games/lego-batman-legacy-of-the-dark-knight/lego-batman-legacy-of-the-dark-knight-standard-edition-ps5/p/256454",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "John Lewis",
-    "Currys",
-    "Smyths Toys"
-   ],
-   "blocked": []
-  },
   "footlocker-nike-air-max-phoenix-gs-black": {
    "offers": [],
    "ratings": [],
@@ -360,39 +223,36 @@
    "similar": {
     "category": "sport"
    },
-   "notes": "Nike lists other Air Max Phoenix older kids' colourways (e.g. \u00a362.99, was \u00a389.99); not this exact colourway"
+   "notes": "Nike lists other Air Max Phoenix older kids' colourways (e.g. £62.99, was £89.99); not this exact colourway"
   },
   "argos-paw-patrol-megasaurus-dino-vehicle": {
-   "offers": [],
+   "offers": [
+    {
+     "retailer": "Smyths Toys",
+     "price": 39.99,
+     "url": "https://www.smythstoys.com/uk/en-gb/toys/pre-school-and-electronic-learning/paw-patrol-toys/paw-patrol-the-dino-movie-vehicle-megasaurus-dino/p/258442",
+     "inStock": null,
+     "checked": "2026-12-05T06:31:21Z"
+    }
+   ],
    "ratings": [
     {
      "source": "Argos",
      "stars": 5.0,
      "count": 3,
      "url": "https://www.argos.co.uk/product/8513692"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "very-lego-horizon-adventures-switch": {
-   "offers": [
+    },
     {
-     "retailer": "Argos",
-     "price": 37.1,
-     "url": "https://www.argos.co.uk/product/4499899",
-     "inStock": null,
-     "checked": "2026-11-28T06:35:00Z"
+     "source": "Smyths Toys",
+     "stars": 3.4,
+     "count": 3,
+     "url": "https://www.smythstoys.com/uk/en-gb/toys/pre-school-and-electronic-learning/paw-patrol-toys/paw-patrol-the-dino-movie-vehicle-megasaurus-dino/p/258442"
     }
    ],
-   "ratings": [],
    "checkedRetailers": [
-    "Argos"
+    "Smyths Toys"
    ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
+   "blocked": []
   },
   "argos-starts-with-ends-with-game": {
    "offers": [],
@@ -404,12 +264,6 @@
      "url": "https://www.argos.co.uk/product/9231643"
     }
    ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "dunelm-liberty-house-toys-floor-rocker": {
-   "offers": [],
-   "ratings": [],
    "checkedRetailers": [],
    "blocked": []
   },
@@ -468,30 +322,6 @@
     "category": "gaming"
    },
    "notes": "Other retailers not checked today"
-  },
-  "argos-minecraft-dungeons-ii-deluxe-switch-2": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 35.99,
-     "url": "https://www.johnlewis.com/minecraft-dungeons-ii-deluxe-edition-switch-2/p115540807",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
-    },
-    {
-     "retailer": "Smyths Toys",
-     "price": 37.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/nintendo-switch-2-pre-order-games/minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/p/263445",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "John Lewis",
-    "Smyths Toys"
-   ],
-   "blocked": []
   },
   "argos-lego-creator-hummingbird-31384": {
    "offers": [],
@@ -584,6 +414,141 @@
     "Superdrug"
    ],
    "blocked": []
+  },
+  "argos-hot-wheels-mario-rc-motorcycle": {
+   "offers": [
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
+     "inStock": true,
+     "checked": "2026-12-05T06:31:21Z"
+    },
+    {
+     "retailer": "Smyths Toys",
+     "price": 24.99,
+     "url": "https://www.smythstoys.com/uk/p/255613",
+     "inStock": null,
+     "checked": "2026-12-05T06:31:21Z"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Smyths Toys",
+     "stars": 5.0,
+     "count": 3,
+     "url": "https://www.smythstoys.com/uk/p/255613"
+    }
+   ],
+   "checkedRetailers": [
+    "Very",
+    "Smyths Toys"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "toys"
+   }
+  },
+  "very-minecraft-dungeons-ii-deluxe-switch-2": {
+   "offers": [
+    {
+     "retailer": "Argos",
+     "price": 39.99,
+     "url": "https://www.argos.co.uk/product/9914379",
+     "inStock": null,
+     "checked": "2026-12-05T06:31:21Z"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Argos"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "gaming"
+   }
+  },
+  "jl-shokz-openmove-grey": {
+   "offers": [
+    {
+     "retailer": "Argos",
+     "price": 55.0,
+     "url": "https://www.argos.co.uk/product/9352766",
+     "inStock": null,
+     "checked": "2026-12-05T06:31:21Z"
+    },
+    {
+     "retailer": "Boots",
+     "price": 59.95,
+     "url": "https://boots.com/shokz-openmove-bone-conduction-sports-headphones-grey-10350785",
+     "inStock": true,
+     "checked": "2026-12-05T06:31:21Z"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "John Lewis",
+     "stars": 4.5,
+     "count": 55,
+     "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797"
+    },
+    {
+     "source": "Argos",
+     "stars": 4.6,
+     "count": 239,
+     "url": "https://www.argos.co.uk/product/9352766"
+    }
+   ],
+   "checkedRetailers": [
+    "Argos",
+    "Boots"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "tech"
+   }
+  },
+  "very-marc-jacobs-daisy-murakami-edp-50ml": {
+   "offers": [
+    {
+     "retailer": "John Lewis",
+     "price": 63.0,
+     "url": "https://www.johnlewis.com/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/p114542862",
+     "inStock": true,
+     "checked": "2026-12-05T06:31:21Z"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "John Lewis",
+     "stars": 4.8,
+     "count": 363,
+     "url": "https://www.johnlewis.com/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/p114542862"
+    }
+   ],
+   "checkedRetailers": [
+    "John Lewis"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "argos-carrera-first-mario-kart-racing-set": {
+   "offers": [],
+   "ratings": [
+    {
+     "source": "Argos",
+     "stars": 4.4,
+     "count": 161,
+     "url": "https://www.argos.co.uk/product/9221983"
+    }
+   ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "toys"
+   }
   }
  }
 }
