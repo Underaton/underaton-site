@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:31:21Z",
+ "updated": "2026-12-06T06:29:16Z",
  "deals": {
   "boots-davidoff-cool-water-edt-75ml": {
    "offers": [
@@ -199,19 +199,6 @@
    "similar": {
     "category": "beauty"
    }
-  },
-  "argos-lego-wall-e-eve-43279": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.9,
-     "count": 74,
-     "url": "https://www.argos.co.uk/product/7839793"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
   },
   "footlocker-nike-air-max-phoenix-gs-black": {
    "offers": [],
@@ -449,25 +436,6 @@
     "category": "toys"
    }
   },
-  "very-minecraft-dungeons-ii-deluxe-switch-2": {
-   "offers": [
-    {
-     "retailer": "Argos",
-     "price": 39.99,
-     "url": "https://www.argos.co.uk/product/9914379",
-     "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
-  },
   "jl-shokz-openmove-grey": {
    "offers": [
     {
@@ -544,6 +512,115 @@
      "url": "https://www.argos.co.uk/product/9221983"
     }
    ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "toys"
+   }
+  },
+  "jl-sonic-racing-crossworlds-ps5": {
+   "offers": [
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/browse/gaming-games/brand--playstation/platform--playstation-5",
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price seen on Very's PS5 games listing (was £39.99)"
+    },
+    {
+     "retailer": "Argos",
+     "price": 36.99,
+     "url": "https://www.argos.co.uk/product/7796300",
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Argos",
+     "stars": 4.9,
+     "count": 24,
+     "url": "https://www.argos.co.uk/product/7796300"
+    }
+   ],
+   "checkedRetailers": [
+    "Very",
+    "Argos"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "gaming"
+   }
+  },
+  "very-oral-b-io5-blush-pink": {
+   "offers": [
+    {
+     "retailer": "Superdrug",
+     "price": 87.99,
+     "url": "https://www.superdrug.com/electricals/electrical-toothbrush/oral-b-io5-blush-pink-electric-toothbrush/p/853890",
+     "inStock": false,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "No longer available online; in-store only"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Very",
+     "stars": 4.3,
+     "count": 6,
+     "url": "https://www.very.co.uk/oral-b-io5-blush-pink-electric-toothbrush/1601189968.prd"
+    }
+   ],
+   "checkedRetailers": [
+    "Superdrug"
+   ],
+   "blocked": [
+    "Currys"
+   ],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "very-oral-b-io2-calm-pink": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "very-cod-black-ops-7-ps5": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "gaming"
+   }
+  },
+  "argos-pokemon-carry-case-lighthouse-playset": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "toys"
+   }
+  },
+  "argos-pokemon-battle-arena-eevee-ralts": {
+   "offers": [],
+   "ratings": [],
    "checkedRetailers": [],
    "blocked": [],
    "similar": {

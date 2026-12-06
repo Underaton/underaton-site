@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:31:21Z",
+ "updated": "2026-12-06T06:29:16Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -499,12 +499,11 @@
    "offers": [
     {
      "retailer": "John Lewis",
-     "price": 74.99,
+     "price": 59.99,
      "was": 0,
      "url": "https://johnlewis.com/mario-kart-world-switch-2/p113587794",
-     "inStock": false,
-     "checked": "2026-12-02T12:57:13Z",
-     "note": "Out of stock online"
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -598,11 +597,12 @@
     },
     {
      "retailer": "Very",
-     "price": 35.99,
+     "price": 37.99,
      "was": 39.99,
      "url": "https://www.very.co.uk/nintendo-minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/1601289058.prd",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price seen on Very's Switch 2 games listing"
     }
    ]
   },
@@ -673,12 +673,12 @@
     },
     {
      "retailer": "Very",
-     "url": "https://www.very.co.uk/browse/gaming-games/character--batman/game-title--lego",
+     "url": "https://www.very.co.uk/nintendo-legoreg-batmantrade-legacy-of-the-dark-knight-nintendo-switch-2/1601175563.prd",
      "price": 46.0,
      "was": 47.99,
-     "checked": "2026-12-05T06:31:21Z",
+     "checked": "2026-12-06T06:29:16Z",
      "inStock": null,
-     "note": "Price seen on Very's LEGO Batman listing"
+     "note": "Price seen on Very's LEGO games listing"
     }
    ]
   },
@@ -704,19 +704,28 @@
     {
      "retailer": "John Lewis",
      "price": 20.0,
-     "was": 0,
+     "was": 35.99,
      "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
-     "inStock": false,
-     "checked": "2026-12-02T12:57:13Z",
-     "note": "Out of stock online"
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price matched"
     },
     {
      "retailer": "Argos",
-     "price": 20.99,
+     "price": 36.99,
      "was": 0,
      "url": "https://www.argos.co.uk/product/7796300",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-06T06:29:16Z"
+    },
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "was": 39.99,
+     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price seen on Very's PS5 games listing"
     }
    ]
   },
@@ -754,6 +763,15 @@
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/pre-order-games/playstation-5-pre-order-games/grand-theft-auto-vi-ps5/p/263307",
      "inStock": null,
      "checked": "2026-12-02T12:57:13Z"
+    },
+    {
+     "retailer": "Very",
+     "price": 64.99,
+     "was": 69.99,
+     "url": "https://www.very.co.uk/playstation-grand-theft-auto-vi-playstationreg5/1601175470.prd",
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price seen on Very's PS5 games listing"
     }
    ]
   },
@@ -815,11 +833,12 @@
     },
     {
      "retailer": "Very",
-     "price": 59.99,
-     "was": 0,
+     "price": 58.99,
+     "was": 59.99,
      "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
-     "inStock": true,
-     "checked": "2026-12-02T12:57:13Z"
+     "inStock": null,
+     "checked": "2026-12-06T06:29:16Z",
+     "note": "Price seen on Very's PS5 games listing"
     }
    ]
   },

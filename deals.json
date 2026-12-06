@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:31:21Z",
+ "updated": "2026-12-06T06:29:16Z",
  "deals": [
   {
    "id": "argos-starts-with-ends-with-game",
@@ -65,33 +65,13 @@
    ]
   },
   {
-   "id": "dunelm-kids-bluey-toy-storage-unit",
-   "title": "Dunelm Kids' Bluey Toy Storage Unit",
-   "retailer": "Dunelm",
-   "url": "https://www.dunelm.com/product/kids-bluey-toy-storage-unit-1000266752?defaultSkuId=30994298",
-   "price": 34.3,
-   "was": 49.0,
-   "note": "30% off at Dunelm",
-   "category": "home",
-   "for": [
-    "kids",
-    "home"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-26T12:55:00Z"
-  },
-  {
    "id": "jl-bosch-ergomixx-hand-blender",
    "title": "Bosch ErgoMixx MS6CA4150G 800W Hand Blender, White",
    "retailer": "John Lewis",
    "url": "https://www.johnlewis.com/bosch-ms6ca4150g-ergomixx-800w-hand-blender-white/p4879244",
    "price": 34.99,
    "was": 69.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-11-17T22:27:30Z",
    "note": "Half price; rated 4.7/5 on John Lewis (294 reviews)",
    "category": "kitchen",
@@ -101,25 +81,6 @@
    "occasions": [
     "christmas",
     "housewarming",
-    "birthday"
-   ]
-  },
-  {
-   "id": "argos-lego-wall-e-eve-43279",
-   "title": "LEGO Disney Pixar WALL-E and EVE Set 43279",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/7839793",
-   "price": 40.0,
-   "was": 60.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-20T06:30:00Z",
-   "note": "Save 1/3; rated 4.9/5 on Argos (74 reviews); stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
     "birthday"
    ]
   },
@@ -523,7 +484,7 @@
    "url": "https://www.footlocker.co.uk/en/product/model/nike-air-max-90/206429.html",
    "price": 100.0,
    "was": 134.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-11-28T06:35:00Z",
    "note": "Price dropped from £134.99; choose Black-Black-Black (other colours vary); check your size",
    "category": "sport",
@@ -586,7 +547,7 @@
    "url": "https://www.very.co.uk/nintendo-lego-marvel-super-heroes-2-code-in-box-nintendo-switch/1600778168.prd",
    "price": 11.99,
    "was": 15.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-11-30T06:32:12Z",
    "note": "PEGI 7; code in box; save £4; in stock on Very",
    "category": "gaming",
@@ -793,7 +754,7 @@
    "url": "https://www.very.co.uk/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/1601288572.prd",
    "price": 39,
    "was": 90,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £51; limited edition; price checked on Very's Marc Jacobs perfume listing",
    "category": "beauty",
@@ -814,7 +775,7 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £50; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -913,7 +874,7 @@
    "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd",
    "price": 85,
    "was": 260,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Two toothbrushes; save £175; price checked on Very's Oral-B toothbrush listing",
    "category": "beauty",
@@ -927,32 +888,13 @@
    ]
   },
   {
-   "id": "very-oral-b-io3-blush-pink-travel-case",
-   "title": "Oral-B iO3 Electric Toothbrush + Travel Case, Blush Pink",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/oral-b-io3-blush-pink-travel-case/1601321285.prd",
-   "price": 60,
-   "was": 160,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £100; price checked on Very's Oral-B toothbrush listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
    "id": "very-oral-b-io-kids-disney-stitch",
    "title": "Oral-B iO Kids Disney Stitch Electric Toothbrush",
    "retailer": "Very",
    "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd",
    "price": 40,
    "was": 100,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Save £60; includes travel case; price checked on Very's Oral-B toothbrush listing",
    "category": "beauty",
@@ -965,34 +907,13 @@
    ]
   },
   {
-   "id": "very-marc-jacobs-daisy-eau-so-fresh-edt-125ml",
-   "title": "MARC JACOBS Daisy Eau So Fresh Eau de Toilette 125ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml/1600313736.prd",
-   "price": 74,
-   "was": 104,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £30; price checked on Very's Marc Jacobs perfume listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
-  },
-  {
    "id": "very-marc-jacobs-perfect-intense-edp-100ml",
    "title": "MARC JACOBS Perfect Intense Eau de Parfum 100ml",
    "retailer": "Very",
    "url": "https://www.very.co.uk/marc-jacobs-perfect-intense-eau-de-parfum-100ml/1600631822.prd",
    "price": 100,
    "was": 138,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-06T06:29:16Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Save £38; price checked on Very's Marc Jacobs perfume listing",
    "category": "beauty",
@@ -1004,26 +925,6 @@
     "birthday",
     "anniversary",
     "valentines"
-   ]
-  },
-  {
-   "id": "very-minecraft-dungeons-ii-deluxe-switch-2",
-   "title": "Minecraft Dungeons II: Deluxe Edition, Nintendo Switch 2 (PEGI 7)",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/nintendo-minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2/1601289058.prd",
-   "price": 35.99,
-   "was": 39.99,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "PEGI 7; save £4; price checked on Very's Switch 2 games listing",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
    ]
   },
   {
@@ -1160,6 +1061,146 @@
    ],
    "occasions": [
     "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-oral-b-io5-blush-pink",
+   "title": "Oral-B iO5 Electric Toothbrush, Blush Pink",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io5-blush-pink-electric-toothbrush/1601189968.prd",
+   "price": 95,
+   "was": 280,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "Save £185; rated 4.3/5 on Very (6 reviews); price checked on Very's Oral-B listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "mothers-day"
+   ]
+  },
+  {
+   "id": "very-oral-b-io2-calm-pink",
+   "title": "Oral-B iO2 Electric Toothbrush, Calm Pink",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-io2-calm-pink-electric-toothbrush/1601189972.prd",
+   "price": 45,
+   "was": 100,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "Save £55; price checked on Very's electric toothbrush listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml",
+   "title": "MARC JACOBS Daisy Ever So Fresh Eau de Parfum 125ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-daisy-ever-so-fresh-eau-de-parfum-125ml/1600785478.prd",
+   "price": 84,
+   "was": 119,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "Save £35; price checked on Very's Marc Jacobs perfume listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "very-cod-black-ops-7-ps5",
+   "title": "Call of Duty: Black Ops 7, PS5 (PEGI 18)",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/playstation-call-of-dutyreg-black-opsnbsp7-playstationreg5/1601175535.prd",
+   "price": 26.99,
+   "was": 57,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "PEGI 18; save £30.01; price checked on Very's PS5 games listing",
+   "category": "gaming",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "fathers-day"
+   ]
+  },
+  {
+   "id": "jl-sonic-racing-crossworlds-ps5",
+   "title": "Sonic Racing: CrossWorlds, PS5 (PEGI 3)",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
+   "price": 20,
+   "was": 35.99,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "PEGI 3; save £15.99 (John Lewis price match); cheaper than Very (£24.99) and Argos (£36.99) today",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-pokemon-carry-case-lighthouse-playset",
+   "title": "Pokémon Carry Case Lighthouse Playset",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/8975962",
+   "price": 30,
+   "was": 40,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "Save 25%; price checked on Argos's Pokémon toys listing; stock depends on postcode",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-pokemon-battle-arena-eevee-ralts",
+   "title": "Pokémon Battle Arena Eevee and Ralts Disc Showdown Game",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/9527223",
+   "price": 18.75,
+   "was": 25,
+   "checked": "2026-12-06T06:29:16Z",
+   "added": "2026-12-06T06:29:16Z",
+   "note": "Save 25%; price checked on Argos's Pokémon toys listing; stock depends on postcode",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
     "birthday"
    ]
   }
