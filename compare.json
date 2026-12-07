@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-06T06:29:16Z",
+ "updated": "2026-12-07T06:30:41Z",
  "deals": {
-  "boots-davidoff-cool-water-edt-75ml": {
-   "offers": [
-    {
-     "retailer": "LOOKFANTASTIC",
-     "price": 30.0,
-     "url": "https://lookfantastic.com/p/davidoff-cool-water-eau-de-toilette-75ml/11079879",
-     "inStock": false,
-     "checked": "2026-11-30T06:32:12Z",
-     "note": "75ml sold out"
-    },
-    {
-     "retailer": "Superdrug",
-     "price": 25.0,
-     "url": "https://superdrug.com/p/592758",
-     "inStock": false,
-     "checked": "2026-12-05T06:31:21Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug",
-    "LOOKFANTASTIC"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
     {
@@ -107,99 +78,6 @@
    },
    "notes": "Currys page loaded but no price shown"
   },
-  "boots-calvin-klein-defy-edp-100ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 7.5,
-     "url": "https://superdrug.com/fragrance/fragrance-for-him/mens-aftershave/calvin-klein-defy-eau-de-parfum-100ml/p/821670",
-     "inStock": false,
-     "note": "Page shows £7.50 for 100ml (likely a pricing error) and says no longer available online",
-     "checked": "2026-11-23T12:00:00Z"
-    },
-    {
-     "retailer": "LOOKFANTASTIC",
-     "price": 68.25,
-     "url": "https://lookfantastic.com/p/calvin-klein-defy-various-sizes/13972621",
-     "inStock": false,
-     "checked": "2026-11-30T06:32:12Z",
-     "note": "100ml EDP sold out"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug",
-    "John Lewis",
-    "LOOKFANTASTIC",
-    "Next"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   },
-   "notes": "John Lewis 100ml unavailable, no price shown; Next result was the EDT, not EDP; Superdrug shows 1391 reviews but no average"
-  },
-  "boots-versace-dylan-blue-edt-100ml": {
-   "offers": [
-    {
-     "retailer": "Next",
-     "price": 78.0,
-     "url": "https://www.next.co.uk/style/ls112323/r15998",
-     "inStock": null,
-     "checked": "2026-12-01T06:35:00Z",
-     "note": "Was £87 at Next"
-    },
-    {
-     "retailer": "John Lewis",
-     "price": 64.32,
-     "url": "https://www.johnlewis.com/versace-pour-homme-dylan-blue-eau-de-toilette/p2873490",
-     "inStock": null,
-     "checked": "2026-11-25T06:32:51Z",
-     "note": "Page shows a £55.50-£64.32 range for 50ml/100ml; 100ml assumed to be the upper figure"
-    },
-    {
-     "retailer": "LOOKFANTASTIC",
-     "price": 72.0,
-     "url": "https://www.lookfantastic.com/p/versace-dylan-blue-eau-de-toilette-100ml/11315783/",
-     "inStock": true,
-     "checked": "2026-11-30T06:32:12Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 76.0,
-     "url": "https://www.argos.co.uk/product/1308268",
-     "inStock": null,
-     "checked": "2026-11-28T06:35:00Z"
-    },
-    {
-     "retailer": "Superdrug",
-     "price": 48.0,
-     "url": "https://www.superdrug.com/fragrance/fragrance-for-him/mens-aftershave/versace-dylan-blue-eau-de-toilette-100ml-vapo/p/711867",
-     "inStock": false,
-     "checked": "2026-12-05T06:31:21Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.5,
-     "count": 144,
-     "url": "https://www.johnlewis.com/versace-pour-homme-dylan-blue-eau-de-toilette/p2873490"
-    }
-   ],
-   "checkedRetailers": [
-    "Superdrug",
-    "John Lewis",
-    "Next",
-    "LOOKFANTASTIC",
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "footlocker-nike-air-max-phoenix-gs-black": {
    "offers": [],
    "ratings": [],
@@ -211,35 +89,6 @@
     "category": "sport"
    },
    "notes": "Nike lists other Air Max Phoenix older kids' colourways (e.g. £62.99, was £89.99); not this exact colourway"
-  },
-  "argos-paw-patrol-megasaurus-dino-vehicle": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 39.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/toys/pre-school-and-electronic-learning/paw-patrol-toys/paw-patrol-the-dino-movie-vehicle-megasaurus-dino/p/258442",
-     "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 5.0,
-     "count": 3,
-     "url": "https://www.argos.co.uk/product/8513692"
-    },
-    {
-     "source": "Smyths Toys",
-     "stars": 3.4,
-     "count": 3,
-     "url": "https://www.smythstoys.com/uk/en-gb/toys/pre-school-and-electronic-learning/paw-patrol-toys/paw-patrol-the-dino-movie-vehicle-megasaurus-dino/p/258442"
-    }
-   ],
-   "checkedRetailers": [
-    "Smyths Toys"
-   ],
-   "blocked": []
   },
   "argos-starts-with-ends-with-game": {
    "offers": [],
@@ -280,26 +129,6 @@
     "category": "sport"
    }
   },
-  "boots-boss-bottled-edt-100ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 59.15,
-     "url": "https://www.superdrug.com/p/622027",
-     "inStock": false,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "very-lego-marvel-super-heroes-2-switch": {
    "offers": [],
    "ratings": [],
@@ -310,113 +139,21 @@
    },
    "notes": "Other retailers not checked today"
   },
-  "argos-lego-creator-hummingbird-31384": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 5.0,
-     "count": 16,
-     "url": "https://www.argos.co.uk/product/8298759"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "argos-lego-botanicals-peace-lily-11504": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.5,
-     "count": 11,
-     "url": "https://www.argos.co.uk/product/7952182"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "footlocker-nike-air-force-1-low-ps-malachite": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "boots-rabanne-1-million-edt-100ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 63.7,
-     "url": "https://superdrug.com/p/521195",
-     "inStock": false,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "No longer available online; store collection only"
-    },
-    {
-     "retailer": "The Perfume Shop",
-     "price": 79.99,
-     "url": "https://www.theperfumeshop.com/rabanne/1-million/eau-de-toilette-spray/p/1078047",
-     "inStock": null,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "Reference price shown as RRP"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug",
-    "The Perfume Shop"
-   ],
-   "blocked": []
-  },
-  "boots-rabanne-phantom-edt-100ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 88.2,
-     "url": "https://www.superdrug.com/fragrance/fragrance-for-him/mens-aftershave/rabanne-phantom-eau-de-toilette-100ml/p/811293",
-     "inStock": false,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug"
-   ],
-   "blocked": []
-  },
-  "boots-armani-stronger-with-you-intensely-edp-100ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 84.0,
-     "url": "https://www.superdrug.com/p/774339",
-     "inStock": false,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug"
-   ],
-   "blocked": []
-  },
   "argos-hot-wheels-mario-rc-motorcycle": {
    "offers": [
-    {
-     "retailer": "Very",
-     "price": 24.99,
-     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
-     "inStock": true,
-     "checked": "2026-12-05T06:31:21Z"
-    },
     {
      "retailer": "Smyths Toys",
      "price": 24.99,
      "url": "https://www.smythstoys.com/uk/p/255613",
      "inStock": null,
      "checked": "2026-12-05T06:31:21Z"
+    },
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
+     "inStock": true,
+     "checked": "2026-12-07T06:30:41Z"
     }
    ],
    "ratings": [
@@ -425,6 +162,12 @@
      "stars": 5.0,
      "count": 3,
      "url": "https://www.smythstoys.com/uk/p/255613"
+    },
+    {
+     "source": "Very",
+     "stars": 3.0,
+     "count": 2,
+     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd"
     }
    ],
    "checkedRetailers": [
@@ -439,32 +182,32 @@
   "jl-shokz-openmove-grey": {
    "offers": [
     {
-     "retailer": "Argos",
-     "price": 55.0,
-     "url": "https://www.argos.co.uk/product/9352766",
-     "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
-    },
-    {
      "retailer": "Boots",
      "price": 59.95,
      "url": "https://boots.com/shokz-openmove-bone-conduction-sports-headphones-grey-10350785",
      "inStock": true,
      "checked": "2026-12-05T06:31:21Z"
+    },
+    {
+     "retailer": "Argos",
+     "price": 55.0,
+     "url": "https://www.argos.co.uk/product/9352766",
+     "inStock": null,
+     "checked": "2026-12-07T06:30:41Z"
     }
    ],
    "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.5,
-     "count": 55,
-     "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797"
-    },
     {
      "source": "Argos",
      "stars": 4.6,
      "count": 239,
      "url": "https://www.argos.co.uk/product/9352766"
+    },
+    {
+     "source": "John Lewis",
+     "stars": 4.5,
+     "count": 55,
+     "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797"
     }
    ],
    "checkedRetailers": [
@@ -502,38 +245,22 @@
     "category": "beauty"
    }
   },
-  "argos-carrera-first-mario-kart-racing-set": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.4,
-     "count": 161,
-     "url": "https://www.argos.co.uk/product/9221983"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
-   }
-  },
   "jl-sonic-racing-crossworlds-ps5": {
    "offers": [
-    {
-     "retailer": "Very",
-     "price": 24.99,
-     "url": "https://www.very.co.uk/browse/gaming-games/brand--playstation/platform--playstation-5",
-     "inStock": null,
-     "checked": "2026-12-06T06:29:16Z",
-     "note": "Price seen on Very's PS5 games listing (was £39.99)"
-    },
     {
      "retailer": "Argos",
      "price": 36.99,
      "url": "https://www.argos.co.uk/product/7796300",
      "inStock": null,
      "checked": "2026-12-06T06:29:16Z"
+    },
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
+     "inStock": null,
+     "checked": "2026-12-07T06:30:41Z",
+     "note": "Price seen on Very's PS5 games listing"
     }
    ],
    "ratings": [
@@ -560,7 +287,7 @@
      "price": 87.99,
      "url": "https://www.superdrug.com/electricals/electrical-toothbrush/oral-b-io5-blush-pink-electric-toothbrush/p/853890",
      "inStock": false,
-     "checked": "2026-12-06T06:29:16Z",
+     "checked": "2026-12-07T06:30:41Z",
      "note": "No longer available online; in-store only"
     }
    ],
@@ -625,6 +352,154 @@
    "blocked": [],
    "similar": {
     "category": "toys"
+   }
+  },
+  "jl-marshall-motif-ii-anc-earbuds": {
+   "offers": [],
+   "ratings": [
+    {
+     "source": "John Lewis",
+     "stars": 4.4,
+     "count": 45,
+     "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537"
+    }
+   ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "tech"
+   }
+  },
+  "very-oral-b-io3-duo-matt-black-ice-blue": {
+   "offers": [],
+   "ratings": [
+    {
+     "source": "Very",
+     "stars": 4.4,
+     "count": 9,
+     "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd"
+    }
+   ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "very-oral-b-io-kids-disney-stitch": {
+   "offers": [],
+   "ratings": [
+    {
+     "source": "Very",
+     "stars": 5.0,
+     "count": 63,
+     "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd"
+    }
+   ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "very-sonic-superstars-ps5": {
+   "offers": [
+    {
+     "retailer": "Smyths Toys",
+     "price": 14.99,
+     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/sonic-superstars/sonic-superstars-ps5/p/229674",
+     "inStock": null,
+     "checked": "2026-12-07T06:30:41Z"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Smyths Toys",
+     "stars": 4.7,
+     "count": 10,
+     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/sonic-superstars/sonic-superstars-ps5/p/229674"
+    }
+   ],
+   "checkedRetailers": [
+    "Smyths Toys"
+   ],
+   "blocked": [],
+   "similar": {
+    "category": "gaming"
+   }
+  },
+  "argos-old-spice-treasure-chest-giftset": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [
+    "Boots"
+   ],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "argos-nivea-men-time-to-be-epic-giftset": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "argos-olay-regenerist-day-night-giftset": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "beauty"
+   }
+  },
+  "footlocker-nike-dunk-low-gs-white-black": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "sport"
+   }
+  },
+  "footlocker-nike-cosmic-runner-gs-black": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "sport"
+   }
+  },
+  "footlocker-nike-air-force-1-low-gs-white-black": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "sport"
+   }
+  },
+  "footlocker-nike-p-6000-gs-neutral-olive": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "sport"
+   }
+  },
+  "footlocker-nike-air-max-tuned-1-gs-black-red": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "similar": {
+    "category": "sport"
    }
   }
  }

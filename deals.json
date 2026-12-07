@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:29:16Z",
+ "updated": "2026-12-07T06:30:41Z",
  "deals": [
   {
    "id": "argos-starts-with-ends-with-game",
@@ -8,7 +8,7 @@
    "url": "https://www.argos.co.uk/product/9231643",
    "price": 14.65,
    "was": 22.0,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-11-27T06:35:00Z",
    "note": "Save 1/3; stock depends on postcode",
    "category": "toys",
@@ -24,35 +24,13 @@
    ]
   },
   {
-   "id": "boots-davidoff-cool-water-edt-75ml",
-   "title": "Davidoff Cool Water Eau de Toilette 75ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/davidoff-cool-water-eau-de-toilette-spray-75ml-10012062",
-   "price": 22.5,
-   "was": 45.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-22T12:54:42Z",
-   "note": "Half price; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ]
-  },
-  {
    "id": "footlocker-nike-air-max-90-baby-black",
    "title": "Nike Air Max 90 Baby Shoes, Black",
    "retailer": "Foot Locker",
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
    "price": 28.0,
    "was": 59.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-11-22T12:54:42Z",
    "note": "Price dropped from £59.99; baby sizes 1.5-9.5",
    "category": "sport",
@@ -85,73 +63,13 @@
    ]
   },
   {
-   "id": "argos-paw-patrol-megasaurus-dino-vehicle",
-   "title": "PAW Patrol The Dino Movie Megasaurus Dino Vehicle",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/8513692",
-   "price": 40.0,
-   "was": 60.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-23T17:57:59Z",
-   "note": "DreamToys 2026 top toy; stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "footlocker-nike-air-force-1-low-gs-white",
-   "title": "Nike Air Force 1 Low Grade School Shoes, Triple White",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316732933904.html",
-   "price": 45.0,
-   "was": 69.99,
-   "note": "Save £24.99; older kids' sizes",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-23T12:55:42Z"
-  },
-  {
-   "id": "boots-calvin-klein-defy-edp-100ml",
-   "title": "Calvin Klein Defy Eau de Parfum for Men 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/calvin-klein-defy-eau-de-parfum-for-men-100ml-10313419",
-   "price": 49.0,
-   "was": 79.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-22T12:54:42Z",
-   "note": "Save £30; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ]
-  },
-  {
    "id": "footlocker-nike-air-max-phoenix-gs-black",
    "title": "Nike Air Max Phoenix Grade School Shoes, Black/Anthracite",
    "retailer": "Foot Locker",
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-phoenix-grade-school-shoes/197018.html",
    "price": 55.0,
    "was": 89.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-11-26T06:35:00Z",
    "note": "Save £34.99; choose Black/Black/Anthracite",
    "category": "sport",
@@ -161,47 +79,6 @@
    "occasions": [
     "christmas",
     "birthday"
-   ]
-  },
-  {
-   "id": "footlocker-adidas-samba-jp-gs-dark-blue",
-   "title": "adidas Samba JP Grade School Shoes, Dark Blue/Silver/Gum",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/product/model/adidas-samba-jp-grade-school-shoes/193610.html",
-   "price": 55.0,
-   "was": 74.99,
-   "note": "Save £19.99; older kids' sizes 3.5-6.5",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-26T12:55:00Z"
-  },
-  {
-   "id": "boots-versace-dylan-blue-edt-100ml",
-   "title": "Versace Dylan Blue Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/versace-dylan-blue-eau-de-toilette-100ml-10218371",
-   "price": 57.99,
-   "was": 87.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-22T12:54:42Z",
-   "note": "Save £29; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
    ]
   },
   {
@@ -498,56 +375,13 @@
    ]
   },
   {
-   "id": "boots-boss-bottled-edt-100ml",
-   "title": "BOSS Bottled Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/boss-bottled-eau-de-toilette-100ml-10012151",
-   "price": 57.0,
-   "was": 84.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-29T06:35:00Z",
-   "note": "Save £27; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day",
-    "anniversary"
-   ]
-  },
-  {
-   "id": "boots-prada-luna-rossa-sport-edt-100ml",
-   "title": "Prada Luna Rossa Sport Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/prada-luna-rossa-sport-eau-de-toilette-100ml-10298595",
-   "price": 80.75,
-   "was": 95.0,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-11-29T12:30:00Z",
-   "note": "Save £14.25; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ]
-  },
-  {
    "id": "very-lego-marvel-super-heroes-2-switch",
    "title": "LEGO Marvel Super Heroes 2, Nintendo Switch (PEGI 7)",
    "retailer": "Very",
    "url": "https://www.very.co.uk/nintendo-lego-marvel-super-heroes-2-code-in-box-nintendo-switch/1600778168.prd",
    "price": 11.99,
    "was": 15.99,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-11-30T06:32:12Z",
    "note": "PEGI 7; code in box; save £4; in stock on Very",
    "category": "gaming",
@@ -568,28 +402,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
    "price": 50.0,
    "was": 89.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-01T06:35:00Z",
-   "note": "Save £39.99; price checked on Foot Locker's kids sale listing; older kids' sizes",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "footlocker-adidas-gazelle-ps-magic-beige",
-   "title": "adidas Gazelle Pre School Shoes, Magic Beige/Clear Pink",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/en/product/adidas-gazelle-pre-school-shoes/316479788404.html",
-   "price": 25.0,
-   "was": 39.99,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-01T06:35:00Z",
-   "note": "Save £14.99; price checked on Foot Locker's kids sale listing; younger kids' sizes",
+   "note": "Save £39.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
    "for": [
     "kids"
@@ -606,7 +421,7 @@
    "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
    "price": 17.5,
    "was": 35.0,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-01T06:35:00Z",
    "note": "Half price (clearance) at Dunelm",
    "category": "kitchen",
@@ -620,141 +435,13 @@
    ]
   },
   {
-   "id": "boots-rabanne-1-million-edt-100ml",
-   "title": "Rabanne 1 Million Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/christmas-weekly-offers/paco-rabanne-1-million-eau-de-toilette-100ml-10079408",
-   "price": 76.5,
-   "was": 90.0,
-   "note": "Save £13.50; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-01T12:52:14Z"
-  },
-  {
-   "id": "boots-armani-stronger-with-you-intensely-edp-100ml",
-   "title": "Emporio Armani Stronger With You Intensely Eau de Parfum 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/emporio-armani-stronger-with-you-intensely-eau-de-parfum-100ml-10259448",
-   "price": 71.25,
-   "was": 95.0,
-   "note": "25% off; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-01T12:52:14Z"
-  },
-  {
-   "id": "boots-rabanne-phantom-edt-100ml",
-   "title": "Rabanne Phantom Eau de Toilette 100ml",
-   "retailer": "Boots",
-   "url": "https://boots.com/paco-rabanne-100ml-phantom-eau-de-toilette-10299386",
-   "price": 83.3,
-   "was": 98.0,
-   "note": "Save £14.70; in stock",
-   "category": "beauty",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines",
-    "fathers-day"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-01T12:52:14Z"
-  },
-  {
-   "id": "argos-lego-creator-hummingbird-31384",
-   "title": "LEGO Creator 3in1 Wild Animals: Colourful Hummingbird 31384",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/8298759",
-   "price": 20.0,
-   "was": 25.0,
-   "note": "Save 20%; rated 5/5 on Argos (16 reviews); stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids",
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-02T12:57:13Z"
-  },
-  {
-   "id": "argos-lego-botanicals-peace-lily-11504",
-   "title": "LEGO Botanicals Peace Lily Artificial Plant Set 11504",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/7952182",
-   "price": 36.0,
-   "was": 55.0,
-   "note": "Save 1/3; rated 4.5/5 on Argos (11 reviews); stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "her",
-    "home"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "mothers-day",
-    "housewarming"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-02T12:57:13Z"
-  },
-  {
-   "id": "footlocker-nike-air-force-1-low-ps-malachite",
-   "title": "Nike Air Force 1 Low Pre School Shoes, Malachite/White/Black",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-pre-school-shoes/316475862104.html",
-   "price": 29.45,
-   "was": 58.89,
-   "note": "Price dropped from £58.89; younger kids' sizes",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ],
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-02T12:57:13Z"
-  },
-  {
    "id": "very-marc-jacobs-daisy-murakami-edp-50ml",
    "title": "MARC JACOBS Daisy Murakami Pink Limited-Edition EDP 50ml",
    "retailer": "Very",
    "url": "https://www.very.co.uk/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/1601288572.prd",
    "price": 39,
    "was": 90,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £51; limited edition; price checked on Very's Marc Jacobs perfume listing",
    "category": "beauty",
@@ -775,7 +462,7 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Save £50; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -795,7 +482,7 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -814,49 +501,9 @@
    "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537",
    "price": 99.99,
    "was": 179.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Save £80; price checked on John Lewis's headphone offers listing",
-   "category": "tech",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-shokz-opendots-one-black",
-   "title": "Shokz OpenDots ONE Open-Ear Earbuds, Black",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/shokz-opendots-one-bluetooth-true-wireless-open-ear-headphones/black/p114037919",
-   "price": 99,
-   "was": 149,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £50; price checked on John Lewis's headphone offers listing",
-   "category": "tech",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-nothing-ear-a-black",
-   "title": "Nothing Ear (a) Noise Cancelling Earbuds, Black",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/nothing-ear-a-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/black/p114184127",
-   "price": 49,
-   "was": 79,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £30; price checked on John Lewis's headphone offers listing",
+   "note": "Save £80; rated 4.4/5 on John Lewis (45 reviews)",
    "category": "tech",
    "for": [
     "her",
@@ -874,9 +521,9 @@
    "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd",
    "price": 85,
    "was": 260,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Two toothbrushes; save £175; price checked on Very's Oral-B toothbrush listing",
+   "note": "Two toothbrushes; save £175; rated 4.4/5 on Very (9 reviews); price checked on Very's electric toothbrush listing",
    "category": "beauty",
    "for": [
     "her",
@@ -894,9 +541,9 @@
    "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd",
    "price": 40,
    "was": 100,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Save £60; includes travel case; price checked on Very's Oral-B toothbrush listing",
+   "note": "Save £60; includes travel case; rated 5/5 on Very (63 reviews); price checked on Very's electric toothbrush listing",
    "category": "beauty",
    "for": [
     "kids"
@@ -907,34 +554,13 @@
    ]
   },
   {
-   "id": "very-marc-jacobs-perfect-intense-edp-100ml",
-   "title": "MARC JACOBS Perfect Intense Eau de Parfum 100ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/marc-jacobs-perfect-intense-eau-de-parfum-100ml/1600631822.prd",
-   "price": 100,
-   "was": 138,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £38; price checked on Very's Marc Jacobs perfume listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
-  },
-  {
    "id": "jl-lego-horizon-adventures-ps5",
    "title": "LEGO Horizon Adventures, PS5 (PEGI 7)",
    "retailer": "John Lewis",
    "url": "https://www.johnlewis.com/lego-horizon-adventures-ps5/p112742370",
    "price": 19.97,
    "was": 24.97,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "PEGI 7; save £5; reduced to clear",
    "category": "gaming",
@@ -955,7 +581,7 @@
    "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797",
    "price": 55,
    "was": 79,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Save £24; rated 4.5/5 on John Lewis (55 reviews)",
    "category": "tech",
@@ -969,54 +595,15 @@
    ]
   },
   {
-   "id": "argos-carrera-first-mario-kart-racing-set",
-   "title": "Carrera FIRST Mario Kart Racing Set",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/9221983",
-   "price": 20,
-   "was": 35,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £15; rated 4.4/5 on Argos (161 reviews); stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
    "id": "nike-kids-backpack-20l",
    "title": "Nike Kids' Backpack (20L)",
    "retailer": "Nike",
    "url": "https://www.nike.com/gb/t/kids-backpack-20l-rtN5Hv/FD2918-010",
    "price": 20.99,
    "was": 29.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Save £9; price checked on Nike's kids' sale listing",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "nike-haaland-club-fleece-kids-hoodie",
-   "title": "Nike Erling Haaland Club Fleece Older Kids' Football Hoodie",
-   "retailer": "Nike",
-   "url": "https://www.nike.com/gb/t/erling-haaland-club-fleece-older-kids-nike-football-hoodie-wbjIcDWu/IO8328-477",
-   "price": 31.49,
-   "was": 44.99,
-   "checked": "2026-12-05T06:31:21Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £13.50; price checked on Nike's kids' sale listing",
    "category": "sport",
    "for": [
     "kids"
@@ -1033,7 +620,7 @@
    "url": "https://www.nike.com/gb/t/sportswear-lifestyle-essentials-younger-kids-dri-fit-2-piece-tracksuit-z8jr7t/FV3395-010",
    "price": 24.49,
    "was": 34.99,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
    "note": "Save £10.50; price checked on Nike's kids' sale listing",
    "category": "sport",
@@ -1052,9 +639,9 @@
    "url": "https://www.argos.co.uk/product/8177131",
    "price": 18,
    "was": 60,
-   "checked": "2026-12-05T06:31:21Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Less than half price at Argos (cheaper than Very's £24.99 today); stock depends on postcode",
+   "note": "Less than half price at Argos (Very £24.99 today); stock depends on postcode",
    "category": "toys",
    "for": [
     "kids"
@@ -1071,7 +658,7 @@
    "url": "https://www.very.co.uk/oral-b-io5-blush-pink-electric-toothbrush/1601189968.prd",
    "price": 95,
    "was": 280,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-06T06:29:16Z",
    "note": "Save £185; rated 4.3/5 on Very (6 reviews); price checked on Very's Oral-B listing",
    "category": "beauty",
@@ -1110,7 +697,7 @@
    "url": "https://www.very.co.uk/marc-jacobs-daisy-ever-so-fresh-eau-de-parfum-125ml/1600785478.prd",
    "price": 84,
    "was": 119,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-07T06:30:41Z",
    "added": "2026-12-06T06:29:16Z",
    "note": "Save £35; price checked on Very's Marc Jacobs perfume listing",
    "category": "beauty",
@@ -1201,6 +788,186 @@
    "occasions": [
     "christmas",
     "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-old-spice-treasure-chest-giftset",
+   "title": "Old Spice Treasure Chest Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/7797787",
+   "price": 11,
+   "was": 22,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday",
+    "fathers-day",
+    "thank-you"
+   ]
+  },
+  {
+   "id": "argos-nivea-men-time-to-be-epic-giftset",
+   "title": "NIVEA MEN Time to Be Epic Skincare Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/8423634",
+   "price": 15,
+   "was": 30,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday",
+    "fathers-day",
+    "thank-you"
+   ]
+  },
+  {
+   "id": "argos-olay-regenerist-day-night-giftset",
+   "title": "Olay Regenerist Day Cream SPF30 & Night Cream Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/7798607",
+   "price": 25,
+   "was": 50,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "mothers-day"
+   ]
+  },
+  {
+   "id": "very-sonic-superstars-ps5",
+   "title": "Sonic Superstars, PS5 (PEGI 3)",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/playstation-5-sonic-superstars/1601221163.prd",
+   "price": 14.99,
+   "was": 30.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "PEGI 3; save £16; price checked on Very's PS5 games listing",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-dunk-low-gs-white-black",
+   "title": "Nike Dunk Low Grade School Shoes, White/Black",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-dunk-low-grade-school-shoes/316707025504.html",
+   "price": 50,
+   "was": 69.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-cosmic-runner-gs-black",
+   "title": "Nike Cosmic Runner Road Grade School Shoes, Black/White",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-cosmic-runner-road-grade-school-shoes/316706179104.html",
+   "price": 25,
+   "was": 44.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-air-force-1-low-gs-white-black",
+   "title": "Nike Air Force 1 Low Grade School Shoes, White/Black",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316701834604.html",
+   "price": 55,
+   "was": 74.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-p-6000-gs-neutral-olive",
+   "title": "Nike P-6000 Grade School Shoes, Neutral Olive/Black/Sail",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-p-6000-grade-school-shoes/316707020604.html",
+   "price": 50,
+   "was": 77.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Save £27.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-air-max-tuned-1-gs-black-red",
+   "title": "Nike Air Max Tuned 1 Grade School Shoes, Black/Silver/University Red",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/en/product/nike-air-max-tuned-1-grade-school-shoes/316707017204.html",
+   "price": 65,
+   "was": 109.99,
+   "checked": "2026-12-07T06:30:41Z",
+   "added": "2026-12-07T06:30:41Z",
+   "note": "Save £44.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
     "birthday"
    ]
   }

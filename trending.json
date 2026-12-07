@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:29:16Z",
+ "updated": "2026-12-07T06:30:41Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -251,11 +251,11 @@
    "offers": [
     {
      "retailer": "Argos",
-     "price": 40.0,
-     "was": 60.0,
+     "price": 60.0,
+     "was": 0,
      "url": "https://www.argos.co.uk/product/8513692",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-07T06:30:41Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -327,7 +327,7 @@
      "was": 22.0,
      "url": "https://www.argos.co.uk/product/9231643",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-07T06:30:41Z"
     }
    ]
   },
@@ -639,7 +639,8 @@
      "was": 0,
      "url": "https://www.very.co.uk/playstation-legoreg-batmantrade-legacy-of-the-dark-knight-playstationreg5/1601175519.prd",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-07T06:30:41Z",
+     "note": "Price seen on Very's LEGO PS5 games listing"
     }
    ]
   },
@@ -724,7 +725,7 @@
      "was": 39.99,
      "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
      "inStock": null,
-     "checked": "2026-12-06T06:29:16Z",
+     "checked": "2026-12-07T06:30:41Z",
      "note": "Price seen on Very's PS5 games listing"
     }
    ]
@@ -770,7 +771,7 @@
      "was": 69.99,
      "url": "https://www.very.co.uk/playstation-grand-theft-auto-vi-playstationreg5/1601175470.prd",
      "inStock": null,
-     "checked": "2026-12-06T06:29:16Z",
+     "checked": "2026-12-07T06:30:41Z",
      "note": "Price seen on Very's PS5 games listing"
     }
    ]
@@ -837,7 +838,7 @@
      "was": 59.99,
      "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
      "inStock": null,
-     "checked": "2026-12-06T06:29:16Z",
+     "checked": "2026-12-07T06:30:41Z",
      "note": "Price seen on Very's PS5 games listing"
     }
    ]
