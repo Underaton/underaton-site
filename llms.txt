@@ -2,7 +2,7 @@
 
 > UK deals site listing genuine reductions under £100 (in £20, £50 and £100 tiers) from major UK retailers. Every price is checked on the retailer's own website every morning. Visitors buy directly from the retailer; some links are affiliate links.
 
-Last updated: 8 December 2026. Live deals: 58 (20 under £20, 26 £20–£50, 12 £50–£100).
+Last updated: 8 December 2026. Live deals: 62 (21 under £20, 29 £20–£50, 12 £50–£100).
 
 Real deal check: every listed deal is re-checked on the retailer's site at least daily; each deal shows how many times it has been checked since first spotted and whether its price changed. Method: https://underaton.co.uk/how-we-check.html
 
@@ -78,7 +78,6 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 - [Pokémon Battle Arena Eevee and Ralts Disc Showdown Game price comparison](https://underaton.co.uk/p/pokemon-battle-arena-eevee-and-ralts-disc-showdown-game.html)
 - [Prada Paradoxe Eau de Parfum Set 50ml + 10ml price comparison](https://underaton.co.uk/p/prada-paradoxe-eau-de-parfum-set-50ml-10ml.html)
 - [Glow Recipe Glass Balm Mini Collection, 4 x 4g price comparison](https://underaton.co.uk/p/glow-recipe-glass-balm-mini-collection-4-x-4g.html)
-- [LEGO Harry Potter Hogwarts Castle: Charms Class 76442 price comparison](https://underaton.co.uk/p/lego-harry-potter-hogwarts-castle-charms-class-76442.html)
 - [LEGO Minecraft The Baby Pig House 21268 price comparison](https://underaton.co.uk/p/lego-minecraft-the-baby-pig-house-21268.html)
 - [LEGO Speed Champions Ferrari SF-24 F1 Race Car 77242 price comparison](https://underaton.co.uk/p/lego-speed-champions-ferrari-sf-24-f1-race-car-77242.html)
 - [LEGO Speed Champions McLaren F1 Team MCL38 Race Car 77251 price comparison](https://underaton.co.uk/p/lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251.html)
@@ -96,6 +95,11 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 - [Elemis The Luxury Body Edit Gift Set price comparison](https://underaton.co.uk/p/elemis-the-luxury-body-edit-gift-set.html)
 - [Elemis Melt The Day Away Skincare Gift Set price comparison](https://underaton.co.uk/p/elemis-melt-the-day-away-skincare-gift-set.html)
 - [Elemis The Men's Daily Trio Skincare Gift Set price comparison](https://underaton.co.uk/p/elemis-the-mens-daily-trio-skincare-gift-set.html)
+- [LEGO Speed Champions Disney Cars Lightning McQueen 77255 price comparison](https://underaton.co.uk/p/lego-speed-champions-disney-cars-lightning-mcqueen-77255.html)
+- [LEGO Pokémon Munchlax 72150 price comparison](https://underaton.co.uk/p/lego-pokemon-munchlax-72150.html)
+- [LEGO Star Wars Hutt Palace Sentry Droid Showdown 75451 price comparison](https://underaton.co.uk/p/lego-star-wars-hutt-palace-sentry-droid-showdown-75451.html)
+- [LEGO Botanicals Sunflower Bouquet 11502 price comparison](https://underaton.co.uk/p/lego-botanicals-sunflower-bouquet-11502.html)
+- [LEGO Botanicals Mini Orchid 10343 price comparison](https://underaton.co.uk/p/lego-botanicals-mini-orchid-10343.html)
 
 ## Deals by retailer
 - [Best adidas deals under £100 today](https://underaton.co.uk/deals/adidas-deals-under-100.html)
