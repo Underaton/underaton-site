@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:30:41Z",
+ "updated": "2026-12-08T06:31:36Z",
  "deals": [
   {
    "id": "argos-starts-with-ends-with-game",
@@ -8,7 +8,7 @@
    "url": "https://www.argos.co.uk/product/9231643",
    "price": 14.65,
    "was": 22.0,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-11-27T06:35:00Z",
    "note": "Save 1/3; stock depends on postcode",
    "category": "toys",
@@ -39,26 +39,6 @@
    ],
    "occasions": [
     "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-bosch-ergomixx-hand-blender",
-   "title": "Bosch ErgoMixx MS6CA4150G 800W Hand Blender, White",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/bosch-ms6ca4150g-ergomixx-800w-hand-blender-white/p4879244",
-   "price": 34.99,
-   "was": 69.99,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-11-17T22:27:30Z",
-   "note": "Half price; rated 4.7/5 on John Lewis (294 reviews)",
-   "category": "kitchen",
-   "for": [
-    "home"
-   ],
-   "occasions": [
-    "christmas",
-    "housewarming",
     "birthday"
    ]
   },
@@ -355,26 +335,6 @@
    "image2": "https://whs.dmmserver.com/media/640/57020179/5702017901213.jpg"
   },
   {
-   "id": "footlocker-nike-air-max-90-men-black",
-   "title": "Nike Air Max 90 Men's Trainers, Black/Black/Black",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/en/product/model/nike-air-max-90/206429.html",
-   "price": 100.0,
-   "was": 134.99,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-11-28T06:35:00Z",
-   "note": "Price dropped from £134.99; choose Black-Black-Black (other colours vary); check your size",
-   "category": "sport",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day"
-   ]
-  },
-  {
    "id": "very-lego-marvel-super-heroes-2-switch",
    "title": "LEGO Marvel Super Heroes 2, Nintendo Switch (PEGI 7)",
    "retailer": "Very",
@@ -402,7 +362,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
    "price": 50.0,
    "was": 89.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-01T06:35:00Z",
    "note": "Save £39.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
@@ -421,9 +381,9 @@
    "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
    "price": 17.5,
    "was": 35.0,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-01T06:35:00Z",
-   "note": "Half price (clearance) at Dunelm",
+   "note": "Half price (clearance) at Dunelm; rated 4.8/5 (16 reviews)",
    "category": "kitchen",
    "for": [
     "home"
@@ -462,9 +422,9 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Save £50; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "note": "Was £70 at Argos; price checked on Argos's Christmas beauty gifts listing",
    "category": "beauty",
    "for": [
     "her"
@@ -482,7 +442,7 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-04T06:33:40Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -601,9 +561,9 @@
    "url": "https://www.nike.com/gb/t/kids-backpack-20l-rtN5Hv/FD2918-010",
    "price": 20.99,
    "was": 29.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Save £9; price checked on Nike's kids' sale listing",
+   "note": "Save £9; price checked on Nike's product page",
    "category": "sport",
    "for": [
     "kids"
@@ -672,25 +632,6 @@
    ]
   },
   {
-   "id": "very-oral-b-io2-calm-pink",
-   "title": "Oral-B iO2 Electric Toothbrush, Calm Pink",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/oral-b-io2-calm-pink-electric-toothbrush/1601189972.prd",
-   "price": 45,
-   "was": 100,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-12-06T06:29:16Z",
-   "note": "Save £55; price checked on Very's electric toothbrush listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
    "id": "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml",
    "title": "MARC JACOBS Daisy Ever So Fresh Eau de Parfum 125ml",
    "retailer": "Very",
@@ -712,54 +653,13 @@
    ]
   },
   {
-   "id": "very-cod-black-ops-7-ps5",
-   "title": "Call of Duty: Black Ops 7, PS5 (PEGI 18)",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/playstation-call-of-dutyreg-black-opsnbsp7-playstationreg5/1601175535.prd",
-   "price": 26.99,
-   "was": 57,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-12-06T06:29:16Z",
-   "note": "PEGI 18; save £30.01; price checked on Very's PS5 games listing",
-   "category": "gaming",
-   "for": [
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "fathers-day"
-   ]
-  },
-  {
-   "id": "jl-sonic-racing-crossworlds-ps5",
-   "title": "Sonic Racing: CrossWorlds, PS5 (PEGI 3)",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
-   "price": 20,
-   "was": 35.99,
-   "checked": "2026-12-06T06:29:16Z",
-   "added": "2026-12-06T06:29:16Z",
-   "note": "PEGI 3; save £15.99 (John Lewis price match); cheaper than Very (£24.99) and Argos (£36.99) today",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
    "id": "argos-pokemon-carry-case-lighthouse-playset",
    "title": "Pokémon Carry Case Lighthouse Playset",
    "retailer": "Argos",
    "url": "https://www.argos.co.uk/product/8975962",
    "price": 30,
    "was": 40,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-06T06:29:16Z",
    "note": "Save 25%; price checked on Argos's Pokémon toys listing; stock depends on postcode",
    "category": "toys",
@@ -778,7 +678,7 @@
    "url": "https://www.argos.co.uk/product/9527223",
    "price": 18.75,
    "was": 25,
-   "checked": "2026-12-06T06:29:16Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-06T06:29:16Z",
    "note": "Save 25%; price checked on Argos's Pokémon toys listing; stock depends on postcode",
    "category": "toys",
@@ -798,7 +698,7 @@
    "url": "https://www.argos.co.uk/product/7797787",
    "price": 11,
    "was": 22,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -820,7 +720,7 @@
    "url": "https://www.argos.co.uk/product/8423634",
    "price": 15,
    "was": 30,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -842,7 +742,7 @@
    "url": "https://www.argos.co.uk/product/7798607",
    "price": 25,
    "was": 50,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
    "category": "beauty",
@@ -883,7 +783,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-dunk-low-grade-school-shoes/316707025504.html",
    "price": 50,
    "was": 69.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
@@ -902,7 +802,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-cosmic-runner-road-grade-school-shoes/316706179104.html",
    "price": 25,
    "was": 44.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
@@ -921,7 +821,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316701834604.html",
    "price": 55,
    "was": 74.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Save £19.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
@@ -940,7 +840,7 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-p-6000-grade-school-shoes/316707020604.html",
    "price": 50,
    "was": 77.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Save £27.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
@@ -959,12 +859,323 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-tuned-1-grade-school-shoes/316707017204.html",
    "price": 65,
    "was": 109.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-08T06:31:36Z",
    "added": "2026-12-07T06:30:41Z",
    "note": "Save £44.99; price checked on Foot Locker's grade school Nike listing; older kids' sizes",
    "category": "sport",
    "for": [
     "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "footlocker-nike-air-max-90-gs-black-neon",
+   "title": "Nike Air Max 90 'Black Neon' Grade School Shoes",
+   "retailer": "Foot Locker",
+   "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-black-neon-grade-school-shoes/210031.html",
+   "price": 45.0,
+   "was": 89.99,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £44.99; older kids' sizes 3.5-6; price checked on Foot Locker's product page",
+   "category": "sport",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-prada-paradoxe-edp-set-50ml",
+   "title": "Prada Paradoxe Eau de Parfum Set 50ml + 10ml",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/prada-paradoxe-eau-de-parfum-set",
+   "price": 86.25,
+   "was": 115.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £28.75; price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "sephora-tatcha-moisture-minis-set",
+   "title": "TATCHA Must-Have Moisture Minis Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/tatcha-must-have-moisture-minis",
+   "price": 31.8,
+   "was": 53.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £21.20 (40% off); price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-natasha-denona-i-need-a-warm-palette",
+   "title": "Natasha Denona I Need a Warm Eyeshadow Palette",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/natasha-denona-i-need-a-warm-eyeshadow-palette",
+   "price": 39.95,
+   "was": 67.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £27.05 (40% off); price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-laneige-hydration-heroes-set",
+   "title": "Laneige Hydration Heroes Day & Night Routine Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
+   "price": 23.8,
+   "was": 34.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £10.20 (30% off); price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-ysl-lash-clash-mascara-set",
+   "title": "Yves Saint Laurent Lash Clash Mascara Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/yves-saint-laurent-mascara-lash-clash-spring-set",
+   "price": 38.5,
+   "was": 55.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £16.50 (30% off); mascara 9ml + 3.2g; price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-sol-de-janeiro-smooth-bright-set",
+   "title": "Sol de Janeiro Smooth & Bright Holidays Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/sol-de-janeiro-smooth-bright-solidays-set",
+   "price": 39.2,
+   "was": 49.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £9.80; 75ml + 90ml + 90ml; price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-glow-recipe-glass-balm-minis",
+   "title": "Glow Recipe Glass Balm Mini Collection, 4 x 4g",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/glow-recipe-glass-balm-mini-collection",
+   "price": 16.5,
+   "was": 22.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £5.50 (25% off); price checked on Sephora's gift set sale listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-elemis-rose-ritual-giftset",
+   "title": "Elemis The Rose Ritual Skincare Gift Set",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/elemis-the-rose-ritual-skincare-gift-set/p115855773",
+   "price": 88.0,
+   "was": 110.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £22; price checked on John Lewis's gift set listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "jl-elemis-luxury-body-edit-giftset",
+   "title": "Elemis The Luxury Body Edit Gift Set",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/elemis-the-luxury-body-edit-gift-set/p115855762",
+   "price": 64.0,
+   "was": 80.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £16; price checked on John Lewis's gift set listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines"
+   ]
+  },
+  {
+   "id": "jl-elemis-melt-the-day-away-giftset",
+   "title": "Elemis Melt The Day Away Skincare Gift Set",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/elemis-melt-the-day-away-skincare-gift-set/p115855727",
+   "price": 44.0,
+   "was": 55.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £11; price checked on John Lewis's gift set listing",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "jl-elemis-mens-daily-trio-giftset",
+   "title": "Elemis The Men's Daily Trio Skincare Gift Set",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/elemis-the-mens-daily-trio-skincare-gift-set/p115855733",
+   "price": 52.0,
+   "was": 65.0,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £13; price checked on John Lewis's gift set listing",
+   "category": "beauty",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-aura-floral-backpack-24l",
+   "title": "Nike Aura Floral Backpack (24L)",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/aura-floral-backpack-24l-BEtAj88v/IQ1267-654",
+   "price": 41.99,
+   "was": 59.99,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £18 (30% off); price checked on Nike's women's sale listing",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-heritage-mini-backpack-6l",
+   "title": "Nike Heritage Mini Backpack (6L)",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/heritage-mini-backpack-6l-MQALkvUd/IB4348-654",
+   "price": 20.99,
+   "was": 29.99,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £9 (30% off); price checked on Nike's women's sale listing",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-aura-cross-body-bag-2l",
+   "title": "Nike Aura Cross-Body Bag (2L)",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/aura-cross-body-bag-2l-g2HGdSII/HM6120-133",
+   "price": 26.99,
+   "was": 37.99,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £11 (29% off); price checked on Nike's women's sale listing",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "nike-studio-fleece-womens-oversized-crew",
+   "title": "Nike Studio Fleece Women's Oversized Crew",
+   "retailer": "Nike",
+   "url": "https://www.nike.com/gb/t/studio-fleece-medium-weight-womens-oversized-crew-R5xT2eZ6/JA2840-051",
+   "price": 41.99,
+   "was": 59.99,
+   "checked": "2026-12-08T06:31:36Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £18 (30% off); medium-weight fleece; price checked on Nike's women's sale listing",
+   "category": "sport",
+   "for": [
+    "her"
    ],
    "occasions": [
     "christmas",

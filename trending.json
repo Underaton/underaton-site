@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:30:41Z",
+ "updated": "2026-12-08T06:31:36Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -327,7 +327,7 @@
      "was": 22.0,
      "url": "https://www.argos.co.uk/product/9231643",
      "inStock": null,
-     "checked": "2026-12-07T06:30:41Z"
+     "checked": "2026-12-08T06:31:36Z"
     }
    ]
   },
@@ -481,8 +481,8 @@
      "price": 14.0,
      "was": 0,
      "url": "https://www.argos.co.uk/product/7688786",
-     "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "inStock": true,
+     "checked": "2026-12-08T06:31:36Z"
     }
    ]
   },

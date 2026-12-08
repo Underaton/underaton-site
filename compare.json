@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:30:41Z",
+ "updated": "2026-12-08T06:31:36Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -29,55 +29,6 @@
     "category": "sport"
    }
   },
-  "jl-bosch-ergomixx-hand-blender": {
-   "offers": [
-    {
-     "retailer": "AO",
-     "price": 54.0,
-     "url": "https://ao.com/product/ms6ca4150g-bosch-ergomixx-blender-white-100271-71.aspx",
-     "inStock": true,
-     "checked": "2026-12-01T06:35:00Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 34.99,
-     "url": "https://www.argos.co.uk/product/8136921",
-     "inStock": null,
-     "checked": "2026-12-04T06:33:40Z",
-     "note": "Half price at Argos too"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "AO",
-     "stars": 4.8,
-     "count": 9,
-     "url": "https://ao.com/product/ms6ca4150g-bosch-ergomixx-blender-white-100271-71.aspx"
-    },
-    {
-     "source": "Argos",
-     "stars": 4.8,
-     "count": 527,
-     "url": "https://www.argos.co.uk/product/8136921"
-    },
-    {
-     "source": "John Lewis",
-     "stars": 4.7,
-     "count": 294,
-     "url": "https://www.johnlewis.com/bosch-ms6ca4150g-ergomixx-800w-hand-blender-white/p4879244"
-    }
-   ],
-   "checkedRetailers": [
-    "Argos",
-    "AO",
-    "Currys"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "kitchen"
-   },
-   "notes": "Currys page loaded but no price shown"
-  },
   "footlocker-nike-air-max-phoenix-gs-black": {
    "offers": [],
    "ratings": [],
@@ -102,32 +53,6 @@
    ],
    "checkedRetailers": [],
    "blocked": []
-  },
-  "footlocker-nike-air-max-90-men-black": {
-   "offers": [
-    {
-     "retailer": "Nike",
-     "price": 134.99,
-     "url": "https://www.nike.com/gb/t/air-max-90-shoe-dlXJdc/CN8490-003",
-     "inStock": null,
-     "checked": "2026-11-28T06:35:00Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Nike",
-     "stars": 4.6,
-     "count": 510,
-     "url": "https://www.nike.com/gb/t/air-max-90-shoe-dlXJdc/CN8490-003"
-    }
-   ],
-   "checkedRetailers": [
-    "Nike"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "sport"
-   }
   },
   "very-lego-marvel-super-heroes-2-switch": {
    "offers": [],
@@ -245,41 +170,6 @@
     "category": "beauty"
    }
   },
-  "jl-sonic-racing-crossworlds-ps5": {
-   "offers": [
-    {
-     "retailer": "Argos",
-     "price": 36.99,
-     "url": "https://www.argos.co.uk/product/7796300",
-     "inStock": null,
-     "checked": "2026-12-06T06:29:16Z"
-    },
-    {
-     "retailer": "Very",
-     "price": 24.99,
-     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
-     "inStock": null,
-     "checked": "2026-12-07T06:30:41Z",
-     "note": "Price seen on Very's PS5 games listing"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.9,
-     "count": 24,
-     "url": "https://www.argos.co.uk/product/7796300"
-    }
-   ],
-   "checkedRetailers": [
-    "Very",
-    "Argos"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
-  },
   "very-oral-b-io5-blush-pink": {
    "offers": [
     {
@@ -287,8 +177,8 @@
      "price": 87.99,
      "url": "https://www.superdrug.com/electricals/electrical-toothbrush/oral-b-io5-blush-pink-electric-toothbrush/p/853890",
      "inStock": false,
-     "checked": "2026-12-07T06:30:41Z",
-     "note": "No longer available online; in-store only"
+     "checked": "2026-12-08T06:31:36Z",
+     "note": "Superdrug says no longer available online; collect from store may be offered"
     }
    ],
    "ratings": [
@@ -309,15 +199,6 @@
     "category": "beauty"
    }
   },
-  "very-oral-b-io2-calm-pink": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml": {
    "offers": [],
    "ratings": [],
@@ -325,15 +206,6 @@
    "blocked": [],
    "similar": {
     "category": "beauty"
-   }
-  },
-  "very-cod-black-ops-7-ps5": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
    }
   },
   "argos-pokemon-carry-case-lighthouse-playset": {
@@ -501,6 +373,28 @@
    "similar": {
     "category": "sport"
    }
+  },
+  "sephora-prada-paradoxe-edp-set-50ml": {
+   "offers": [
+    {
+     "retailer": "The Perfume Shop",
+     "price": 115.0,
+     "url": "https://www.theperfumeshop.com/prada/paradoxe/eau-de-parfum-refillable-gift-set/p/31740EDPXS",
+     "inStock": true,
+     "checked": "2026-12-08T06:31:36Z",
+     "note": "Same 50ml + 10ml refillable set; full price"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "The Perfume Shop",
+    "Superdrug",
+    "John Lewis"
+   ],
+   "blocked": [
+    "Superdrug",
+    "John Lewis"
+   ]
   }
  }
 }
