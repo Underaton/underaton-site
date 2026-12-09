@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:31:36Z",
+ "updated": "2026-12-09T06:55:00Z",
  "deals": [
   {
    "id": "argos-starts-with-ends-with-game",
@@ -28,30 +28,11 @@
    "title": "Nike Air Max 90 Baby Shoes, Black",
    "retailer": "Foot Locker",
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
-   "price": 28.0,
+   "price": 28,
    "was": 59.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-11-22T12:54:42Z",
-   "note": "Price dropped from £59.99; baby sizes 1.5-9.5",
-   "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "footlocker-nike-air-max-phoenix-gs-black",
-   "title": "Nike Air Max Phoenix Grade School Shoes, Black/Anthracite",
-   "retailer": "Foot Locker",
-   "url": "https://www.footlocker.co.uk/product/model/nike-air-max-phoenix-grade-school-shoes/197018.html",
-   "price": 55.0,
-   "was": 89.99,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-11-26T06:35:00Z",
-   "note": "Save £34.99; choose Black/Black/Anthracite",
+   "note": "Price dropped from £59.99; baby sizes 1.5-9.5; checked on Foot Locker's product page 9 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -319,9 +300,9 @@
    "url": "https://www.very.co.uk/nintendo-lego-marvel-super-heroes-2-code-in-box-nintendo-switch/1600778168.prd",
    "price": 11.99,
    "was": 15.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-11-30T06:32:12Z",
-   "note": "PEGI 7; code in box; save £4; in stock on Very",
+   "note": "PEGI 7; code in box; save £4; in stock on Very (checked 9 Dec)",
    "category": "gaming",
    "for": [
     "kids",
@@ -373,36 +354,15 @@
    ]
   },
   {
-   "id": "very-marc-jacobs-daisy-murakami-edp-50ml",
-   "title": "MARC JACOBS Daisy Murakami Pink Limited-Edition EDP 50ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/1601288572.prd",
-   "price": 39,
-   "was": 90,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £51; limited edition; price checked on Very's Marc Jacobs perfume listing",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
-  },
-  {
    "id": "argos-olay-radiance-renewal-giftset",
    "title": "Olay Radiance Renewal Gift Set",
    "retailer": "Argos",
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Was £70 at Argos; price checked on Argos's Christmas beauty gifts listing",
+   "note": "Was £70 at Argos; checked on Argos's product page and Christmas beauty gifts listing 9 Dec; stock depends on postcode",
    "category": "beauty",
    "for": [
     "her"
@@ -420,32 +380,12 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "note": "Half price; checked on Argos's Christmas beauty gifts listing 9 Dec; stock depends on postcode",
    "category": "beauty",
    "for": [
     "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-marshall-motif-ii-anc-earbuds",
-   "title": "Marshall Motif II ANC True Wireless Earbuds, Black",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537",
-   "price": 99.99,
-   "was": 179.99,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-04T06:33:40Z",
-   "note": "Save £80; rated 4.4/5 on John Lewis (45 reviews)",
-   "category": "tech",
-   "for": [
-    "her",
-    "him"
    ],
    "occasions": [
     "christmas",
@@ -459,70 +399,10 @@
    "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd",
    "price": 85,
    "was": 260,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Two toothbrushes; save £175; rated 4.4/5 on Very (9 reviews); price checked on Very's electric toothbrush listing",
+   "note": "Two toothbrushes; save £175; checked on Very's Oral-B listing 9 Dec",
    "category": "beauty",
-   "for": [
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "very-oral-b-io-kids-disney-stitch",
-   "title": "Oral-B iO Kids Disney Stitch Electric Toothbrush",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd",
-   "price": 40,
-   "was": 100,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £60; includes travel case; rated 5/5 on Very (63 reviews); price checked on Very's electric toothbrush listing",
-   "category": "beauty",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-lego-horizon-adventures-ps5",
-   "title": "LEGO Horizon Adventures, PS5 (PEGI 7)",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/lego-horizon-adventures-ps5/p112742370",
-   "price": 19.97,
-   "was": 24.97,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "PEGI 7; save £5; reduced to clear",
-   "category": "gaming",
-   "for": [
-    "kids",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
-   "id": "jl-shokz-openmove-grey",
-   "title": "Shokz OpenMove Open-Ear Wireless Headphones, Grey",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797",
-   "price": 55,
-   "was": 79,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Save £24; rated 4.5/5 on John Lewis (55 reviews)",
-   "category": "tech",
    "for": [
     "her",
     "him"
@@ -558,29 +438,10 @@
    "url": "https://www.nike.com/gb/t/sportswear-lifestyle-essentials-younger-kids-dri-fit-2-piece-tracksuit-z8jr7t/FV3395-010",
    "price": 24.49,
    "was": 34.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-05T06:31:21Z",
-   "note": "Save £10.50; price checked on Nike's kids' sale listing",
+   "note": "Save £10.50 (30% off); black, sizes 4-7; checked on Nike's product page 9 Dec",
    "category": "sport",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "argos-hot-wheels-mario-rc-motorcycle",
-   "title": "Hot Wheels Super Mario Bros Wheelie Mario RC Motorcycle",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/8177131",
-   "price": 18,
-   "was": 60,
-   "checked": "2026-12-07T06:30:41Z",
-   "added": "2026-12-05T06:31:21Z",
-   "note": "Less than half price at Argos (Very £24.99 today); stock depends on postcode",
-   "category": "toys",
    "for": [
     "kids"
    ],
@@ -594,11 +455,11 @@
    "title": "Oral-B iO5 Electric Toothbrush, Blush Pink",
    "retailer": "Very",
    "url": "https://www.very.co.uk/oral-b-io5-blush-pink-electric-toothbrush/1601189968.prd",
-   "price": 95,
+   "price": 90,
    "was": 280,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-06T06:29:16Z",
-   "note": "Save £185; rated 4.3/5 on Very (6 reviews); price checked on Very's Oral-B listing",
+   "note": "Save £190; now £90 (was £95 on 7 Dec); checked on Very's Oral-B listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -616,9 +477,9 @@
    "url": "https://www.very.co.uk/marc-jacobs-daisy-ever-so-fresh-eau-de-parfum-125ml/1600785478.prd",
    "price": 84,
    "was": 119,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-06T06:29:16Z",
-   "note": "Save £35; price checked on Very's Marc Jacobs perfume listing",
+   "note": "Save £35; checked on Very's Marc Jacobs perfume listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -637,9 +498,9 @@
    "url": "https://www.argos.co.uk/product/8975962",
    "price": 30,
    "was": 40,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-06T06:29:16Z",
-   "note": "Save 25%; price checked on Argos's Pokémon toys listing; stock depends on postcode",
+   "note": "Save 25%; checked on Argos's product page 9 Dec; stock depends on postcode",
    "category": "toys",
    "for": [
     "kids"
@@ -676,9 +537,9 @@
    "url": "https://www.argos.co.uk/product/7797787",
    "price": 11,
    "was": 22,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "note": "Half price; checked on Argos's Old Spice and Christmas beauty gifts listings 9 Dec; stock depends on postcode",
    "category": "beauty",
    "for": [
     "him"
@@ -698,9 +559,9 @@
    "url": "https://www.argos.co.uk/product/8423634",
    "price": 15,
    "was": 30,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "note": "Half price; checked on Argos's Christmas beauty gifts listing 9 Dec; stock depends on postcode",
    "category": "beauty",
    "for": [
     "him"
@@ -720,9 +581,9 @@
    "url": "https://www.argos.co.uk/product/7798607",
    "price": 25,
    "was": 50,
-   "checked": "2026-12-08T06:31:36Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; price checked on Argos's Christmas beauty gifts listing; stock depends on postcode",
+   "note": "Half price; checked on Argos's Christmas beauty gifts listing 9 Dec; stock depends on postcode",
    "category": "beauty",
    "for": [
     "her"
@@ -740,9 +601,9 @@
    "url": "https://www.very.co.uk/playstation-5-sonic-superstars/1601221163.prd",
    "price": 14.99,
    "was": 30.99,
-   "checked": "2026-12-07T06:30:41Z",
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "PEGI 3; save £16; price checked on Very's PS5 games listing",
+   "note": "PEGI 3; save £16; checked on Very's PlayStation games listing 9 Dec",
    "category": "gaming",
    "for": [
     "kids",
@@ -874,10 +735,10 @@
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/prada-paradoxe-eau-de-parfum-set",
    "price": 86.25,
-   "was": 115.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "was": 115,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £28.75; price checked on Sephora's gift set sale listing",
+   "note": "Save £28.75; checked on Sephora's gift set sale listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -895,10 +756,10 @@
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/tatcha-must-have-moisture-minis",
    "price": 31.8,
-   "was": 53.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "was": 53,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £21.20 (40% off); price checked on Sephora's gift set sale listing",
+   "note": "Save £21.20 (40% off); checked on Sephora's gift set sale listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -933,10 +794,10 @@
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
    "price": 23.8,
-   "was": 34.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "was": 34,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £10.20 (30% off); price checked on Sephora's gift set sale listing",
+   "note": "Save £10.20 (30% off); checked on Sephora's gift set sale listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -971,10 +832,10 @@
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/sol-de-janeiro-smooth-bright-solidays-set",
    "price": 39.2,
-   "was": 49.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "was": 49,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £9.80; 75ml + 90ml + 90ml; price checked on Sephora's gift set sale listing",
+   "note": "Save £9.80; 75ml + 90ml + 90ml; checked on Sephora's gift set sale listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -990,10 +851,10 @@
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/glow-recipe-glass-balm-mini-collection",
    "price": 16.5,
-   "was": 22.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "was": 22,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £5.50 (25% off); price checked on Sephora's gift set sale listing",
+   "note": "Save £5.50 (25% off); checked on Sephora's gift set sale listing 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1009,11 +870,11 @@
    "title": "Elemis The Rose Ritual Skincare Gift Set",
    "retailer": "John Lewis",
    "url": "https://www.johnlewis.com/elemis-the-rose-ritual-skincare-gift-set/p115855773",
-   "price": 88.0,
-   "was": 110.0,
-   "checked": "2026-12-08T06:31:36Z",
+   "price": 88,
+   "was": 110,
+   "checked": "2026-12-09T06:55:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £22; price checked on John Lewis's gift set listing",
+   "note": "Save £22 (20%); checked on John Lewis's product page 9 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1265,6 +1126,90 @@
    ],
    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017814643.jpg&feedId=96702&k=e03d65b81e981b36179ea6cd2071b2440f4432d8",
    "image2": "https://whs.dmmserver.com/media/640/57020178/5702017814643.jpg"
+  },
+  {
+   "id": "very-oral-b-io3-christmas-edition-matt-black",
+   "title": "Oral-B iO3 Electric Toothbrush Christmas Edition, Matt Black",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/oral-b-oral-b-io3-electric-toothbrush-christmas-edition-matt-black-4-brush-heads-travel-case/1601378450.prd",
+   "price": 55,
+   "was": 160,
+   "checked": "2026-12-09T06:55:00Z",
+   "added": "2026-12-09T06:55:00Z",
+   "note": "Save £105; 4 brush heads + travel case; in stock, rated 4.7/5 on Very (3 reviews)",
+   "category": "beauty",
+   "for": [
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "fathers-day"
+   ]
+  },
+  {
+   "id": "very-marc-jacobs-dot-edp-100ml",
+   "title": "MARC JACOBS Dot Eau de Parfum 100ml",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/marc-jacobs-dot-eau-de-parfum-100ml/1600849789.prd",
+   "price": 34,
+   "was": 104,
+   "checked": "2026-12-09T06:55:00Z",
+   "added": "2026-12-09T06:55:00Z",
+   "note": "Save £70; in stock, rated 4.7/5 on Very (516 reviews)",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ]
+  },
+  {
+   "id": "jl-sonic-racing-crossworlds-ps5",
+   "title": "Sonic Racing: CrossWorlds, PS5 (PEGI 3)",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
+   "price": 20,
+   "was": 35.99,
+   "checked": "2026-12-09T06:55:00Z",
+   "added": "2026-12-09T06:55:00Z",
+   "note": "PEGI 3; save £15.99 (price matched); checked on John Lewis's product page 9 Dec",
+   "category": "gaming",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "argos-nivea-time-to-indulge-giftset",
+   "title": "Nivea Time to Indulge Skincare Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/8764238",
+   "price": 15,
+   "was": 30,
+   "checked": "2026-12-09T06:55:00Z",
+   "added": "2026-12-09T06:55:00Z",
+   "note": "Half price; checked on Argos's product page 9 Dec; stock depends on postcode",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday",
+    "thank-you"
+   ]
   }
  ]
 }

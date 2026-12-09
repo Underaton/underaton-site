@@ -29,18 +29,6 @@
     "category": "sport"
    }
   },
-  "footlocker-nike-air-max-phoenix-gs-black": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [
-    "Nike"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "sport"
-   },
-   "notes": "Nike lists other Air Max Phoenix older kids' colourways (e.g. £62.99, was £89.99); not this exact colourway"
-  },
   "argos-starts-with-ends-with-game": {
    "offers": [],
    "ratings": [
@@ -63,112 +51,6 @@
     "category": "gaming"
    },
    "notes": "Other retailers not checked today"
-  },
-  "argos-hot-wheels-mario-rc-motorcycle": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 24.99,
-     "url": "https://www.smythstoys.com/uk/p/255613",
-     "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
-    },
-    {
-     "retailer": "Very",
-     "price": 24.99,
-     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd",
-     "inStock": true,
-     "checked": "2026-12-07T06:30:41Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Smyths Toys",
-     "stars": 5.0,
-     "count": 3,
-     "url": "https://www.smythstoys.com/uk/p/255613"
-    },
-    {
-     "source": "Very",
-     "stars": 3.0,
-     "count": 2,
-     "url": "https://www.very.co.uk/hot-wheels-mario-wheelie-motocross-rc-motorcycle-with-wheelie-action-amp-remote-control/1601310323.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "Very",
-    "Smyths Toys"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
-   }
-  },
-  "jl-shokz-openmove-grey": {
-   "offers": [
-    {
-     "retailer": "Boots",
-     "price": 59.95,
-     "url": "https://boots.com/shokz-openmove-bone-conduction-sports-headphones-grey-10350785",
-     "inStock": true,
-     "checked": "2026-12-05T06:31:21Z"
-    },
-    {
-     "retailer": "Argos",
-     "price": 55.0,
-     "url": "https://www.argos.co.uk/product/9352766",
-     "inStock": null,
-     "checked": "2026-12-07T06:30:41Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.6,
-     "count": 239,
-     "url": "https://www.argos.co.uk/product/9352766"
-    },
-    {
-     "source": "John Lewis",
-     "stars": 4.5,
-     "count": 55,
-     "url": "https://www.johnlewis.com/shokz-openmove-bluetooth-wireless-open-ear-headphones-grey/p110575797"
-    }
-   ],
-   "checkedRetailers": [
-    "Argos",
-    "Boots"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "tech"
-   }
-  },
-  "very-marc-jacobs-daisy-murakami-edp-50ml": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 63.0,
-     "url": "https://www.johnlewis.com/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/p114542862",
-     "inStock": true,
-     "checked": "2026-12-05T06:31:21Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.8,
-     "count": 363,
-     "url": "https://www.johnlewis.com/marc-jacobs-daisy-murakami-pink-limited-edition-eau-de-parfum-50ml/p114542862"
-    }
-   ],
-   "checkedRetailers": [
-    "John Lewis"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
   },
   "very-oral-b-io5-blush-pink": {
    "offers": [
@@ -226,22 +108,6 @@
     "category": "toys"
    }
   },
-  "jl-marshall-motif-ii-anc-earbuds": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.4,
-     "count": 45,
-     "url": "https://www.johnlewis.com/marshall-motif-ii-anc-active-noise-cancelling-true-wireless-bluetooth-in-ear-headphones-with-mic-remote/p110942537"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "tech"
-   }
-  },
   "very-oral-b-io3-duo-matt-black-ice-blue": {
    "offers": [],
    "ratings": [
@@ -250,22 +116,6 @@
      "stars": 4.4,
      "count": 9,
      "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
-  "very-oral-b-io-kids-disney-stitch": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 5.0,
-     "count": 63,
-     "url": "https://www.very.co.uk/oral-b-io-kids-disney-stitch-electric-toothbrush-1-toothbrush-head-1-travel-case/1601286229.prd"
     }
    ],
    "checkedRetailers": [],
