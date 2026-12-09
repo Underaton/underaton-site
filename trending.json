@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:31:36Z",
+ "updated": "2026-12-09T07:30:00Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -48,7 +48,8 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/fashion-and-dolls/clickeez/clickeez-clickable-bubble-pops-keyboard-mega-pack/p/259351",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-09T07:30:00Z",
+     "note": "Full price; no reduction found at any UK retailer on 9 Dec"
     }
    ]
   },
@@ -164,6 +165,15 @@
      "url": "https://www.argos.co.uk/product/8691679",
      "inStock": null,
      "checked": "2026-12-05T06:31:21Z"
+    },
+    {
+     "retailer": "John Lewis",
+     "price": 34.99,
+     "was": 0,
+     "url": "https://www.johnlewis.com/k-pop-demon-hunters-rumi-singing-doll/p115537844",
+     "inStock": false,
+     "checked": "2026-12-09T07:30:00Z",
+     "note": "Out of stock online at John Lewis"
     }
    ]
   },
@@ -285,7 +295,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-elite-trainer-box/p/263924",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-09T07:30:00Z"
     }
    ]
   },
@@ -511,7 +521,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/nintendo-switch-2/nintendo-switch-2-games/mario-kart-world-nintendo-switch-2/p/249630",
      "inStock": null,
-     "checked": "2026-12-05T06:31:21Z"
+     "checked": "2026-12-09T07:30:00Z"
     },
     {
      "retailer": "Argos",
@@ -708,7 +718,7 @@
      "was": 35.99,
      "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
      "inStock": null,
-     "checked": "2026-12-06T06:29:16Z",
+     "checked": "2026-12-09T07:30:00Z",
      "note": "Price matched"
     },
     {
@@ -717,7 +727,7 @@
      "was": 0,
      "url": "https://www.argos.co.uk/product/7796300",
      "inStock": null,
-     "checked": "2026-12-06T06:29:16Z"
+     "checked": "2026-12-09T07:30:00Z"
     },
     {
      "retailer": "Very",
@@ -725,8 +735,7 @@
      "was": 39.99,
      "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
      "inStock": null,
-     "checked": "2026-12-07T06:30:41Z",
-     "note": "Price seen on Very's PS5 games listing"
+     "checked": "2026-12-09T07:30:00Z"
     }
    ]
   },
@@ -771,8 +780,7 @@
      "was": 69.99,
      "url": "https://www.very.co.uk/playstation-grand-theft-auto-vi-playstationreg5/1601175470.prd",
      "inStock": null,
-     "checked": "2026-12-07T06:30:41Z",
-     "note": "Price seen on Very's PS5 games listing"
+     "checked": "2026-12-09T07:30:00Z"
     }
    ]
   },
@@ -835,11 +843,10 @@
     {
      "retailer": "Very",
      "price": 58.99,
-     "was": 59.99,
+     "was": 0,
      "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
      "inStock": null,
-     "checked": "2026-12-07T06:30:41Z",
-     "note": "Price seen on Very's PS5 games listing"
+     "checked": "2026-12-09T07:30:00Z"
     }
    ]
   },

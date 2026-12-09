@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:31:36Z",
+ "updated": "2026-12-09T07:20:00Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -59,8 +59,8 @@
      "price": 87.99,
      "url": "https://www.superdrug.com/electricals/electrical-toothbrush/oral-b-io5-blush-pink-electric-toothbrush/p/853890",
      "inStock": false,
-     "checked": "2026-12-08T06:31:36Z",
-     "note": "Superdrug says no longer available online; collect from store may be offered"
+     "checked": "2026-12-09T07:20:00Z",
+     "note": "Superdrug says no longer available online (collect from store only)"
     }
    ],
    "ratings": [
@@ -118,11 +118,15 @@
      "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd"
     }
    ],
-   "checkedRetailers": [],
+   "checkedRetailers": [
+    "Argos",
+    "Boots"
+   ],
    "blocked": [],
    "similar": {
     "category": "beauty"
-   }
+   },
+   "notes": "Argos and Boots pages for this duo pack were only available as older cached copies today, so no price recorded"
   },
   "very-sonic-superstars-ps5": {
    "offers": [
@@ -230,9 +234,9 @@
      "retailer": "The Perfume Shop",
      "price": 115.0,
      "url": "https://www.theperfumeshop.com/prada/paradoxe/eau-de-parfum-refillable-gift-set/p/31740EDPXS",
-     "inStock": true,
-     "checked": "2026-12-08T06:31:36Z",
-     "note": "Same 50ml + 10ml refillable set; full price"
+     "inStock": null,
+     "checked": "2026-12-09T07:20:00Z",
+     "note": "Full price at The Perfume Shop (RRP shown, no reduction)"
     }
    ],
    "ratings": [],
@@ -245,6 +249,79 @@
     "Superdrug",
     "John Lewis"
    ]
+  },
+  "very-marc-jacobs-dot-edp-100ml": {
+   "offers": [
+    {
+     "retailer": "The Perfume Shop",
+     "price": 49.99,
+     "url": "https://www.theperfumeshop.com/marc-jacobs/dot/eau-de-parfum-spray/p/1124296",
+     "inStock": null,
+     "checked": "2026-12-09T07:20:00Z",
+     "note": "100ml; The Perfume Shop shows an RRP (£104), not a was-price"
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Very",
+     "stars": 4.7,
+     "count": 516,
+     "url": "https://www.very.co.uk/marc-jacobs-dot-eau-de-parfum-100ml/1600849789.prd"
+    }
+   ],
+   "checkedRetailers": [
+    "The Perfume Shop",
+    "Superdrug",
+    "LOOKFANTASTIC"
+   ],
+   "blocked": [],
+   "notes": "Superdrug shows the 100ml as no longer available online; LOOKFANTASTIC not loaded today"
+  },
+  "jl-sonic-racing-crossworlds-ps5": {
+   "offers": [
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
+     "inStock": null,
+     "checked": "2026-12-09T07:20:00Z",
+     "note": "Very shows £24.99 (was £39.99), seen on its PlayStation games listing 9 Dec"
+    },
+    {
+     "retailer": "Argos",
+     "price": 36.99,
+     "url": "https://www.argos.co.uk/product/7796300",
+     "inStock": null,
+     "checked": "2026-12-09T07:20:00Z"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Very",
+    "Argos"
+   ],
+   "blocked": []
+  },
+  "very-oral-b-io3-christmas-edition-matt-black": {
+   "offers": [],
+   "ratings": [
+    {
+     "source": "Very",
+     "stars": 4.7,
+     "count": 3,
+     "url": "https://www.very.co.uk/oral-b-oral-b-io3-electric-toothbrush-christmas-edition-matt-black-4-brush-heads-travel-case/1601378450.prd"
+    }
+   ],
+   "checkedRetailers": [],
+   "blocked": [],
+   "notes": "No other UK retailer page for this exact Christmas Edition (4 heads + travel case) could be loaded today"
+  },
+  "argos-nivea-time-to-indulge-giftset": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": [],
+   "notes": "Not yet compared at other retailers"
   }
  }
 }
