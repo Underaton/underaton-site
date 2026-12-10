@@ -312,6 +312,59 @@
    "checkedRetailers": [],
    "blocked": [],
    "notes": "Not yet compared at other retailers"
+  },
+  "very-marc-jacobs-daisy-edt-50ml": {
+   "offers": [
+    {
+     "retailer": "Superdrug",
+     "price": 46.2,
+     "url": "https://www.superdrug.com/p/277307",
+     "inStock": false,
+     "checked": "2026-12-10T06:30:00Z",
+     "note": "Superdrug says no longer available online (store collection may be offered)"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Superdrug"
+   ],
+   "blocked": []
+  },
+  "very-oral-b-io6-black-lava": {
+   "offers": [
+    {
+     "retailer": "Superdrug",
+     "price": 108.99,
+     "url": "https://www.superdrug.com/p/820737",
+     "inStock": false,
+     "checked": "2026-12-10T06:30:00Z",
+     "note": "Superdrug says no longer available online"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Superdrug",
+    "Currys"
+   ],
+   "blocked": [
+    "Currys"
+   ]
+  },
+  "very-call-of-duty-black-ops-7-ps5": {
+   "offers": [
+    {
+     "retailer": "John Lewis",
+     "price": 52.99,
+     "url": "https://www.johnlewis.com/call-of-duty-black-ops-7-ps5/p114239665",
+     "inStock": null,
+     "checked": "2026-12-10T06:30:00Z"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "John Lewis"
+   ],
+   "blocked": []
   }
  }
 }
