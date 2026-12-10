@@ -439,12 +439,22 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
     return md >= o.from && md <= o.to;
   }
 
+  function trafficSource() {
+    try {
+      var q = new URLSearchParams(location.search), s = q.get("utm_source");
+      if (s) { s = (s + (q.get("utm_campaign") ? "-" + q.get("utm_campaign") : "")).toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40); sessionStorage.setItem("uat_src", s); }
+      return sessionStorage.getItem("uat_src") || (document.referrer ? "ref-" + new URL(document.referrer).hostname.replace(/^www\./, "").replace(/[^a-z0-9-]/g, "").slice(0, 30) : "direct");
+    } catch (e) { return "direct"; }
+  }
+  trafficSource();
+
   function affiliateLink(d) {
     var url = safeUrl(d.url); if (!url) return null;
     var r = (settings.retailers || []).filter(function (x) { return x.name === d.retailer; })[0];
     if (!r || !r.approved || !r.template) return url;
     if (r.template.indexOf("{awin}") > -1 && !settings.awinPublisherId) return url;
     var out = r.template.split("{awin}").join(encodeURIComponent(settings.awinPublisherId || "")).split("{url}").join(encodeURIComponent(url));
+    if (out.indexOf("awin1.com") > -1) out += "&clickref=home&clickref3=" + encodeURIComponent(trafficSource());
     return safeUrl(out) || url;
   }
 
