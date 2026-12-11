@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:30:00Z",
+ "updated": "2026-12-11T06:28:00Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -292,20 +292,6 @@
    ],
    "blocked": []
   },
-  "very-oral-b-io3-christmas-edition-matt-black": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 4.7,
-     "count": 3,
-     "url": "https://www.very.co.uk/oral-b-oral-b-io3-electric-toothbrush-christmas-edition-matt-black-4-brush-heads-travel-case/1601378450.prd"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": [],
-   "notes": "No other UK retailer page for this exact Christmas Edition (4 heads + travel case) could be loaded today"
-  },
   "argos-nivea-time-to-indulge-giftset": {
    "offers": [],
    "ratings": [],
@@ -333,22 +319,34 @@
   "very-oral-b-io6-black-lava": {
    "offers": [
     {
+     "retailer": "Currys",
+     "price": 99.0,
+     "url": "https://www.currys.co.uk/products/oral-b-io-6-electric-toothbrush-black-10242650.html",
+     "inStock": null,
+     "checked": "2026-12-11T06:28:00Z"
+    },
+    {
      "retailer": "Superdrug",
      "price": 108.99,
      "url": "https://www.superdrug.com/p/820737",
      "inStock": false,
-     "checked": "2026-12-10T06:30:00Z",
-     "note": "Superdrug says no longer available online"
+     "checked": "2026-12-11T06:28:00Z",
+     "note": "No longer available online; store collection only"
     }
    ],
-   "ratings": [],
+   "ratings": [
+    {
+     "source": "Currys",
+     "stars": 4.6,
+     "count": 218,
+     "url": "https://www.currys.co.uk/products/oral-b-io-6-electric-toothbrush-black-10242650.html"
+    }
+   ],
    "checkedRetailers": [
     "Superdrug",
     "Currys"
    ],
-   "blocked": [
-    "Currys"
-   ]
+   "blocked": []
   },
   "very-call-of-duty-black-ops-7-ps5": {
    "offers": [
