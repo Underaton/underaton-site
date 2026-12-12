@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:28:00Z",
+ "updated": "2026-12-12T06:29:00Z",
  "items": [
   {
    "id": "beyblade-sneak-attack-battle-set",
@@ -337,7 +337,7 @@
      "was": 22.0,
      "url": "https://www.argos.co.uk/product/9231643",
      "inStock": null,
-     "checked": "2026-12-10T06:30:00Z"
+     "checked": "2026-12-12T06:29:00Z"
     }
    ]
   },
@@ -421,11 +421,11 @@
    "offers": [
     {
      "retailer": "John Lewis",
-     "price": 37.95,
+     "price": 55.99,
      "was": 0,
      "url": "https://www.johnlewis.com/pokemon-legends-z-a-switch-2-edition/p114348217",
      "inStock": null,
-     "checked": "2026-12-02T12:57:13Z"
+     "checked": "2026-12-12T06:29:00Z"
     },
     {
      "retailer": "Smyths Toys",
@@ -433,7 +433,7 @@
      "was": 0,
      "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/pokemon-legends-z-a/pokemon-legends-z-a-nintendo-switch-2/p/251722",
      "inStock": null,
-     "checked": "2026-12-04T06:33:40Z"
+     "checked": "2026-12-12T06:29:00Z"
     },
     {
      "retailer": "Argos",
@@ -780,7 +780,7 @@
      "was": 69.99,
      "url": "https://www.very.co.uk/playstation-grand-theft-auto-vi-playstationreg5/1601175470.prd",
      "inStock": null,
-     "checked": "2026-12-10T06:30:00Z"
+     "checked": "2026-12-12T06:29:00Z"
     }
    ]
   },

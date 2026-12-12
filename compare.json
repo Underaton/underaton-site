@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:28:00Z",
+ "updated": "2026-12-12T06:29:00Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -118,32 +118,6 @@
    },
    "notes": "Argos and Boots pages for this duo pack were only available as older cached copies today, so no price recorded"
   },
-  "very-sonic-superstars-ps5": {
-   "offers": [
-    {
-     "retailer": "Smyths Toys",
-     "price": 14.99,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/sonic-superstars/sonic-superstars-ps5/p/229674",
-     "inStock": null,
-     "checked": "2026-12-07T06:30:41Z"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Smyths Toys",
-     "stars": 4.7,
-     "count": 10,
-     "url": "https://www.smythstoys.com/uk/en-gb/gaming-and-tech/games/sonic-superstars/sonic-superstars-ps5/p/229674"
-    }
-   ],
-   "checkedRetailers": [
-    "Smyths Toys"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "gaming"
-   }
-  },
   "argos-old-spice-treasure-chest-giftset": {
    "offers": [],
    "ratings": [],
@@ -239,33 +213,6 @@
     "Superdrug",
     "John Lewis"
    ]
-  },
-  "very-marc-jacobs-dot-edp-100ml": {
-   "offers": [
-    {
-     "retailer": "The Perfume Shop",
-     "price": 49.99,
-     "url": "https://www.theperfumeshop.com/marc-jacobs/dot/eau-de-parfum-spray/p/1124296",
-     "inStock": null,
-     "checked": "2026-12-09T07:20:00Z",
-     "note": "100ml; The Perfume Shop shows an RRP (£104), not a was-price"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 4.7,
-     "count": 516,
-     "url": "https://www.very.co.uk/marc-jacobs-dot-eau-de-parfum-100ml/1600849789.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "The Perfume Shop",
-    "Superdrug",
-    "LOOKFANTASTIC"
-   ],
-   "blocked": [],
-   "notes": "Superdrug shows the 100ml as no longer available online; LOOKFANTASTIC not loaded today"
   },
   "jl-sonic-racing-crossworlds-ps5": {
    "offers": [
