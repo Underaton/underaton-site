@@ -2,7 +2,7 @@
 
 > UK deals site listing genuine reductions under £100 (in £20, £50 and £100 tiers) from major UK retailers. Every price is checked on the retailer's own website every morning. Visitors buy directly from the retailer; some links are affiliate links.
 
-Last updated: 12 December 2026. Live deals: 54 (19 under £20, 21 £20–£50, 14 £50–£100).
+Last updated: 13 December 2026. Live deals: 64 (23 under £20, 25 £20–£50, 16 £50–£100).
 
 Real deal check: every listed deal is re-checked on the retailer's site at least daily; each deal shows how many times it has been checked since first spotted and whether its price changed. Method: https://underaton.co.uk/how-we-check.html
 
@@ -41,10 +41,7 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 
 ## Product price comparisons
 - [Olay Radiance Renewal Gift Set price comparison](https://underaton.co.uk/p/olay-radiance-renewal-gift-set.html)
-- [Oral-B iO5 Electric Toothbrush, Blush Pink price comparison](https://underaton.co.uk/p/oral-b-io5-electric-toothbrush-blush-pink.html)
-- [Oral-B iO3 Electric Toothbrush Duo Pack, Matt Black & Ice Blue price comparison](https://underaton.co.uk/p/oral-b-io3-electric-toothbrush-duo-pack-matt-black-and-ice-blue.html)
-- [Oral-B iO6 Electric Toothbrush + Travel Case, Black Lava price comparison](https://underaton.co.uk/p/oral-b-io6-electric-toothbrush-travel-case-black-lava.html)
-- [Oral-B iO3 Electric Toothbrush + Travel Case, Blush Pink price comparison](https://underaton.co.uk/p/oral-b-io3-electric-toothbrush-travel-case-blush-pink.html)
+- [Oral-B iO2 Electric Toothbrush Duo, Night Black & Calm Pink price comparison](https://underaton.co.uk/p/oral-b-io2-electric-toothbrush-duo-night-black-and-calm-pink.html)
 - [Nike Air Max 90 Baby Shoes, Black price comparison](https://underaton.co.uk/p/nike-air-max-90-baby-shoes-black.html)
 - [Call of Duty: Black Ops 7, PS5 (PEGI 18) price comparison](https://underaton.co.uk/p/call-of-duty-black-ops-7-ps5-pegi-18.html)
 - [Dunelm Digital Kettle price comparison](https://underaton.co.uk/p/dunelm-digital-kettle.html)
@@ -53,21 +50,30 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 - [NIVEA MEN Time to Be Epic Skincare Gift Set price comparison](https://underaton.co.uk/p/nivea-men-time-to-be-epic-skincare-gift-set.html)
 - [Olay Regenerist Day Cream SPF30 & Night Cream Gift Set price comparison](https://underaton.co.uk/p/olay-regenerist-day-cream-spf30-and-night-cream-gift-set.html)
 - [Nivea Time to Indulge Skincare Gift Set price comparison](https://underaton.co.uk/p/nivea-time-to-indulge-skincare-gift-set.html)
+- [Kate Spade New York Duo Mini Shoulder Bag, Black price comparison](https://underaton.co.uk/p/kate-spade-new-york-duo-mini-shoulder-bag-black.html)
+- [Moroccanoil Refresh, Nourish & Go Haircare Trio price comparison](https://underaton.co.uk/p/moroccanoil-refresh-nourish-and-go-haircare-trio.html)
+- [Calvin Klein Embossed Monologo Tote Bag, Black price comparison](https://underaton.co.uk/p/calvin-klein-embossed-monologo-tote-bag-black.html)
 - [Nike Air Max 90 Grade School Shoes, Anthracite/Dark Smoke Grey price comparison](https://underaton.co.uk/p/nike-air-max-90-grade-school-shoes-anthracite-dark-smoke-grey.html)
 - [Nike Cosmic Runner Road Grade School Shoes, Black/White price comparison](https://underaton.co.uk/p/nike-cosmic-runner-road-grade-school-shoes-black-white.html)
 - [Sonic Racing: CrossWorlds, PS5 (PEGI 3) price comparison](https://underaton.co.uk/p/sonic-racing-crossworlds-ps5-pegi-3.html)
 - [Nike Air Max Tuned 1 Grade School Shoes, Black/Silver/University Red price comparison](https://underaton.co.uk/p/nike-air-max-tuned-1-grade-school-shoes-black-silver-university-red.html)
 - [Maria Nila True Soft Beauty Box with Hair Mist price comparison](https://underaton.co.uk/p/maria-nila-true-soft-beauty-box-with-hair-mist.html)
+- [Hot Diamonds Sterling Silver Memories Pendant price comparison](https://underaton.co.uk/p/hot-diamonds-sterling-silver-memories-pendant.html)
 - [Nike P-6000 Grade School Shoes, Neutral Olive/Black/Sail price comparison](https://underaton.co.uk/p/nike-p-6000-grade-school-shoes-neutral-olive-black-sail.html)
 - [Relatable Starts With Ends With Game price comparison](https://underaton.co.uk/p/relatable-starts-with-ends-with-game.html)
 - [Marc Jacobs Daisy Eau de Toilette 50ml price comparison](https://underaton.co.uk/p/marc-jacobs-daisy-eau-de-toilette-50ml.html)
 - [Laneige Hydration Heroes Day & Night Routine Set price comparison](https://underaton.co.uk/p/laneige-hydration-heroes-day-and-night-routine-set.html)
+- [Tatcha Must-Have Moisture Minis Set price comparison](https://underaton.co.uk/p/tatcha-must-have-moisture-minis-set.html)
+- [Dunelm Bourbon Creme Bow Candle & Room Spray Gift Set price comparison](https://underaton.co.uk/p/dunelm-bourbon-creme-bow-candle-and-room-spray-gift-set.html)
+- [Dunelm Bourbon Creme Candle price comparison](https://underaton.co.uk/p/dunelm-bourbon-creme-candle.html)
+- [Dunelm Stocking Satsuma Reed Diffuser price comparison](https://underaton.co.uk/p/dunelm-stocking-satsuma-reed-diffuser.html)
 - [MARC JACOBS Daisy Ever So Fresh Eau de Parfum 125ml price comparison](https://underaton.co.uk/p/marc-jacobs-daisy-ever-so-fresh-eau-de-parfum-125ml.html)
 - [Nike Dunk Low Grade School Shoes, White/Black price comparison](https://underaton.co.uk/p/nike-dunk-low-grade-school-shoes-white-black.html)
 - [Nike Air Force 1 Low Grade School Shoes, White/Black price comparison](https://underaton.co.uk/p/nike-air-force-1-low-grade-school-shoes-white-black.html)
 - [Pokémon Carry Case Lighthouse Playset price comparison](https://underaton.co.uk/p/pokemon-carry-case-lighthouse-playset.html)
 - [Pokémon Battle Arena Eevee and Ralts Disc Showdown Game price comparison](https://underaton.co.uk/p/pokemon-battle-arena-eevee-and-ralts-disc-showdown-game.html)
 - [Prada Paradoxe Eau de Parfum Set 50ml + 10ml price comparison](https://underaton.co.uk/p/prada-paradoxe-eau-de-parfum-set-50ml-10ml.html)
+- [Marc Jacobs Daisy Wild Eau de Parfum Gift Set 50ml + 10ml price comparison](https://underaton.co.uk/p/marc-jacobs-daisy-wild-eau-de-parfum-gift-set-50ml-10ml.html)
 - [LEGO Minecraft The Baby Pig House 21268 price comparison](https://underaton.co.uk/p/lego-minecraft-the-baby-pig-house-21268.html)
 - [LEGO Speed Champions Ferrari SF-24 F1 Race Car 77242 price comparison](https://underaton.co.uk/p/lego-speed-champions-ferrari-sf-24-f1-race-car-77242.html)
 - [LEGO Speed Champions McLaren F1 Team MCL38 Race Car 77251 price comparison](https://underaton.co.uk/p/lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251.html)
@@ -94,6 +100,10 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 - [Elemis The Ultimate Getaway Collection Skincare Gift Set price comparison](https://underaton.co.uk/p/elemis-the-ultimate-getaway-collection-skincare-gift-set.html)
 - [Benefit The Porefessional Pour Priming & Setting Christmas Set price comparison](https://underaton.co.uk/p/benefit-the-porefessional-pour-priming-and-setting-christmas-set.html)
 - [Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set price comparison](https://underaton.co.uk/p/bobbi-brown-surprise-for-eyes-holiday-cracker-gift-set.html)
+- [Radley 18ct Gold-Plated Heart Flower Friendship Bracelet price comparison](https://underaton.co.uk/p/radley-18ct-gold-plated-heart-flower-friendship-bracelet.html)
+- [Sol de Janeiro Smooth & Bright Solidays Body Care Set price comparison](https://underaton.co.uk/p/sol-de-janeiro-smooth-and-bright-solidays-body-care-set.html)
+- [Nintendo Switch Sports Resort, Switch 2 (PEGI 7) price comparison](https://underaton.co.uk/p/nintendo-switch-sports-resort-switch-2-pegi-7.html)
+- [Grand Theft Auto VI, PS5 (PEGI 18) price comparison](https://underaton.co.uk/p/grand-theft-auto-vi-ps5-pegi-18.html)
 
 ## Deals by retailer
 - [Best adidas deals under £100 today](https://underaton.co.uk/deals/adidas-deals-under-100.html)
@@ -122,15 +132,15 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 
 ## Today's top 10 deals
 - Olay Radiance Renewal Gift Set – £20 at Argos (was £70, 71% off)
-- Oral-B iO5 Electric Toothbrush, Blush Pink – £90 at Very (was £280, 68% off)
-- Oral-B iO3 Electric Toothbrush Duo Pack, Matt Black & Ice Blue – £85 at Very (was £260, 67% off)
-- Oral-B iO6 Electric Toothbrush + Travel Case, Black Lava – £99 at Very (was £300, 67% off)
-- Oral-B iO3 Electric Toothbrush + Travel Case, Blush Pink – £60 at Very (was £160, 62% off)
+- Oral-B iO2 Electric Toothbrush Duo, Night Black & Calm Pink – £65 at Very (was £170, 62% off)
 - Nike Air Max 90 Baby Shoes, Black – £28 at Foot Locker (was £59.99, 53% off)
 - Call of Duty: Black Ops 7, PS5 (PEGI 18) – £26.99 at Very (was £57, 53% off)
 - Dunelm Digital Kettle – £17.50 at Dunelm (was £35, 50% off)
 - Olay Super Serum and Retinol24 Night Cream Gift Set – £35 at Argos (was £70, 50% off)
 - Old Spice Treasure Chest Gift Set – £11 at Argos (was £22, 50% off)
+- NIVEA MEN Time to Be Epic Skincare Gift Set – £15 at Argos (was £30, 50% off)
+- Olay Regenerist Day Cream SPF30 & Night Cream Gift Set – £25 at Argos (was £50, 50% off)
+- Nivea Time to Indulge Skincare Gift Set – £15 at Argos (was £30, 50% off)
 
 ## About
 - [About Under a Ton](https://underaton.co.uk/about.html)

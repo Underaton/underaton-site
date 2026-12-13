@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:29:00Z",
+ "updated": "2026-12-13T06:31:00Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -42,35 +42,6 @@
    "checkedRetailers": [],
    "blocked": []
   },
-  "very-oral-b-io5-blush-pink": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 87.99,
-     "url": "https://www.superdrug.com/electricals/electrical-toothbrush/oral-b-io5-blush-pink-electric-toothbrush/p/853890",
-     "inStock": false,
-     "checked": "2026-12-09T07:20:00Z",
-     "note": "Superdrug says no longer available online (collect from store only)"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 4.3,
-     "count": 6,
-     "url": "https://www.very.co.uk/oral-b-io5-blush-pink-electric-toothbrush/1601189968.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "Superdrug"
-   ],
-   "blocked": [
-    "Currys"
-   ],
-   "similar": {
-    "category": "beauty"
-   }
-  },
   "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml": {
    "offers": [],
    "ratings": [],
@@ -97,26 +68,6 @@
    "similar": {
     "category": "toys"
    }
-  },
-  "very-oral-b-io3-duo-matt-black-ice-blue": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Very",
-     "stars": 4.4,
-     "count": 9,
-     "url": "https://www.very.co.uk/oral-b-io3-matt-black-amp-ice-blue-electric-toothbrush-duo-pack/1600900480.prd"
-    }
-   ],
-   "checkedRetailers": [
-    "Argos",
-    "Boots"
-   ],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   },
-   "notes": "Argos and Boots pages for this duo pack were only available as older cached copies today, so no price recorded"
   },
   "argos-old-spice-treasure-chest-giftset": {
    "offers": [],
@@ -217,19 +168,19 @@
   "jl-sonic-racing-crossworlds-ps5": {
    "offers": [
     {
-     "retailer": "Very",
-     "price": 24.99,
-     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
-     "inStock": null,
-     "checked": "2026-12-10T06:30:00Z",
-     "note": "Very shows £24.99 (was £39.99), seen on its PlayStation games listing 9 Dec"
-    },
-    {
      "retailer": "Argos",
      "price": 36.99,
      "url": "https://www.argos.co.uk/product/7796300",
      "inStock": null,
      "checked": "2026-12-09T07:20:00Z"
+    },
+    {
+     "retailer": "Very",
+     "price": 24.99,
+     "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
+     "inStock": null,
+     "checked": "2026-12-13T06:31:00Z",
+     "note": "Very shows £24.99 (was £39.99), seen on its PlayStation 5 games listing 13 Dec"
     }
    ],
    "ratings": [],
@@ -263,38 +214,6 @@
    ],
    "blocked": []
   },
-  "very-oral-b-io6-black-lava": {
-   "offers": [
-    {
-     "retailer": "Currys",
-     "price": 99.0,
-     "url": "https://www.currys.co.uk/products/oral-b-io-6-electric-toothbrush-black-10242650.html",
-     "inStock": null,
-     "checked": "2026-12-11T06:28:00Z"
-    },
-    {
-     "retailer": "Superdrug",
-     "price": 108.99,
-     "url": "https://www.superdrug.com/p/820737",
-     "inStock": false,
-     "checked": "2026-12-11T06:28:00Z",
-     "note": "No longer available online; store collection only"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "Currys",
-     "stars": 4.6,
-     "count": 218,
-     "url": "https://www.currys.co.uk/products/oral-b-io-6-electric-toothbrush-black-10242650.html"
-    }
-   ],
-   "checkedRetailers": [
-    "Superdrug",
-    "Currys"
-   ],
-   "blocked": []
-  },
   "very-call-of-duty-black-ops-7-ps5": {
    "offers": [
     {
@@ -309,6 +228,46 @@
    "checkedRetailers": [
     "John Lewis"
    ],
+   "blocked": []
+  },
+  "very-marc-jacobs-daisy-wild-edp-gift-set-50ml": {
+   "offers": [
+    {
+     "retailer": "Superdrug",
+     "price": 69.6,
+     "url": "https://www.superdrug.com/gift-shop/fragrance-gift-sets-for-her/marc-jacobs-daisy-wild-edp-50ml-pen-spray-10ml-gift-set/p/868320",
+     "inStock": false,
+     "checked": "2026-12-13T06:31:00Z",
+     "note": "Superdrug page says no longer available online (store collection only)"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Superdrug",
+    "The Perfume Shop"
+   ],
+   "blocked": []
+  },
+  "sephora-sol-de-janeiro-smooth-bright-solidays": {
+   "offers": [
+    {
+     "retailer": "Notino",
+     "price": 41.9,
+     "url": "https://www.notino.co.uk/sol-de-janeiro/smooth-bright-solidays-gift-set-for-women/",
+     "inStock": true,
+     "checked": "2026-12-13T06:31:00Z"
+    }
+   ],
+   "ratings": [],
+   "checkedRetailers": [
+    "Notino"
+   ],
+   "blocked": []
+  },
+  "very-gta-vi-ps5": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
    "blocked": []
   }
  }
