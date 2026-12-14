@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-13T06:31:00Z",
+ "updated": "2026-12-14T08:30:00Z",
  "deals": [
-  {
-   "id": "argos-starts-with-ends-with-game",
-   "title": "Relatable Starts With Ends With Game",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/9231643",
-   "price": 14.65,
-   "was": 22.0,
-   "checked": "2026-12-12T06:29:00Z",
-   "added": "2026-11-27T06:35:00Z",
-   "note": "Save 1/3; checked on Argos's product page 12 Dec; stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids",
-    "her",
-    "him"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
   {
    "id": "footlocker-nike-air-max-90-baby-black",
    "title": "Nike Air Max 90 Baby Shoes, Black",
@@ -30,9 +8,9 @@
    "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
    "price": 28,
    "was": 59.99,
-   "checked": "2026-12-12T06:29:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-11-22T12:54:42Z",
-   "note": "Save £31.99; baby sizes; checked on Foot Locker's product page 12 Dec",
+   "note": "Save £31.99; baby sizes; checked on Foot Locker's product page 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -300,9 +278,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
    "price": 50.0,
    "was": 89.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-01T06:35:00Z",
-   "note": "Save £39.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £39.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -339,9 +317,9 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Was £70 at Argos; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £50; Was £70 at Argos; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -359,9 +337,9 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Half price; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £35; Half price; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -378,9 +356,9 @@
    "url": "https://www.very.co.uk/marc-jacobs-daisy-ever-so-fresh-eau-de-parfum-125ml/1600785478.prd",
    "price": 84,
    "was": 119,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-06T06:29:16Z",
-   "note": "Save £35; checked on Very's Marc Jacobs perfume listing 13 Dec",
+   "note": "Save £35; checked on Very's Marc Jacobs perfume listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -418,9 +396,9 @@
    "url": "https://www.argos.co.uk/product/9527223",
    "price": 18.75,
    "was": 25,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-06T06:29:16Z",
-   "note": "Save 25%; checked on Argos's Pokémon playsets listing 13 Dec; stock depends on postcode",
+   "note": "Save £6.25; stock depends on postcode; checked on Argos product page 14 Dec",
    "category": "toys",
    "for": [
     "kids"
@@ -438,9 +416,9 @@
    "url": "https://www.argos.co.uk/product/7797787",
    "price": 11,
    "was": 22,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £11; Half price; stock depends on postcode; checked on Argos toiletries gift set listing 14 Dec",
    "category": "beauty",
    "for": [
     "him"
@@ -460,9 +438,9 @@
    "url": "https://www.argos.co.uk/product/8423634",
    "price": 15,
    "was": 30,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £15; Half price; stock depends on postcode; checked on Argos toiletries gift set listing 14 Dec",
    "category": "beauty",
    "for": [
     "him"
@@ -482,9 +460,9 @@
    "url": "https://www.argos.co.uk/product/7798607",
    "price": 25,
    "was": 50,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Half price; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £25; Half price; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -502,9 +480,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-dunk-low-grade-school-shoes/316707025504.html",
    "price": 50,
    "was": 69.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Save £19.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -521,9 +499,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-cosmic-runner-road-grade-school-shoes/316706179104.html",
    "price": 25,
    "was": 44.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Save £19.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -540,9 +518,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316701834604.html",
    "price": 55,
    "was": 74.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Save £19.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -559,9 +537,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-p-6000-grade-school-shoes/316707020604.html",
    "price": 50,
    "was": 77.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Save £27.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £27.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -578,9 +556,9 @@
    "url": "https://www.footlocker.co.uk/en/product/nike-air-max-tuned-1-grade-school-shoes/316707017204.html",
    "price": 65,
    "was": 109.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-07T06:30:41Z",
-   "note": "Save £44.99; checked on Foot Locker's kids sale listing 13 Dec; older kids' sizes",
+   "note": "Save £44.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
    "category": "sport",
    "for": [
     "kids"
@@ -591,36 +569,15 @@
    ]
   },
   {
-   "id": "sephora-prada-paradoxe-edp-set-50ml",
-   "title": "Prada Paradoxe Eau de Parfum Set 50ml + 10ml",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/prada-paradoxe-eau-de-parfum-set",
-   "price": 86.25,
-   "was": 115,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-08T06:31:36Z",
-   "note": "Save £28.75 (25% off); checked on Sephora's product page 13 Dec; stock may vary",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
-   ]
-  },
-  {
    "id": "sephora-laneige-hydration-heroes-set",
    "title": "Laneige Hydration Heroes Day & Night Routine Set",
    "retailer": "Sephora",
    "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
    "price": 23.8,
    "was": 34,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £10.20 (30% off); checked on Sephora's product page 13 Dec; stock may vary",
+   "note": "Save £10.20; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -637,9 +594,9 @@
    "url": "https://www.johnlewis.com/elemis-the-rose-ritual-skincare-gift-set/p115855773",
    "price": 88,
    "was": 110,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £22 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £22; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -658,9 +615,9 @@
    "url": "https://www.johnlewis.com/elemis-the-luxury-body-edit-gift-set/p115855762",
    "price": 64.0,
    "was": 80.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £16 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £16; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -679,9 +636,9 @@
    "url": "https://www.johnlewis.com/elemis-melt-the-day-away-skincare-gift-set/p115855727",
    "price": 44.0,
    "was": 55.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £11 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £11; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -698,9 +655,9 @@
    "url": "https://www.johnlewis.com/elemis-the-mens-daily-trio-skincare-gift-set/p115855733",
    "price": 52.0,
    "was": 65.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £13 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £13; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "him"
@@ -801,9 +758,9 @@
    "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
    "price": 20,
    "was": 35.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-09T06:55:00Z",
-   "note": "PEGI 3; save £15.99 (price matched); checked on John Lewis's product page 13 Dec",
+   "note": "PEGI 3; save £15.99; checked on John Lewis product page 14 Dec",
    "category": "gaming",
    "for": [
     "kids",
@@ -821,9 +778,9 @@
    "url": "https://www.argos.co.uk/product/8764238",
    "price": 15,
    "was": 30,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-09T06:55:00Z",
-   "note": "Half price; checked on Argos's Christmas beauty gifts listing 13 Dec; stock depends on postcode",
+   "note": "Save £15; Half price; stock depends on postcode; checked on Argos toiletries gift set listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -842,9 +799,9 @@
    "url": "https://www.sephora.co.uk/p/maria-nila-beauty-box-true-soft-P10063206",
    "price": 27.6,
    "was": 46,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-10T06:30:00Z",
-   "note": "Save £18.40 (40% off); limited edition haircare set; checked on Sephora's product page 13 Dec; stock may vary",
+   "note": "Save £18.40; limited edition haircare set; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -862,9 +819,9 @@
    "url": "https://www.johnlewis.com/elemis-frangipani-delights-skincare-gift-set/p115855721",
    "price": 29.6,
    "was": 37,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-10T06:30:00Z",
-   "note": "Save £7.40 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £7.40; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -903,9 +860,9 @@
    "url": "https://www.very.co.uk/playstation-call-of-dutyreg-black-opsnbsp7-playstationreg5/1601175535.prd",
    "price": 26.99,
    "was": 57,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-10T06:30:00Z",
-   "note": "PEGI 18; save £30.01; checked on Very's PlayStation 5 games listing 13 Dec",
+   "note": "PEGI 18; save £30.01; checked on Very's PlayStation 5 games listing 14 Dec",
    "category": "gaming",
    "for": [
     "him"
@@ -922,9 +879,9 @@
    "url": "https://www.johnlewis.com/elemis-nourish-smooth-duo-green-fig-stocking-filler-skincare-gift-set/p115855738",
    "price": 24.0,
    "was": 30.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £6 (20%); stocking filler; checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £6; stocking filler; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -942,9 +899,9 @@
    "url": "https://www.johnlewis.com/elemis-resurface-glow-duo-skincare-gift-set/p115855756",
    "price": 56.0,
    "was": 70.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £14 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £14; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -962,9 +919,9 @@
    "url": "https://www.johnlewis.com/elemis-the-ultimate-getaway-collection-skincare-gift-set/p115855704",
    "price": 88.0,
    "was": 110.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £22 (20%); checked on John Lewis's Elemis gift set listing 13 Dec",
+   "note": "Save £22; checked on John Lewis Elemis gift sets listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -982,9 +939,9 @@
    "url": "https://www.sephora.co.uk/p/benefit-cosmetics-the-porefessional-pour-priming-setting-christmas-beauty-set",
    "price": 16.0,
    "was": 20.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £4 (20% off); 7.5ml + 5ml; checked on Sephora's product page 13 Dec; stock may vary",
+   "note": "Save £4; 7.5ml + 5ml; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1002,28 +959,9 @@
    "url": "https://www.sephora.co.uk/p/bobbi-brown-holiday-cracker",
    "price": 36.0,
    "was": 45.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £9 (20% off); Bellini + Taupe; checked on Sephora's product page 13 Dec; stock may vary",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "sephora-anastasia-soft-glam-palette",
-   "title": "Anastasia Beverly Hills Soft Glam Eyeshadow Palette",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/anastasia-beverly-hills-soft-glam-eyeshadow-palette",
-   "price": 35.95,
-   "was": 46.0,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-11T06:28:00Z",
-   "note": "Save £10.05 (22% off); checked on Sephora's product page 13 Dec; stock may vary",
+   "note": "Save £9; Bellini + Taupe; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1040,9 +978,9 @@
    "url": "https://www.very.co.uk/marc-jacobs-daisy-wild-eau-de-parfum-gift-set-50ml-10ml/1601362856.prd",
    "price": 65,
    "was": 87,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £22; checked on Very's Marc Jacobs perfume listing 13 Dec",
+   "note": "Save £22; checked on Very's Marc Jacobs perfume listing 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1061,9 +999,9 @@
    "url": "https://www.very.co.uk/oral-b-io2-night-black-amp-calm-pink-electric-toothbrushes/1601132647.prd",
    "price": 65,
    "was": 170,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Two toothbrushes; save £105; checked on Very's Oral-B electric toothbrush listing 13 Dec",
+   "note": "Save £105; Two toothbrushes; checked on Very's electric toothbrush listing 14 Dec",
    "category": "beauty",
    "for": [
     "her",
@@ -1099,11 +1037,11 @@
    "title": "Kate Spade New York Duo Mini Shoulder Bag, Black",
    "retailer": "Very",
    "url": "https://www.very.co.uk/kate-spade-new-york-duo-mini-shoulder-bag-black/1601318464.prd",
-   "price": 97,
+   "price": 82.45,
    "was": 195,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £98; checked on Very's women's bags offers listing 13 Dec",
+   "note": "Save £112.55; checked on Very's women's bags offers listing 14 Dec",
    "category": "fashion",
    "for": [
     "her"
@@ -1120,9 +1058,9 @@
    "url": "https://www.very.co.uk/radley-18ct-gp-mop-heart-flower-friendship-bracelet/1601229583.prd",
    "price": 36,
    "was": 45,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £9; checked on Very's jewellery listing 13 Dec",
+   "note": "Save £9; checked on Very's bracelets listing 14 Dec",
    "category": "fashion",
    "for": [
     "her"
@@ -1141,9 +1079,9 @@
    "url": "https://www.very.co.uk/hot-diamonds-sterling-silver-memories-pendant/1600203848.prd",
    "price": 53,
    "was": 89,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £36; checked on Very's jewellery listing 13 Dec",
+   "note": "Save £36; checked on Very's Hot Diamonds listing 14 Dec",
    "category": "fashion",
    "for": [
     "her"
@@ -1162,9 +1100,9 @@
    "url": "https://www.very.co.uk/playstation-grand-theft-auto-vi-playstationreg5/1601175470.prd",
    "price": 62.99,
    "was": 69.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "PEGI 18; save £7; checked on Very's PlayStation 5 games listing 13 Dec",
+   "note": "PEGI 18; save £7; checked on Very's PlayStation 5 games listing 14 Dec",
    "category": "gaming",
    "for": [
     "him"
@@ -1181,9 +1119,9 @@
    "url": "https://www.very.co.uk/nintendo-sports-resort-nintendo-switchnbsp2/1601289079.prd",
    "price": 33.99,
    "was": 41.99,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "PEGI 7; save £8; checked on Very's Switch 2 games listing 13 Dec",
+   "note": "PEGI 7; save £8; checked on Very's Switch 2 games listing 14 Dec",
    "category": "gaming",
    "for": [
     "kids"
@@ -1200,9 +1138,9 @@
    "url": "https://www.sephora.co.uk/p/moroccanoil-refresh-nourish-go-P1000208473",
    "price": 14,
    "was": 28,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Half price; 30ml mist + 25ml oil + 65ml dry shampoo; checked on Sephora's product page 13 Dec; stock may vary",
+   "note": "Save £14; Half price; 30ml mist + 25ml oil + 65ml dry shampoo; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1221,9 +1159,9 @@
    "url": "https://www.sephora.co.uk/p/tatcha-must-have-moisture-minis",
    "price": 37.1,
    "was": 53,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £15.90 (30% off); 3 x 15ml; checked on Sephora's sale gift sets listing 13 Dec; stock may vary",
+   "note": "Save £15.90; 3 x 15ml; stock may vary; checked on Sephora product page 14 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -1259,9 +1197,9 @@
    "url": "https://www.dunelm.com/product/bourbon-creme-bow-candle-room-spray-gift-set-1000297624",
    "price": 8.4,
    "was": 12,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £3.60 (30%); checked on Dunelm's Christmas candles listing 13 Dec",
+   "note": "Save £3.60; checked on Dunelm product page 14 Dec",
    "category": "home",
    "for": [
     "her",
@@ -1281,9 +1219,9 @@
    "url": "https://www.dunelm.com/product/bourbon-creme-candle-1000298344",
    "price": 10.5,
    "was": 15,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £4.50 (30%); checked on Dunelm's Christmas candles listing 13 Dec",
+   "note": "Save £4.50; checked on Dunelm product page 14 Dec",
    "category": "home",
    "for": [
     "her",
@@ -1303,9 +1241,9 @@
    "url": "https://www.dunelm.com/product/stocking-satsuma-diffuser-1000298350",
    "price": 12.6,
    "was": 18,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
-   "note": "Save £5.40 (30%); checked on Dunelm's Christmas candles listing 13 Dec",
+   "note": "Save £5.40; checked on Dunelm product page 14 Dec",
    "category": "home",
    "for": [
     "her",
@@ -1316,6 +1254,25 @@
     "secret-santa",
     "housewarming",
     "thank-you"
+   ]
+  },
+  {
+   "id": "very-cod-modern-warfare-4-ps5",
+   "title": "Call of Duty: Modern Warfare 4, PS5 (PEGI 18)",
+   "retailer": "Very",
+   "url": "https://www.very.co.uk/playstation-call-of-dutyreg-modern-warfarereg-4-ndash-playstationreg5/1601175475.prd",
+   "price": 48.99,
+   "was": 58.99,
+   "checked": "2026-12-14T08:30:00Z",
+   "added": "2026-12-14T08:30:00Z",
+   "note": "PEGI 18; save £10; checked on Very's PlayStation 5 games listing 14 Dec",
+   "category": "gaming",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
    ]
   }
  ]

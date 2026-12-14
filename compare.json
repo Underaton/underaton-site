@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:31:00Z",
+ "updated": "2026-12-14T08:30:00Z",
  "deals": {
   "footlocker-nike-air-max-90-baby-black": {
    "offers": [
@@ -28,19 +28,6 @@
    "similar": {
     "category": "sport"
    }
-  },
-  "argos-starts-with-ends-with-game": {
-   "offers": [],
-   "ratings": [
-    {
-     "source": "Argos",
-     "stars": 4.5,
-     "count": 8,
-     "url": "https://www.argos.co.uk/product/9231643"
-    }
-   ],
-   "checkedRetailers": [],
-   "blocked": []
   },
   "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml": {
    "offers": [],
@@ -143,28 +130,6 @@
     "category": "sport"
    }
   },
-  "sephora-prada-paradoxe-edp-set-50ml": {
-   "offers": [
-    {
-     "retailer": "The Perfume Shop",
-     "price": 115.0,
-     "url": "https://www.theperfumeshop.com/prada/paradoxe/eau-de-parfum-refillable-gift-set/p/31740EDPXS",
-     "inStock": null,
-     "checked": "2026-12-09T07:20:00Z",
-     "note": "Full price at The Perfume Shop (RRP shown, no reduction)"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "The Perfume Shop",
-    "Superdrug",
-    "John Lewis"
-   ],
-   "blocked": [
-    "Superdrug",
-    "John Lewis"
-   ]
-  },
   "jl-sonic-racing-crossworlds-ps5": {
    "offers": [
     {
@@ -179,8 +144,8 @@
      "price": 24.99,
      "url": "https://www.very.co.uk/playstation-sonic-racing-crossworlds-playstationreg5/1601221194.prd",
      "inStock": null,
-     "checked": "2026-12-13T06:31:00Z",
-     "note": "Very shows £24.99 (was £39.99), seen on its PlayStation 5 games listing 13 Dec"
+     "checked": "2026-12-14T08:30:00Z",
+     "note": "Very shows £24.99 (was £39.99), seen on its PlayStation 5 games listing 14 Dec"
     }
    ],
    "ratings": [],
@@ -233,18 +198,34 @@
   "very-marc-jacobs-daisy-wild-edp-gift-set-50ml": {
    "offers": [
     {
+     "retailer": "John Lewis",
+     "price": 87.0,
+     "url": "https://www.johnlewis.com/marc-jacobs-daisy-wild-gift-set/p115922242",
+     "inStock": null,
+     "checked": "2026-12-14T08:30:00Z",
+     "note": "Full price at John Lewis (50ml EDP + 10ml travel spray)"
+    },
+    {
      "retailer": "Superdrug",
      "price": 69.6,
      "url": "https://www.superdrug.com/gift-shop/fragrance-gift-sets-for-her/marc-jacobs-daisy-wild-edp-50ml-pen-spray-10ml-gift-set/p/868320",
      "inStock": false,
-     "checked": "2026-12-13T06:31:00Z",
-     "note": "Superdrug page says no longer available online (store collection only)"
+     "checked": "2026-12-14T08:30:00Z",
+     "note": "Superdrug says no longer available online (collect in store only)"
     }
    ],
-   "ratings": [],
+   "ratings": [
+    {
+     "source": "John Lewis",
+     "stars": 4.7,
+     "count": 2625,
+     "url": "https://www.johnlewis.com/marc-jacobs-daisy-wild-gift-set/p115922242"
+    }
+   ],
    "checkedRetailers": [
     "Superdrug",
-    "The Perfume Shop"
+    "The Perfume Shop",
+    "John Lewis"
    ],
    "blocked": []
   },
@@ -265,6 +246,12 @@
    "blocked": []
   },
   "very-gta-vi-ps5": {
+   "offers": [],
+   "ratings": [],
+   "checkedRetailers": [],
+   "blocked": []
+  },
+  "very-cod-modern-warfare-4-ps5": {
    "offers": [],
    "ratings": [],
    "checkedRetailers": [],
