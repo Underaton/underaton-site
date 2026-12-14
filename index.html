@@ -449,6 +449,7 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
     } catch (e) { return "direct"; }
   }
   trafficSource();
+  function srcCode(v) { return /tiktok|^tt/.test(v) ? "tt" : /google/.test(v) ? "go" : /bing/.test(v) ? "bi" : /chatgpt|openai|perplexity|claude/.test(v) ? "ai" : /instagram|facebook/.test(v) ? "ig" : v == "direct" ? "dr" : /^ref-/.test(v) ? "rf" : "ut"; }
 
   function fmtChecked(d) {
     try { var t = new Date(d.checked); return t.getDate() + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][t.getMonth()]; } catch (e) { return "today"; }
@@ -460,7 +461,7 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
     if (!r || !r.approved || !r.template) return "/go/" + String(d.retailer).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "/#" + encodeURIComponent(url);
     if (r.template.indexOf("{awin}") > -1 && !settings.awinPublisherId) return url;
     var out = r.template.split("{awin}").join(encodeURIComponent(settings.awinPublisherId || "")).split("{url}").join(encodeURIComponent(url));
-    if (out.indexOf("awin1.com") > -1) out += "&clickref=home&clickref3=" + encodeURIComponent(trafficSource());
+    if (out.indexOf("awin1.com") > -1) { var v = trafficSource(); out += "&clickref=" + srcCode(v) + ".home&clickref3=" + encodeURIComponent(v); }
     return safeUrl(out) || url;
   }
 
