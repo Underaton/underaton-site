@@ -139,6 +139,12 @@
    "network": "Awin",
    "approved": true,
    "template": "https://www.awin1.com/cread.php?awinmid=3017&awinaffid={awin}&ued={url}"
+  },
+  {
+   "name": "Goldsmiths",
+   "network": "Awin",
+   "approved": true,
+   "template": "https://www.awin1.com/cread.php?awinmid=2174&awinaffid={awin}&ued={url}"
   }
  ],
  "social": {
