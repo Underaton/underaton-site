@@ -94,6 +94,12 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline: 3px solid
 
 /* Sections */
 section.block { padding-top: 40px; }
+.npgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.np{display:flex;flex-direction:column;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:12px;text-decoration:none;color:var(--ink)}
+.np:hover{border-color:var(--ink)}
+.np img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:#fff}
+.npb{font-size:13px;font-weight:700;color:var(--muted)}.npn{font-weight:700;line-height:1.25}
+.npp small{color:var(--muted)}.npc{margin-top:auto;font-weight:700;text-decoration:underline}
 .sechead { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
 .sechead h2 { font-size: clamp(26px, 3.6vw, 36px); font-weight: 800; letter-spacing: -0.5px; }
 .sechead p { margin: 0; color: var(--muted); }
@@ -290,6 +296,12 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
     <div class="sechead"><h2>Featured partner</h2><p id="feat-sub"></p></div>
     <p class="small featnote"><strong>#ad</strong> Featured partners are retailers we have an affiliate partnership with, so we may earn commission if you buy. Prices are checked like every other deal. The main list below is still ordered by saving.</p>
     <div class="grid" id="feat"></div>
+  </section>
+
+  <section class="block wrap" id="newp-wrap" data-until="2026-12-19T23:59:00Z">
+    <div class="sechead"><h2>New this week: gifts for her</h2><p>From shops we&#8217;ve just started working with</p></div>
+    <p class="small featnote"><strong>#ad</strong> These are affiliate partners, so we may earn commission if you buy. They&#8217;re normal prices, not sale prices, so there&#8217;s no saving shown. Prices from each shop&#8217;s product feed, checked 14 Dec.</p>
+    <div class="npgrid"><a class="np" href="https://www.awin1.com/pclick.php?p=46205562793&amp;a=3160942&amp;m=488" rel="sponsored nofollow noopener" target="_blank" data-np="1"><img src="https://images2.productserve.com/?w=400&amp;h=400&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Amedia.bunches.co.uk%2Fproducts%2F570x570%2Flbxhc26-1.jpg&amp;feedId=488&amp;k=7495236cba3d629d0002443aea735f8948e787be" alt="Happy Christmas Letterbox Flowers" loading="lazy" width="400" height="400"><span class="npb">Bunches</span><span class="npn">Happy Christmas Letterbox Flowers</span><span class="npp"><strong>£27.95</strong> <small>+ £4.99 delivery (1–2 working days)</small></span><span class="npc">See it at Bunches</span></a><a class="np" href="https://www.awin1.com/pclick.php?p=44749798251&amp;a=3160942&amp;m=125422" rel="sponsored nofollow noopener" target="_blank" data-np="1"><img src="https://images2.productserve.com/?w=400&amp;h=400&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0074%2F6235%2F5059%2Ffiles%2Fsecret-santa-letterbox-2082586.jpg%3Fv%3D1772618411&amp;feedId=488&amp;k=b53accc3c0c615feee9379be6b6437ab93914708" alt="Secret Santa Letterbox Gift" loading="lazy" width="400" height="400"><span class="npb">Social Stories Club</span><span class="npn">Secret Santa Letterbox Gift</span><span class="npp"><strong>£19</strong> <small>+ delivery</small></span><span class="npc">See it at Social Stories Club</span></a><a class="np" href="https://www.awin1.com/cread.php?awinmid=108812&amp;awinaffid=3160942&amp;ued=https%3A%2F%2Ftenthmuselondon.com%2Fproducts%2Fvanilla-afterglow-solid-perfume-balm%3Fvariant%3D49243674050843" rel="sponsored nofollow noopener" target="_blank" data-np="1"><img src="https://cdn.shopify.com/s/files/1/0716/0935/2475/files/11.png?v=1767565333" alt="Vanilla Afterglow Solid Perfume Balm" loading="lazy" width="400" height="400"><span class="npb">Tenth Muse</span><span class="npn">Vanilla Afterglow Solid Perfume Balm</span><span class="npp"><strong>£18</strong> <small>+ delivery</small></span><span class="npc">See it at Tenth Muse</span></a><a class="np" href="https://www.awin1.com/cread.php?awinmid=101517&amp;awinaffid=3160942&amp;ued=https%3A%2F%2Fwww.scottishfinesoaps.com%2Fproducts%2Fau-lait-signature-gift-set%3Fvariant%3D53984692011393" rel="sponsored nofollow noopener" target="_blank" data-np="1"><img src="https://cdn.shopify.com/s/files/1/0025/1691/0192/files/S20006.jpg?v=1750074633" alt="Au Lait Signature Gift Set" loading="lazy" width="400" height="400"><span class="npb">Scottish Fine Soaps</span><span class="npn">Au Lait Signature Gift Set</span><span class="npp"><strong>£19.95</strong> <small>+ delivery</small></span><span class="npc">See it at Scottish Fine Soaps</span></a></div>
   </section>
 
   <section class="block wrap" id="spot-wrap">
@@ -684,5 +696,8 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db2f8f2a04c149f3b67841dc65327a5b"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script>(function(){try{var w=document.getElementById("newp-wrap");if(!w)return;if(new Date()>new Date(w.getAttribute("data-until"))){w.remove();return}
+w.addEventListener("click",function(e){var a=e.target.closest("a[data-np]");if(!a||a.href.indexOf("clickref=")>-1)return;var v="direct";try{v=sessionStorage.getItem("uat_src")||(document.referrer?"ref-"+new URL(document.referrer).hostname.replace(/^www\./,"").replace(/[^a-z0-9-]/g,"").slice(0,30):"direct")}catch(y){}var c=/tiktok|^tt/.test(v)?"tt":/google/.test(v)?"go":/bing/.test(v)?"bi":/chatgpt|openai|perplexity|claude/.test(v)?"ai":/instagram|facebook/.test(v)?"ig":v=="direct"?"dr":/^ref-/.test(v)?"rf":"ut";a.href+="&clickref="+c+".home-new&clickref3="+encodeURIComponent(v)},true)}catch(x){}})();</script>
 </body>
 </html>
