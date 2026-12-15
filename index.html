@@ -101,8 +101,8 @@ section.block { padding-top: 40px; }
 .npb{font-size:13px;font-weight:700;color:var(--muted)}.npn{font-weight:700;line-height:1.25}
 .npp small{color:var(--muted)}.npc{margin-top:auto;font-weight:700;text-decoration:underline}
 .lw{display:inline-flex;flex-direction:column;line-height:1.05}.tagl{font:600 12px var(--font-body);color:var(--muted);letter-spacing:0;margin-top:3px}
-.story .storyin{max-width:720px;margin:0 auto;background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:28px 30px}
-.story h2{font-size:clamp(24px,3.2vw,32px);font-weight:800;letter-spacing:-0.4px;margin:0 0 12px}.story p{color:var(--ink-2);margin:0 0 12px;line-height:1.6}.story .storyend{font-weight:800;color:var(--ink);margin:6px 0 0}
+.story{width:100%;background:var(--ink,#161a33);color:#fff;padding:56px 0;margin:8px 0 24px}.story .storyin{max-width:1180px;columns:2 380px;column-gap:56px}.story h2{column-span:all;color:#fff}
+.story h2{font-size:clamp(24px,3.2vw,32px);font-weight:800;letter-spacing:-0.4px;margin:0 0 12px}.story p{color:rgba(255,255,255,.82);break-inside:avoid;margin:0 0 12px;line-height:1.6}.story .storyend{font-weight:800;color:#fff;margin:6px 0 0}
 .sechead { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
 .sechead h2 { font-size: clamp(26px, 3.6vw, 36px); font-weight: 800; letter-spacing: -0.5px; }
 .sechead p { margin: 0; color: var(--muted); }
@@ -295,8 +295,8 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
 </header>
 
 <main id="deals-view">
-  <section class="block wrap story" id="story">
-    <div class="storyin">
+  <section class="story" id="story">
+    <div class="storyin wrap">
       <h2>Beautiful things, within reach</h2>
       <p>There are things we all notice and quietly put back. The watch with the soft rose-gold face. The perfume that smells like a holiday. The bag she keeps sending you links to. Beautiful, wanted, and just a little out of reach.</p>
       <p>Then, for a few days, they aren’t. A shop lowers the price, a set goes on offer, a season ends. Those moments are easy to miss, and finding them takes hours of searching across dozens of websites.</p>
