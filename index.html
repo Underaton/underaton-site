@@ -101,7 +101,7 @@ section.block { padding-top: 40px; }
 .npb{font-size:13px;font-weight:700;color:var(--muted)}.npn{font-weight:700;line-height:1.25}
 .npp small{color:var(--muted)}.npc{margin-top:auto;font-weight:700;text-decoration:underline}
 .lw{display:inline-flex;flex-direction:column;line-height:1.05}.tagl{font:600 12px var(--font-body);color:var(--muted);letter-spacing:0;margin-top:3px}
-.story{width:100%;background:var(--ink,#161a33);color:#fff;padding:56px 0;margin:8px 0 24px}.story .storyin{max-width:1180px;columns:2 380px;column-gap:56px}.story h2{column-span:all;color:#fff}
+.story{width:100%;background:var(--ink,#161a33);color:#fff;padding:56px 0;margin:8px 0 24px}.story .storyin{max-width:1180px}.story h2{color:#fff}.story .lead{font-size:19px;max-width:640px;color:rgba(255,255,255,.85)}.story .three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:26px}.story .three b{display:block;font-size:17px;margin-bottom:4px}.story .three span{color:rgba(255,255,255,.72);font-size:15px;line-height:1.5}@media(max-width:720px){.story .three{grid-template-columns:1fr;gap:16px}.story{padding:40px 0}}
 .story h2{font-size:clamp(24px,3.2vw,32px);font-weight:800;letter-spacing:-0.4px;margin:0 0 12px}.story p{color:rgba(255,255,255,.82);break-inside:avoid;margin:0 0 12px;line-height:1.6}.story .storyend{font-weight:800;color:#fff;margin:6px 0 0}
 .sechead { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
 .sechead h2 { font-size: clamp(26px, 3.6vw, 36px); font-weight: 800; letter-spacing: -0.5px; }
@@ -298,12 +298,12 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
   <section class="story" id="story">
     <div class="storyin wrap">
       <h2>Beautiful things, within reach</h2>
-      <p>There are things we all notice and quietly put back. The watch with the soft rose-gold face. The perfume that smells like a holiday. The bag she keeps sending you links to. Beautiful, wanted, and just a little out of reach.</p>
-      <p>Then, for a few days, they aren’t. A shop lowers the price, a set goes on offer, a season ends. Those moments are easy to miss, and finding them takes hours of searching across dozens of websites.</p>
-      <p>So we do it for you. Every morning we go through the UK’s best shops, from Goldsmiths to John Lewis, and bring the most desirable things together in one place, at the moment they come within reach, sorted by who they’re for, by budget and by the moment you’re shopping for.</p>
-      <p>Whether you’re choosing a gift that says “I know you”, treating yourself after a long month, or replacing something you use every day with something better, you’ll find it here in a few clicks, not a few hours.</p>
-      <p>We only show a saving when it’s real: the shop’s own earlier price, checked on its own website. And you always buy directly from the shop, with its delivery and returns.</p>
-      <p class="storyend">Beautiful things. Within reach. Made simple.</p>
+      <p class="lead">The watch she keeps looking at. The perfume you'd never buy yourself. When they come within reach, we find them first.</p>
+      <div class="three">
+        <div><b>The best UK shops</b><span>BOSS, Swarovski, LEGO, beauty and more, in one place.</span></div>
+        <div><b>Checked every morning</b><span>Real prices from the shop's own site. No fake savings.</span></div>
+        <div><b>Found in seconds</b><span>For her, him, kids, home, or you. Hours of searching, done.</span></div>
+      </div>
     </div>
   </section>
   <section class="block wrap" id="feat-wrap" hidden>
