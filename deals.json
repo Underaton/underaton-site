@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:30:00Z",
+ "updated": "2026-12-15T06:30:00Z",
  "deals": [
   {
    "id": "footlocker-nike-air-max-90-baby-black",
@@ -275,9 +275,9 @@
    "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
    "price": 17.5,
    "was": 35.0,
-   "checked": "2026-12-13T06:31:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-01T06:35:00Z",
-   "note": "Half price (clearance) at Dunelm, shown as 'Original £35'; rated 4.8/5 (16 reviews); checked on Dunelm's product page 13 Dec",
+   "note": "Half price (clearance) at Dunelm, shown as 'Original £35'; rated 4.8/5 (16 reviews); checked on Dunelm's product page 15 Dec",
    "category": "kitchen",
    "for": [
     "home"
@@ -295,9 +295,9 @@
    "url": "https://www.argos.co.uk/product/7797440",
    "price": 20,
    "was": 70,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Save £50; Was £70 at Argos; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
+   "note": "Save £50; Was £70 at Argos; stock depends on postcode; checked on Argos premium skincare listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -315,9 +315,9 @@
    "url": "https://www.argos.co.uk/product/7818381",
    "price": 35,
    "was": 70,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-04T06:33:40Z",
-   "note": "Save £35; Half price; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
+   "note": "Save £35; Half price; stock depends on postcode; checked on Argos premium skincare listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -346,25 +346,6 @@
     "birthday",
     "anniversary",
     "valentines"
-   ]
-  },
-  {
-   "id": "argos-pokemon-carry-case-lighthouse-playset",
-   "title": "Pokémon Carry Case Lighthouse Playset",
-   "retailer": "Argos",
-   "url": "https://www.argos.co.uk/product/8975962",
-   "price": 30,
-   "was": 40,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-06T06:29:16Z",
-   "note": "Save 25%; checked on Argos's Pokémon playsets listing 13 Dec; stock depends on postcode",
-   "category": "toys",
-   "for": [
-    "kids"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
    ]
   },
   {
@@ -572,9 +553,9 @@
    "url": "https://www.johnlewis.com/elemis-the-rose-ritual-skincare-gift-set/p115855773",
    "price": 88,
    "was": 110,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £22; checked on John Lewis Elemis gift sets listing 14 Dec",
+   "note": "Save £22; checked on John Lewis Elemis gift sets listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -593,9 +574,9 @@
    "url": "https://www.johnlewis.com/elemis-the-luxury-body-edit-gift-set/p115855762",
    "price": 64.0,
    "was": 80.0,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-08T06:31:36Z",
-   "note": "Save £16; checked on John Lewis Elemis gift sets listing 14 Dec",
+   "note": "Save £16; checked on John Lewis Elemis gift sets listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -797,9 +778,9 @@
    "url": "https://www.johnlewis.com/elemis-frangipani-delights-skincare-gift-set/p115855721",
    "price": 29.6,
    "was": 37,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-10T06:30:00Z",
-   "note": "Save £7.40; checked on John Lewis Elemis gift sets listing 14 Dec",
+   "note": "Save £7.40; checked on John Lewis Elemis gift sets listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -808,27 +789,6 @@
     "christmas",
     "birthday",
     "thank-you"
-   ]
-  },
-  {
-   "id": "very-marc-jacobs-daisy-edt-50ml",
-   "title": "Marc Jacobs Daisy Eau de Toilette 50ml",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/marc-jacobs-daisy-eau-de-toilette-50ml/1600313733.prd",
-   "price": 52,
-   "was": 77,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-10T06:30:00Z",
-   "note": "Save £25; checked on Very's Marc Jacobs perfume listing 13 Dec",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "anniversary",
-    "valentines"
    ]
   },
   {
@@ -857,9 +817,9 @@
    "url": "https://www.johnlewis.com/elemis-nourish-smooth-duo-green-fig-stocking-filler-skincare-gift-set/p115855738",
    "price": 24.0,
    "was": 30.0,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £6; stocking filler; checked on John Lewis Elemis gift sets listing 14 Dec",
+   "note": "Save £6; stocking filler; checked on John Lewis Elemis gift sets listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -877,9 +837,9 @@
    "url": "https://www.johnlewis.com/elemis-resurface-glow-duo-skincare-gift-set/p115855756",
    "price": 56.0,
    "was": 70.0,
-   "checked": "2026-12-14T08:30:00Z",
+   "checked": "2026-12-15T06:30:00Z",
    "added": "2026-12-11T06:28:00Z",
-   "note": "Save £14; checked on John Lewis Elemis gift sets listing 14 Dec",
+   "note": "Save £14; checked on John Lewis Elemis gift sets listing 15 Dec",
    "category": "beauty",
    "for": [
     "her"
@@ -992,25 +952,6 @@
    ]
   },
   {
-   "id": "very-calvin-klein-monologo-tote-black",
-   "title": "Calvin Klein Embossed Monologo Tote Bag, Black",
-   "retailer": "Very",
-   "url": "https://www.very.co.uk/calvin-klein-embossed-monologo-tote-bag-black/1601315487.prd",
-   "price": 55,
-   "was": 100,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-13T06:31:00Z",
-   "note": "Save £45; checked on Very's women's bags offers listing 13 Dec",
-   "category": "fashion",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
    "id": "very-kate-spade-duo-mini-shoulder-bag-black",
    "title": "Kate Spade New York Duo Mini Shoulder Bag, Black",
    "retailer": "Very",
@@ -1110,27 +1051,6 @@
    ]
   },
   {
-   "id": "sephora-moroccanoil-refresh-nourish-go-trio",
-   "title": "Moroccanoil Refresh, Nourish & Go Haircare Trio",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/moroccanoil-refresh-nourish-go-P1000208473",
-   "price": 14,
-   "was": 28,
-   "checked": "2026-12-14T08:30:00Z",
-   "added": "2026-12-13T06:31:00Z",
-   "note": "Save £14; Half price; 30ml mist + 25ml oil + 65ml dry shampoo; stock may vary; checked on Sephora product page 14 Dec",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday",
-    "thank-you"
-   ]
-  },
-  {
    "id": "sephora-tatcha-must-have-moisture-minis",
    "title": "Tatcha Must-Have Moisture Minis Set",
    "retailer": "Sephora",
@@ -1140,25 +1060,6 @@
    "checked": "2026-12-14T08:30:00Z",
    "added": "2026-12-13T06:31:00Z",
    "note": "Save £15.90; 3 x 15ml; stock may vary; checked on Sephora product page 14 Dec",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
-   "id": "sephora-sol-de-janeiro-smooth-bright-solidays",
-   "title": "Sol de Janeiro Smooth & Bright Solidays Body Care Set",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/sol-de-janeiro-smooth-bright-solidays-set",
-   "price": 39.2,
-   "was": 49,
-   "checked": "2026-12-13T06:31:00Z",
-   "added": "2026-12-13T06:31:00Z",
-   "note": "Save £9.80 (20% off); mist, body wash, cream + brush; checked on Sephora's sale gift sets listing 13 Dec; stock may vary",
    "category": "beauty",
    "for": [
     "her"

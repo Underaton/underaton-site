@@ -38,15 +38,6 @@
     "category": "beauty"
    }
   },
-  "argos-pokemon-carry-case-lighthouse-playset": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
-   }
-  },
   "argos-pokemon-battle-arena-eevee-ralts": {
    "offers": [],
    "ratings": [],
@@ -162,23 +153,6 @@
    "blocked": [],
    "notes": "Not yet compared at other retailers"
   },
-  "very-marc-jacobs-daisy-edt-50ml": {
-   "offers": [
-    {
-     "retailer": "Superdrug",
-     "price": 46.2,
-     "url": "https://www.superdrug.com/p/277307",
-     "inStock": false,
-     "checked": "2026-12-10T06:30:00Z",
-     "note": "Superdrug says no longer available online (store collection may be offered)"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Superdrug"
-   ],
-   "blocked": []
-  },
   "very-call-of-duty-black-ops-7-ps5": {
    "offers": [
     {
@@ -226,22 +200,6 @@
     "Superdrug",
     "The Perfume Shop",
     "John Lewis"
-   ],
-   "blocked": []
-  },
-  "sephora-sol-de-janeiro-smooth-bright-solidays": {
-   "offers": [
-    {
-     "retailer": "Notino",
-     "price": 41.9,
-     "url": "https://www.notino.co.uk/sol-de-janeiro/smooth-bright-solidays-gift-set-for-women/",
-     "inStock": true,
-     "checked": "2026-12-13T06:31:00Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "Notino"
    ],
    "blocked": []
   },
