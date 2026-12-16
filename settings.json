@@ -180,6 +180,13 @@
       "approved": true,
       "template": "https://www.awin1.com/cread.php?awinmid=101517&awinaffid={awin}&ued={url}",
       "no_deals_page": true
+    },
+    {
+      "name": "Lucy & Yak",
+      "network": "Awin",
+      "approved": true,
+      "template": "https://www.awin1.com/cread.php?awinmid=127045&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     }
   ],
   "social": {
