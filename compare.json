@@ -29,24 +29,6 @@
     "category": "sport"
    }
   },
-  "very-marc-jacobs-daisy-ever-so-fresh-edp-125ml": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "beauty"
-   }
-  },
-  "argos-pokemon-battle-arena-eevee-ralts": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "similar": {
-    "category": "toys"
-   }
-  },
   "argos-old-spice-treasure-chest-giftset": {
    "offers": [],
    "ratings": [],
@@ -54,15 +36,6 @@
    "blocked": [
     "Boots"
    ],
-   "similar": {
-    "category": "beauty"
-   }
-  },
-  "argos-nivea-men-time-to-be-epic-giftset": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
    "similar": {
     "category": "beauty"
    }
@@ -144,75 +117,6 @@
     "Very",
     "Argos"
    ],
-   "blocked": []
-  },
-  "argos-nivea-time-to-indulge-giftset": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": [],
-   "notes": "Not yet compared at other retailers"
-  },
-  "very-call-of-duty-black-ops-7-ps5": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 52.99,
-     "url": "https://www.johnlewis.com/call-of-duty-black-ops-7-ps5/p114239665",
-     "inStock": null,
-     "checked": "2026-12-10T06:30:00Z"
-    }
-   ],
-   "ratings": [],
-   "checkedRetailers": [
-    "John Lewis"
-   ],
-   "blocked": []
-  },
-  "very-marc-jacobs-daisy-wild-edp-gift-set-50ml": {
-   "offers": [
-    {
-     "retailer": "John Lewis",
-     "price": 87.0,
-     "url": "https://www.johnlewis.com/marc-jacobs-daisy-wild-gift-set/p115922242",
-     "inStock": null,
-     "checked": "2026-12-14T08:30:00Z",
-     "note": "Full price at John Lewis (50ml EDP + 10ml travel spray)"
-    },
-    {
-     "retailer": "Superdrug",
-     "price": 69.6,
-     "url": "https://www.superdrug.com/gift-shop/fragrance-gift-sets-for-her/marc-jacobs-daisy-wild-edp-50ml-pen-spray-10ml-gift-set/p/868320",
-     "inStock": false,
-     "checked": "2026-12-14T08:30:00Z",
-     "note": "Superdrug says no longer available online (collect in store only)"
-    }
-   ],
-   "ratings": [
-    {
-     "source": "John Lewis",
-     "stars": 4.7,
-     "count": 2625,
-     "url": "https://www.johnlewis.com/marc-jacobs-daisy-wild-gift-set/p115922242"
-    }
-   ],
-   "checkedRetailers": [
-    "Superdrug",
-    "The Perfume Shop",
-    "John Lewis"
-   ],
-   "blocked": []
-  },
-  "very-gta-vi-ps5": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
-   "blocked": []
-  },
-  "very-cod-modern-warfare-4-ps5": {
-   "offers": [],
-   "ratings": [],
-   "checkedRetailers": [],
    "blocked": []
   },
   "tgjones-lego-botanicals-mini-orchid-10343": {
