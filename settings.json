@@ -150,31 +150,36 @@
       "name": "Sentier Fragrance",
       "network": "Awin",
       "approved": true,
-      "template": "https://www.awin1.com/cread.php?awinmid=44681&awinaffid={awin}&ued={url}"
+      "template": "https://www.awin1.com/cread.php?awinmid=44681&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     },
     {
       "name": "Bunches",
       "network": "Awin",
       "approved": true,
-      "template": "https://www.awin1.com/cread.php?awinmid=488&awinaffid={awin}&ued={url}"
+      "template": "https://www.awin1.com/cread.php?awinmid=488&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     },
     {
       "name": "Tenth Muse",
       "network": "Awin",
       "approved": true,
-      "template": "https://www.awin1.com/cread.php?awinmid=108812&awinaffid={awin}&ued={url}"
+      "template": "https://www.awin1.com/cread.php?awinmid=108812&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     },
     {
       "name": "Social Stories Club",
       "network": "Awin",
       "approved": true,
-      "template": "https://www.awin1.com/cread.php?awinmid=125422&awinaffid={awin}&ued={url}"
+      "template": "https://www.awin1.com/cread.php?awinmid=125422&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     },
     {
       "name": "Scottish Fine Soaps",
       "network": "Awin",
       "approved": true,
-      "template": "https://www.awin1.com/cread.php?awinmid=101517&awinaffid={awin}&ued={url}"
+      "template": "https://www.awin1.com/cread.php?awinmid=101517&awinaffid={awin}&ued={url}",
+      "no_deals_page": true
     }
   ],
   "social": {
