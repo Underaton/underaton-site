@@ -1,118 +1,41 @@
 # Under a Ton
 
-> Under a Ton is a UK gift site: hand-picked gifts under £100 from the UK's best shops, sorted by who they're for, by budget (£20, £50, £100) and by occasion. Every price shown is checked on the shop's own website. Visitors buy directly from the shop; some links are affiliate links.
+> Under a Ton is a UK gift site: hand-picked gifts under £100 from UK shops, sorted by who they're for, by budget (under £20, £20–£50, £50–£100) and by occasion. Visitors buy directly from the shop; some links are affiliate links.
 
-Last updated: 17 December 2026. Live deals: 50 (12 under £20, 19 £20–£50, 19 £50–£100).
+Gift ideas listed: 50 (12 under £20, 19 £20–£50, 19 £50–£100). List last changed: 17 December 2026.
 
-Real deal check: every listed deal is re-checked on the retailer's site at least daily; each deal shows how many times it has been checked since first spotted and whether its price changed. Method: https://underaton.co.uk/how-we-check.html
+How prices are checked: We re-check prices regularly, and every gift shows the date we last checked it. Was-prices are shown only when the shop's own website shows them for that exact item. Partner prices (Goldsmiths, TG Jones, Lucy & Yak) are checked by hand on the shop's own website; when our last check of one of their items is more than 3 days old we show no price or saving for it. Method: https://underaton.co.uk/how-we-check.html
 
-Editorial rules: a deal is listed only when the retailer itself shows a higher price it actually charged before; no 'worth' values; no unauthorised voucher codes; all posts and pages disclose affiliate links.
+Editorial rules: no 'worth' values; no unauthorised voucher codes; affiliate links are labelled.
 
 ## Key pages
-- [Home: all of today's gift ideas](https://underaton.co.uk/)
+- [Home: all gift ideas](https://underaton.co.uk/)
 - [Gift guides index](https://underaton.co.uk/guides/)
-- [Today's deals as JSON](https://underaton.co.uk/deals.json): title, retailer, price, was price, url, date checked
-
-Price freshness: Goldsmiths, TG Jones and Lucy & Yak block automatic checks, so when one of their items was last checked more than 3 days ago we show no price or saving for it (its price and was price in deals.json are then out of date); see today's price on the shop's own website.
 
 ## Guides
-- [Beauty and fragrance gifts under £100 (UK)](https://underaton.co.uk/guides/beauty-and-fragrance-gifts-under-100.html): Beauty and fragrance gifts under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
-- [Beauty gift sets on sale (UK)](https://underaton.co.uk/guides/beauty-gift-sets.html): Beauty, skincare and fragrance gift sets reduced today at UK shops, with every saving checked on the shop's own website.
-- [Black Friday 2026 (UK): dates and fake discounts](https://underaton.co.uk/guides/black-friday-2026-uk.html): When was Black Friday 2026 in the UK? Key dates, and how to spot a fake discount in any sale, from Black Friday to the January sales.
-- [Black Friday deals under £100 (UK)](https://underaton.co.uk/guides/black-friday-deals-under-100.html): Black Friday deals under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
 - [Book gifts under £20 (UK): signed editions](https://underaton.co.uk/guides/book-gifts-under-20.html): Book gifts under £20 for Christmas 2026 (UK): signed editions and children's favourites, picked from TG Jones.
-- [Christmas gifts for her under £100 (UK)](https://underaton.co.uk/guides/christmas-gifts-for-her-under-100.html): Christmas gifts for her under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
-- [Christmas gifts for him under £100 (UK)](https://underaton.co.uk/guides/christmas-gifts-for-him-under-100.html): Christmas gifts for him under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
-- [Christmas last order dates 2026 (UK)](https://underaton.co.uk/guides/christmas-last-order-dates-2026.html): Christmas 2026 last order and posting dates for UK retailers and Royal Mail, checked every morning so your gifts arrive in time.
-- [Gifts for her under £100 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-100.html): Gifts for her under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for her under £20 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-20.html): Gifts for her under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for her under £50 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-50.html): Gifts for her under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for him under £100 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-100.html): Gifts for him under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for him under £20 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-20.html): Gifts for him under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for him under £50 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-50.html): Gifts for him under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for kids under £100 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-100.html): Gifts for kids under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
-- [Gifts for kids under £20 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-20.html): Gifts for kids under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Gifts for kids under £50 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-50.html): Gifts for kids under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
-- [Home and kitchen gifts under £100 (UK)](https://underaton.co.uk/guides/home-and-kitchen-gifts-under-100.html): Home and kitchen gifts under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
-- [January sales 2027 (UK): what's worth buying](https://underaton.co.uk/guides/january-sales-2027.html): The UK January sales 2027, hand-picked: when the big sales start, and gifts genuinely reduced now for her, for him, for the home and for you.
-- [Jewellery and watch gifts on sale (UK)](https://underaton.co.uk/guides/jewellery-gifts-for-her.html): Jewellery and watch gifts reduced today in the UK, from BOSS, Michael Kors, Swarovski and more, with savings checked on the shop's own website.
-- [Kids’ Christmas gifts under £50 (UK)](https://underaton.co.uk/guides/kids-christmas-gifts-under-50.html): Kids’ Christmas gifts under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
-- [LEGO sets on sale (UK) under £20 and £50](https://underaton.co.uk/guides/lego-deals.html): LEGO sets on sale in the UK today, from Speed Champions and Minecraft to Botanicals flowers, with prices checked on the shop's own sale page.
-- [Secret Santa gifts under £20 (UK)](https://underaton.co.uk/guides/secret-santa-gifts-under-20.html): Secret Santa gifts under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
-
-## Product price comparisons
-- [Olay Radiance Renewal Gift Set price comparison](https://underaton.co.uk/p/olay-radiance-renewal-gift-set.html)
-- [Lucy & Yak Arlo Corduroy Dungarees, Dark Raspberry price comparison](https://underaton.co.uk/p/lucy-and-yak-arlo-corduroy-dungarees-dark-raspberry.html)
-- [Lucy & Yak Stevie Fleece, Studio Arhoj print price comparison](https://underaton.co.uk/p/lucy-and-yak-stevie-fleece-studio-arhoj-print.html)
-- [Lucy & Yak Blake Cropped Fleece, Celestial Checkerboard price comparison](https://underaton.co.uk/p/lucy-and-yak-blake-cropped-fleece-celestial-checkerboard.html)
-- [Lucy & Yak Tilda Corduroy Jumpsuit, Pomegranate price comparison](https://underaton.co.uk/p/lucy-and-yak-tilda-corduroy-jumpsuit-pomegranate.html)
-- [Lucy & Yak Nicks Full-Zip Fleece, Navy Folk Floral price comparison](https://underaton.co.uk/p/lucy-and-yak-nicks-full-zip-fleece-navy-folk-floral.html)
-- [Guess G Lace 34mm Ladies Watch, Gold price comparison](https://underaton.co.uk/p/guess-g-lace-34mm-ladies-watch-gold.html)
-- [Guess Ivy 32mm Ladies Watch, Gold price comparison](https://underaton.co.uk/p/guess-ivy-32mm-ladies-watch-gold.html)
-- [Dunelm Digital Kettle price comparison](https://underaton.co.uk/p/dunelm-digital-kettle.html)
-- [Rotary Cocktail 25mm Ladies Watch Black price comparison](https://underaton.co.uk/p/rotary-cocktail-25mm-ladies-watch-black.html)
-- [Rotary Cocktail 25mm Ladies Watch Mother Of Pearl price comparison](https://underaton.co.uk/p/rotary-cocktail-25mm-ladies-watch-mother-of-pearl.html)
-- [Swarovski Chroma Gold Stud Earrings price comparison](https://underaton.co.uk/p/swarovski-chroma-gold-stud-earrings.html)
-- [Timex Trend Transcend 34mm Gold Ladies Watch price comparison](https://underaton.co.uk/p/timex-trend-transcend-34mm-gold-ladies-watch.html)
-- [BOSS Symphony 38mm Watch price comparison](https://underaton.co.uk/p/boss-symphony-38mm-watch.html)
-- [Tommy Hilfiger Multifunction 44mm Watch (men's) price comparison](https://underaton.co.uk/p/tommy-hilfiger-multifunction-44mm-watch-mens.html)
-- [Lucy & Yak Micah Long-Sleeve Midi Dress, Ditsy Check price comparison](https://underaton.co.uk/p/lucy-and-yak-micah-long-sleeve-midi-dress-ditsy-check.html)
-- [Maria Nila True Soft Beauty Box with Hair Mist price comparison](https://underaton.co.uk/p/maria-nila-true-soft-beauty-box-with-hair-mist.html)
-- [Ted Baker Molina Monogram Bracelet price comparison](https://underaton.co.uk/p/ted-baker-molina-monogram-bracelet.html)
-- [Laneige Hydration Heroes Day & Night Routine Set price comparison](https://underaton.co.uk/p/laneige-hydration-heroes-day-and-night-routine-set.html)
-- [Michael Kors Rose Gold Crystal Necklace price comparison](https://underaton.co.uk/p/michael-kors-rose-gold-crystal-necklace.html)
-- [Michael Kors Silver MK Padlock Earrings price comparison](https://underaton.co.uk/p/michael-kors-silver-mk-padlock-earrings.html)
-- [Emporio Armani EA Logo Pendant (men's) price comparison](https://underaton.co.uk/p/emporio-armani-ea-logo-pendant-mens.html)
-- [Michael Kors Rose Gold Pavé Logo Necklace price comparison](https://underaton.co.uk/p/michael-kors-rose-gold-pave-logo-necklace.html)
-- [Casio G-SHOCK GA-2300 Watch (men's) price comparison](https://underaton.co.uk/p/casio-g-shock-ga-2300-watch-mens.html)
-- [LEGO Speed Champions Ferrari SF-24 F1 Race Car 77242 price comparison](https://underaton.co.uk/p/lego-speed-champions-ferrari-sf-24-f1-race-car-77242.html)
-- [LEGO Speed Champions McLaren F1 Team MCL38 Race Car 77251 price comparison](https://underaton.co.uk/p/lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251.html)
-- [LEGO Speed Champions Oracle Red Bull Racing RB20 F1 Race Car 77243 price comparison](https://underaton.co.uk/p/lego-speed-champions-oracle-red-bull-racing-rb20-f1-race-car-77243.html)
-- [LEGO Speed Champions Mercedes-AMG F1 W15 Race Car 77244 price comparison](https://underaton.co.uk/p/lego-speed-champions-mercedes-amg-f1-w15-race-car-77244.html)
-- [LEGO Speed Champions Aston Martin Aramco F1 AMR24 Race Car 77245 price comparison](https://underaton.co.uk/p/lego-speed-champions-aston-martin-aramco-f1-amr24-race-car-77245.html)
-- [LEGO Minecraft The Armadillo Mine Expedition 21269 price comparison](https://underaton.co.uk/p/lego-minecraft-the-armadillo-mine-expedition-21269.html)
-- [LEGO Creator Retro Telephone 31174 price comparison](https://underaton.co.uk/p/lego-creator-retro-telephone-31174.html)
-- [LEGO Harry Potter Hogwarts Castle: Herbology Class 76445 price comparison](https://underaton.co.uk/p/lego-harry-potter-hogwarts-castle-herbology-class-76445.html)
-- [LEGO Botanicals Wildflower Bouquet 10313 price comparison](https://underaton.co.uk/p/lego-botanicals-wildflower-bouquet-10313.html)
-- [LEGO Star Wars 327th Star Corps Clone Troopers Battle Pack 75431 price comparison](https://underaton.co.uk/p/lego-star-wars-327th-star-corps-clone-troopers-battle-pack-75431.html)
-- [LEGO Speed Champions Disney Cars Lightning McQueen 77255 price comparison](https://underaton.co.uk/p/lego-speed-champions-disney-cars-lightning-mcqueen-77255.html)
-- [LEGO Pokémon Munchlax 72150 price comparison](https://underaton.co.uk/p/lego-pokemon-munchlax-72150.html)
-- [LEGO Botanicals Sunflower Bouquet 11502 price comparison](https://underaton.co.uk/p/lego-botanicals-sunflower-bouquet-11502.html)
-- [LEGO Botanicals Mini Orchid 10343 price comparison](https://underaton.co.uk/p/lego-botanicals-mini-orchid-10343.html)
-- [Benefit The Porefessional Pour Priming & Setting Christmas Set price comparison](https://underaton.co.uk/p/benefit-the-porefessional-pour-priming-and-setting-christmas-set.html)
-- [Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set price comparison](https://underaton.co.uk/p/bobbi-brown-surprise-for-eyes-holiday-cracker-gift-set.html)
-- [Ted Baker Gold Crystal Heart Bracelet price comparison](https://underaton.co.uk/p/ted-baker-gold-crystal-heart-bracelet.html)
-- [Ted Baker Soltell Gold Pendant Necklace price comparison](https://underaton.co.uk/p/ted-baker-soltell-gold-pendant-necklace.html)
-- [Thomas Sabo Sterling Silver Heart Bracelet price comparison](https://underaton.co.uk/p/thomas-sabo-sterling-silver-heart-bracelet.html)
-- [Swarovski Idyllia Snowflake Necklace price comparison](https://underaton.co.uk/p/swarovski-idyllia-snowflake-necklace.html)
-- [Swarovski Idyllia Gold Butterfly Necklace price comparison](https://underaton.co.uk/p/swarovski-idyllia-gold-butterfly-necklace.html)
-- [BOSS Kassy Light Gold Bracelet price comparison](https://underaton.co.uk/p/boss-kassy-light-gold-bracelet.html)
-- [BOSS Ares Black Leather Bracelet (men's) price comparison](https://underaton.co.uk/p/boss-ares-black-leather-bracelet-mens.html)
-- [Swarovski Matrix Pearl Hoop Earrings price comparison](https://underaton.co.uk/p/swarovski-matrix-pearl-hoop-earrings.html)
-- [Swarovski Matrix Gold Tennis Bracelet price comparison](https://underaton.co.uk/p/swarovski-matrix-gold-tennis-bracelet.html)
-- [Thomas Sabo Brown Bead Bracelet (men's) price comparison](https://underaton.co.uk/p/thomas-sabo-brown-bead-bracelet-mens.html)
+- [Christmas last order dates 2026 (UK)](https://underaton.co.uk/guides/christmas-last-order-dates-2026.html): Christmas 2026 last posting dates from Royal Mail and last order dates for Argos, Boots, Currys, John Lewis, M&S, Next and Very, each with its source.
+- [Gifts for her under £100 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-100.html): Gifts for her under £100 (UK), hand-picked from UK shops. Every gift shows the date we last checked its price on the shop’s own website.
+- [January sales 2027 (UK): what to expect and when](https://underaton.co.uk/guides/january-sales-2027.html): When the UK January sales 2027 start, what to expect, and how to check a sale price, plus a few gifts already reduced before the sales.
+- [Jewellery and watch gifts (UK)](https://underaton.co.uk/guides/jewellery-gifts-for-her.html): Jewellery and watch gifts under £100 in the UK, from BOSS, Michael Kors, Swarovski and more, each with the date we last checked its price on the shop's…
+- [LEGO sets on sale (UK) under £20 and £50](https://underaton.co.uk/guides/lego-deals.html): LEGO sets on sale in the UK, from Speed Champions and Minecraft to Botanicals flowers, each with the date we last checked its price on the shop's own…
 
 ## Gift ideas by shop
-- [Best Argos deals under £100 today](https://underaton.co.uk/deals/argos-deals-under-100.html): Today's best Argos deals and offers under £100, price-checked on Argos's website every morning.
-- [Best Dunelm deals under £100 today](https://underaton.co.uk/deals/dunelm-deals-under-100.html): Today's best Dunelm deals and offers under £100, price-checked on Dunelm's website every morning.
-- [Goldsmiths sale gifts under £100 (UK)](https://underaton.co.uk/deals/goldsmiths-deals-under-100.html): Goldsmiths sale gifts under £100: BOSS, Michael Kors, Swarovski and Tommy Hilfiger jewellery and watches up to 52% off, each was-price checked on…
-- [Lucy & Yak sale (UK): up to 61% off](https://underaton.co.uk/deals/lucy-and-yak-deals-under-100.html): The Lucy & Yak sale, hand-picked: cord dungarees, fleeces and dresses up to 61% off, with every price and was-price checked on Lucy & Yak's UK website.
-- [Best Sephora deals under £100 today](https://underaton.co.uk/deals/sephora-deals-under-100.html): Today's best Sephora deals and offers under £100, price-checked on Sephora's website every morning.
-- [Best TGJones deals under £100 today](https://underaton.co.uk/deals/tgjones-deals-under-100.html): Today's best TGJones deals and offers under £100, price-checked on TGJones's website every morning.
 
-## Today's top 10 deals
-- Olay Radiance Renewal Gift Set – £20 at Argos (was £70, 71% off)
-- Lucy & Yak Arlo Corduroy Dungarees, Dark Raspberry – £30 at Lucy & Yak (was £77, 61% off)
-- Lucy & Yak Stevie Fleece, Studio Arhoj print – £30 at Lucy & Yak (was £77, 61% off)
-- Lucy & Yak Blake Cropped Fleece, Celestial Checkerboard – £24 at Lucy & Yak (was £62, 61% off)
-- Lucy & Yak Tilda Corduroy Jumpsuit, Pomegranate – £34 at Lucy & Yak (was £85, 60% off)
-- Lucy & Yak Nicks Full-Zip Fleece, Navy Folk Floral – £30 at Lucy & Yak (was £75, 60% off)
-- Guess G Lace 34mm Ladies Watch, Gold – £75 at Goldsmiths (was £159, 52% off)
-- Guess Ivy 32mm Ladies Watch, Gold – £79 at Goldsmiths (was £165, 52% off)
-- Dunelm Digital Kettle – £17.50 at Dunelm (was £35, 50% off)
-- Rotary Cocktail 25mm Ladies Watch Black – £84 at Goldsmiths (was £169, 50% off)
+## Our top 10 picks
+- BOSS Ares Black Leather Bracelet (men's) – £55.20 at Goldsmiths, checked 15 Dec (the shop shows a was-price of £69)
+- Lucy & Yak Blake Cropped Fleece, Celestial Checkerboard – £24 at Lucy & Yak, checked 16 Dec (the shop shows a was-price of £62)
+- LEGO Botanicals Mini Orchid 10343 – £20 at TGJones, checked 14 Dec (the shop shows a was-price of £25)
+- Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set – £36 at Sephora, checked 17 Dec (the shop shows a was-price of £45)
+- Dunelm Digital Kettle – £17.50 at Dunelm, checked 17 Dec (the shop shows a was-price of £35)
+- BOSS Kassy Light Gold Bracelet – £71.20 at Goldsmiths, checked 15 Dec (the shop shows a was-price of £89)
+- Lucy & Yak Arlo Corduroy Dungarees, Dark Raspberry – £30 at Lucy & Yak, checked 16 Dec (the shop shows a was-price of £77)
+- LEGO Botanicals Sunflower Bouquet 11502 – £44 at TGJones, checked 14 Dec (the shop shows a was-price of £55)
+- Benefit The Porefessional Pour Priming & Setting Christmas Set – £16 at Sephora, checked 17 Dec (the shop shows a was-price of £20)
+- BOSS Symphony 38mm Watch – £99 at Goldsmiths, checked 15 Dec (the shop shows a was-price of £199)
 
 ## About
 - [About Under a Ton](https://underaton.co.uk/about.html)
+- [How we check prices](https://underaton.co.uk/how-we-check.html)
 - [Affiliate disclosure](https://underaton.co.uk/affiliate-disclosure.html)
 - [Contact](https://underaton.co.uk/contact.html): hello@underaton.co.uk
