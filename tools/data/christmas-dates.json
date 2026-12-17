@@ -1,0 +1,19 @@
+{
+ "carrierSource": {"name": "Royal Mail: Christmas last posting dates", "url": "https://www.royalmail.com/christmas/last-posting-dates", "checked": "2026-12-17"},
+ "carriers": [
+  {"service": "Royal Mail 2nd Class and 2nd Class Signed For", "date": "2026-12-18"},
+  {"service": "Royal Mail Tracked 48", "date": "2026-12-19"},
+  {"service": "Royal Mail 1st Class, 1st Class Signed For and Tracked 24", "date": "2026-12-21"},
+  {"service": "Royal Mail Special Delivery Guaranteed", "date": "2026-12-23"}
+ ],
+ "retailerSource": {"name": "MoneySavingExpert: Christmas last order dates 2026 (page dated 15 December 2026)", "url": "https://www.moneysavingexpert.com/deals/deals-hunter/last-order-dates/", "checked": "2026-12-17"},
+ "retailers": [
+  {"name": "Argos", "standard": "Wednesday 23 December (small items); Sunday 20 December (large items)", "nextDay": "Wednesday 23 December; same-day delivery on selected items until Thursday 24 December", "clickCollect": "4pm Thursday 24 December"},
+  {"name": "Boots", "standard": "10pm Monday 21 December", "nextDay": "2pm Wednesday 23 December", "clickCollect": "5pm Tuesday 22 December"},
+  {"name": "Currys", "standard": "9pm Wednesday 16 December (small items); 7pm Tuesday 22 December (large items)", "nextDay": "9pm Tuesday 22 December", "clickCollect": "3pm Thursday 24 December"},
+  {"name": "John Lewis", "standard": "Sunday 20 December (small items); Thursday 17 December (large items)", "nextDay": "8pm Tuesday 22 December (small items); 2pm Tuesday 22 December (large items)", "clickCollect": "Wednesday 23 December"},
+  {"name": "M&S", "standard": "Sunday 20 December", "nextDay": "Wednesday 23 December", "clickCollect": "Wednesday 23 December"},
+  {"name": "Next", "standard": "8pm Tuesday 22 December", "nextDay": "", "clickCollect": "2pm Thursday 24 December (stock in your store); 8pm Tuesday 22 December (delivery to a store)"},
+  {"name": "Very", "standard": "10pm Friday 18 December (small items); 11pm Sunday 20 December (large items)", "nextDay": "7pm Wednesday 23 December", "clickCollect": "10pm Friday 18 December (standard); 7pm Wednesday 23 December (next day)"}
+ ]
+}
