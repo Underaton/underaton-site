@@ -1,0 +1,134 @@
+{
+ "retailers": [
+  {
+   "name": "Sephora",
+   "trustpilot": "https://uk.trustpilot.com/review/sephora.co.uk",
+   "standardDelivery": "£3.95",
+   "freeDeliveryOver": "£20",
+   "nextDay": "£4.95",
+   "clickCollect": "Free over £20 (else £3.95)",
+   "returnsDays": 28,
+   "christmasReturns": "Orders 15 Nov-24 Dec 2026 can be returned until 31 Jan 2027"
+  },
+  {
+   "name": "Dunelm",
+   "trustpilot": "https://uk.trustpilot.com/review/www.dunelm.com",
+   "standardDelivery": "£3.95",
+   "freeDeliveryOver": "£60",
+   "clickCollect": "Free",
+   "returnsDays": 28,
+   "christmasReturns": "Items bought 12 Oct-24 Dec 2026 can be returned until 31 Jan 2027"
+  },
+  {
+   "name": "Argos",
+   "trustpilot": "https://uk.trustpilot.com/review/www.argos.co.uk",
+   "standardDelivery": "£4.95 (small items)",
+   "freeDeliveryOver": "£100 (small items)",
+   "clickCollect": "Free",
+   "returnsDays": 30,
+   "christmasReturns": "Items bought 23 Sep-25 Dec 2026 can be returned until 31 Jan 2027"
+  },
+  {
+   "name": "John Lewis",
+   "trustpilot": "https://uk.trustpilot.com/review/www.johnlewis.com",
+   "standardDelivery": "£4.50 (smaller items)",
+   "freeDeliveryOver": "£50",
+   "nextDay": "£7.95",
+   "clickCollect": "Free over £40 (else £2.95)",
+   "returnsDays": 30,
+   "christmasReturns": "Gifts bought 1 Oct-24 Dec 2026 can be returned until 23 Jan 2027",
+   "priceMatch": "Yes"
+  },
+  {
+   "name": "Foot Locker",
+   "trustpilot": "https://uk.trustpilot.com/review/footlocker.co.uk",
+   "returnsDays": 28
+  },
+  {
+   "name": "Currys",
+   "trustpilot": "https://uk.trustpilot.com/review/www.currys.co.uk",
+   "priceMatch": "Yes"
+  },
+  {
+   "name": "Very",
+   "trustpilot": "https://uk.trustpilot.com/review/www.very.co.uk",
+   "standardDelivery": "£3.99",
+   "freeDeliveryOver": "£75",
+   "nextDay": "£5.99",
+   "clickCollect": "Free over £30 (else £3)",
+   "returnsDays": 28,
+   "christmasReturns": "Unused gifts bought 1 Oct-10 Dec 2026 can be returned until 8 Jan 2027"
+  },
+  {
+   "name": "Nike",
+   "trustpilot": "https://uk.trustpilot.com/review/www.nike.com",
+   "standardDelivery": "£4.50",
+   "freeDeliveryOver": "£50 (members; £99 guests)",
+   "clickCollect": "Free (in-store pick-up)",
+   "returnsDays": 30,
+   "christmasReturns": "Purchases 1 Nov-31 Dec 2026 get a 60-day return window"
+  },
+  {
+   "name": "Boots",
+   "trustpilot": "https://uk.trustpilot.com/review/www.boots.com",
+   "standardDelivery": "£3.95",
+   "freeDeliveryOver": "£25",
+   "clickCollect": "Free over £15 (else £1.50)",
+   "returnsDays": 35
+  },
+  {
+   "name": "Charlotte Tilbury",
+   "trustpilot": "https://uk.trustpilot.com/review/www.charlottetilbury.com",
+   "standardDelivery": "£2.95",
+   "freeDeliveryOver": "£49",
+   "nextDay": "£5.95",
+   "returnsDays": 30
+  },
+  {
+   "name": "adidas",
+   "trustpilot": "https://uk.trustpilot.com/review/adidas.co.uk",
+   "returnsDays": 30
+  },
+  {
+   "name": "AO",
+   "trustpilot": "https://uk.trustpilot.com/review/www.ao.com",
+   "returnsDays": 30
+  },
+  {
+   "name": "Next",
+   "trustpilot": "https://uk.trustpilot.com/review/www.next.co.uk",
+   "nextDay": "£4.95",
+   "clickCollect": "Free (25p may apply at peak times)",
+   "returnsDays": 28
+  },
+  {
+   "name": "LOOKFANTASTIC",
+   "trustpilot": "https://uk.trustpilot.com/review/www.lookfantastic.com",
+   "standardDelivery": "£3.95",
+   "freeDeliveryOver": "£25",
+   "nextDay": "£5.95",
+   "clickCollect": "Free over £25 (else £3.95)",
+   "returnsDays": 30
+  },
+  {
+   "name": "Cult Beauty",
+   "trustpilot": "https://uk.trustpilot.com/review/www.cultbeauty.co.uk",
+   "standardDelivery": "£3.95",
+   "freeDeliveryOver": "£30",
+   "nextDay": "£5.95",
+   "clickCollect": "£3.95",
+   "returnsDays": 30,
+   "christmasReturns": "Items bought 1 Nov-31 Dec can be returned until 31 Jan 2027"
+  },
+  {
+   "name": "M&S",
+   "trustpilot": "https://uk.trustpilot.com/review/www.marksandspencer.com",
+   "standardDelivery": "£3.99",
+   "freeDeliveryOver": "£75",
+   "nextDay": "£5.99",
+   "clickCollect": "Free",
+   "returnsDays": 28,
+   "christmasReturns": "Full-price items bought from 22 Oct 2026 can be returned until 17 Jan 2027"
+  }
+ ]
+}
