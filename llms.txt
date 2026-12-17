@@ -1,6 +1,6 @@
 # Under a Ton
 
-> UK deals site listing genuine reductions under £100 (in £20, £50 and £100 tiers) from major UK retailers. Every price is checked on the retailer's own website every morning. Visitors buy directly from the retailer; some links are affiliate links.
+> Under a Ton is a UK gift site: hand-picked gifts under £100 from the UK's best shops, sorted by who they're for, by budget (£20, £50, £100) and by occasion. Every price shown is checked on the shop's own website. Visitors buy directly from the shop; some links are affiliate links.
 
 Last updated: 17 December 2026. Live deals: 50 (12 under £20, 19 £20–£50, 19 £50–£100).
 
@@ -9,39 +9,36 @@ Real deal check: every listed deal is re-checked on the retailer's site at least
 Editorial rules: a deal is listed only when the retailer itself shows a higher price it actually charged before; no 'worth' values; no unauthorised voucher codes; all posts and pages disclose affiliate links.
 
 ## Key pages
-- [Home: all of today's deals](https://underaton.co.uk/)
+- [Home: all of today's gift ideas](https://underaton.co.uk/)
 - [Gift guides index](https://underaton.co.uk/guides/)
 - [Today's deals as JSON](https://underaton.co.uk/deals.json): title, retailer, price, was price, url, date checked
 
 Price freshness: Goldsmiths, TG Jones and Lucy & Yak block automatic checks, so when one of their items was last checked more than 3 days ago we show no price or saving for it (its price and was price in deals.json are then out of date); see today's price on the shop's own website.
 
 ## Guides
-- [Beauty and fragrance gifts under £100](https://underaton.co.uk/guides/beauty-and-fragrance-gifts-under-100.html)
-- [Beauty gift sets on sale: skincare, make-up and fragrance under £20, £50 and £100](https://underaton.co.uk/guides/beauty-gift-sets.html)
-- [Black Friday 2026 UK: dates, deals and how to spot a fake discount](https://underaton.co.uk/guides/black-friday-2026-uk.html)
-- [The best Black Friday deals under £100](https://underaton.co.uk/guides/black-friday-deals-under-100.html)
-- [Book gifts under £20: signed editions and children&#x27;s favourites](https://underaton.co.uk/guides/book-gifts-under-20.html)
-- [Christmas gifts for her under £100](https://underaton.co.uk/guides/christmas-gifts-for-her-under-100.html)
-- [Christmas gifts for him under £100](https://underaton.co.uk/guides/christmas-gifts-for-him-under-100.html)
-- [Christmas last order dates 2026 (UK): retailers and Royal Mail](https://underaton.co.uk/guides/christmas-last-order-dates-2026.html)
-- [Gifts for her under £100](https://underaton.co.uk/guides/gifts-for-her-under-100.html)
-- [Gifts for her under £20](https://underaton.co.uk/guides/gifts-for-her-under-20.html)
-- [Gifts for her under £50](https://underaton.co.uk/guides/gifts-for-her-under-50.html)
-- [Gifts for him under £100](https://underaton.co.uk/guides/gifts-for-him-under-100.html)
-- [Gifts for him under £20](https://underaton.co.uk/guides/gifts-for-him-under-20.html)
-- [Gifts for him under £50](https://underaton.co.uk/guides/gifts-for-him-under-50.html)
-- [Gifts for kids under £100](https://underaton.co.uk/guides/gifts-for-kids-under-100.html)
-- [Gifts for kids under £20](https://underaton.co.uk/guides/gifts-for-kids-under-20.html)
-- [Gifts for kids under £50](https://underaton.co.uk/guides/gifts-for-kids-under-50.html)
-- [Home and kitchen gifts under £100](https://underaton.co.uk/guides/home-and-kitchen-gifts-under-100.html)
-- [January sales 2027: the beautiful things actually worth buying (UK)](https://underaton.co.uk/guides/january-sales-2027.html)
-- [Jewellery and watch gifts on sale: BOSS, Michael Kors, Swarovski and more under £100](https://underaton.co.uk/guides/jewellery-gifts-for-her.html)
-- [Kids&#x27; Christmas gifts under £50](https://underaton.co.uk/guides/kids-christmas-gifts-under-50.html)
-- [LEGO deals today: sets on sale under £20, £50 and more](https://underaton.co.uk/guides/lego-deals.html)
-- [Most-wanted toys for Christmas 2026: cheapest UK prices](https://underaton.co.uk/guides/most-wanted-toys-2026.html)
-- [Secret Santa gifts under £20](https://underaton.co.uk/guides/secret-santa-gifts-under-20.html)
-- [Tech gifts under £100](https://underaton.co.uk/guides/tech-gifts-under-100.html)
-- [Video game price watch: GTA VI, Pokémon, Mario and more](https://underaton.co.uk/guides/video-game-prices.html)
+- [Beauty and fragrance gifts under £100 (UK)](https://underaton.co.uk/guides/beauty-and-fragrance-gifts-under-100.html): Beauty and fragrance gifts under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
+- [Beauty gift sets on sale (UK)](https://underaton.co.uk/guides/beauty-gift-sets.html): Beauty, skincare and fragrance gift sets reduced today at UK shops, with every saving checked on the shop's own website.
+- [Black Friday 2026 (UK): dates and fake discounts](https://underaton.co.uk/guides/black-friday-2026-uk.html): When was Black Friday 2026 in the UK? Key dates, and how to spot a fake discount in any sale, from Black Friday to the January sales.
+- [Black Friday deals under £100 (UK)](https://underaton.co.uk/guides/black-friday-deals-under-100.html): Black Friday deals under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
+- [Book gifts under £20 (UK): signed editions](https://underaton.co.uk/guides/book-gifts-under-20.html): Book gifts under £20 for Christmas 2026 (UK): signed editions and children's favourites, picked from TG Jones.
+- [Christmas gifts for her under £100 (UK)](https://underaton.co.uk/guides/christmas-gifts-for-her-under-100.html): Christmas gifts for her under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
+- [Christmas gifts for him under £100 (UK)](https://underaton.co.uk/guides/christmas-gifts-for-him-under-100.html): Christmas gifts for him under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
+- [Christmas last order dates 2026 (UK)](https://underaton.co.uk/guides/christmas-last-order-dates-2026.html): Christmas 2026 last order and posting dates for UK retailers and Royal Mail, checked every morning so your gifts arrive in time.
+- [Gifts for her under £100 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-100.html): Gifts for her under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for her under £20 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-20.html): Gifts for her under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for her under £50 (UK)](https://underaton.co.uk/guides/gifts-for-her-under-50.html): Gifts for her under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for him under £100 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-100.html): Gifts for him under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for him under £20 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-20.html): Gifts for him under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for him under £50 (UK)](https://underaton.co.uk/guides/gifts-for-him-under-50.html): Gifts for him under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for kids under £100 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-100.html): Gifts for kids under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
+- [Gifts for kids under £20 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-20.html): Gifts for kids under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Gifts for kids under £50 (UK)](https://underaton.co.uk/guides/gifts-for-kids-under-50.html): Gifts for kids under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated each…
+- [Home and kitchen gifts under £100 (UK)](https://underaton.co.uk/guides/home-and-kitchen-gifts-under-100.html): Home and kitchen gifts under £100 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
+- [January sales 2027 (UK): what's worth buying](https://underaton.co.uk/guides/january-sales-2027.html): The UK January sales 2027, hand-picked: when the big sales start, and gifts genuinely reduced now for her, for him, for the home and for you.
+- [Jewellery and watch gifts on sale (UK)](https://underaton.co.uk/guides/jewellery-gifts-for-her.html): Jewellery and watch gifts reduced today in the UK, from BOSS, Michael Kors, Swarovski and more, with savings checked on the shop's own website.
+- [Kids’ Christmas gifts under £50 (UK)](https://underaton.co.uk/guides/kids-christmas-gifts-under-50.html): Kids’ Christmas gifts under £50 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is…
+- [LEGO sets on sale (UK) under £20 and £50](https://underaton.co.uk/guides/lego-deals.html): LEGO sets on sale in the UK today, from Speed Champions and Minecraft to Botanicals flowers, with prices checked on the shop's own sale page.
+- [Secret Santa gifts under £20 (UK)](https://underaton.co.uk/guides/secret-santa-gifts-under-20.html): Secret Santa gifts under £20 (UK), hand-picked from the UK’s best shops. Every price shown is checked on the shop’s own website and the list is updated…
 
 ## Product price comparisons
 - [Olay Radiance Renewal Gift Set price comparison](https://underaton.co.uk/p/olay-radiance-renewal-gift-set.html)
@@ -95,32 +92,13 @@ Price freshness: Goldsmiths, TG Jones and Lucy & Yak block automatic checks, so 
 - [Swarovski Matrix Gold Tennis Bracelet price comparison](https://underaton.co.uk/p/swarovski-matrix-gold-tennis-bracelet.html)
 - [Thomas Sabo Brown Bead Bracelet (men's) price comparison](https://underaton.co.uk/p/thomas-sabo-brown-bead-bracelet-mens.html)
 
-## Deals by retailer
-- [Best adidas deals under £100 today](https://underaton.co.uk/deals/adidas-deals-under-100.html)
-- [Best AO deals under £100 today](https://underaton.co.uk/deals/ao-deals-under-100.html)
-- [Best Argos deals under £100 today](https://underaton.co.uk/deals/argos-deals-under-100.html)
-- [Best Boots deals under £100 today](https://underaton.co.uk/deals/boots-deals-under-100.html)
-- [Best Charlotte Tilbury deals under £100 today](https://underaton.co.uk/deals/charlotte-tilbury-deals-under-100.html)
-- [Best Cult Beauty deals under £100 today](https://underaton.co.uk/deals/cult-beauty-deals-under-100.html)
-- [Best Currys deals under £100 today](https://underaton.co.uk/deals/currys-deals-under-100.html)
-- [Best Debenhams deals under £100 today](https://underaton.co.uk/deals/debenhams-deals-under-100.html)
-- [Best Dunelm deals under £100 today](https://underaton.co.uk/deals/dunelm-deals-under-100.html)
-- [Best EQVVS deals under £100 today](https://underaton.co.uk/deals/eqvvs-deals-under-100.html)
-- [Best Foot Locker deals under £100 today](https://underaton.co.uk/deals/foot-locker-deals-under-100.html)
-- [Goldsmiths sale: BOSS, Michael Kors, Swarovski and Tommy Hilfiger gifts under £100](https://underaton.co.uk/deals/goldsmiths-deals-under-100.html)
-- [Best JD Sports deals under £100 today](https://underaton.co.uk/deals/jd-sports-deals-under-100.html)
-- [Best John Lewis deals under £100 today](https://underaton.co.uk/deals/john-lewis-deals-under-100.html)
-- [Best LOOKFANTASTIC deals under £100 today](https://underaton.co.uk/deals/lookfantastic-deals-under-100.html)
-- [Lucy &amp; Yak sale: cord dungarees, fleeces and dresses up to 61% off](https://underaton.co.uk/deals/lucy-and-yak-deals-under-100.html)
-- [Best M&amp;S deals under £100 today](https://underaton.co.uk/deals/marks-and-spencer-deals-under-100.html)
-- [Best Michael Kors deals under £100 today](https://underaton.co.uk/deals/michael-kors-deals-under-100.html)
-- [Best Next deals under £100 today](https://underaton.co.uk/deals/next-deals-under-100.html)
-- [Best Nike deals under £100 today](https://underaton.co.uk/deals/nike-deals-under-100.html)
-- [Best OD&#x27;s Designer Clothing deals under £100 today](https://underaton.co.uk/deals/ods-designer-clothing-deals-under-100.html)
-- [Best Sephora deals under £100 today](https://underaton.co.uk/deals/sephora-deals-under-100.html)
-- [Best Space NK deals under £100 today](https://underaton.co.uk/deals/space-nk-deals-under-100.html)
-- [Best TGJones deals under £100 today](https://underaton.co.uk/deals/tgjones-deals-under-100.html)
-- [Best Very deals under £100 today](https://underaton.co.uk/deals/very-deals-under-100.html)
+## Gift ideas by shop
+- [Best Argos deals under £100 today](https://underaton.co.uk/deals/argos-deals-under-100.html): Today's best Argos deals and offers under £100, price-checked on Argos's website every morning.
+- [Best Dunelm deals under £100 today](https://underaton.co.uk/deals/dunelm-deals-under-100.html): Today's best Dunelm deals and offers under £100, price-checked on Dunelm's website every morning.
+- [Goldsmiths sale gifts under £100 (UK)](https://underaton.co.uk/deals/goldsmiths-deals-under-100.html): Goldsmiths sale gifts under £100: BOSS, Michael Kors, Swarovski and Tommy Hilfiger jewellery and watches up to 52% off, each was-price checked on…
+- [Lucy & Yak sale (UK): up to 61% off](https://underaton.co.uk/deals/lucy-and-yak-deals-under-100.html): The Lucy & Yak sale, hand-picked: cord dungarees, fleeces and dresses up to 61% off, with every price and was-price checked on Lucy & Yak's UK website.
+- [Best Sephora deals under £100 today](https://underaton.co.uk/deals/sephora-deals-under-100.html): Today's best Sephora deals and offers under £100, price-checked on Sephora's website every morning.
+- [Best TGJones deals under £100 today](https://underaton.co.uk/deals/tgjones-deals-under-100.html): Today's best TGJones deals and offers under £100, price-checked on TGJones's website every morning.
 
 ## Today's top 10 deals
 - Olay Radiance Renewal Gift Set – £20 at Argos (was £70, 71% off)
