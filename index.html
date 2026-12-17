@@ -270,6 +270,7 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
       <a href="#for-home">For the home</a>
       <a href="/guides/jewellery-gifts-for-her.html">Jewellery</a>
       <a href="/guides/christmas-last-order-dates-2026.html">Christmas</a>
+      <a href="/guides/january-sales-2027.html">January sales</a>
     </nav>
   </div>
   <div class="wrap hero" id="hero">
@@ -444,7 +445,7 @@ footer .flinks { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 600; co
   function safeUrl(u) { try { var x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : null; } catch (e) { return null; } }
   function money(n) { var v = Number(n); return isFinite(v) ? "£" + (v % 1 === 0 ? v.toFixed(0) : v.toFixed(2)) : ""; }
   function tierOf(p) { p = Number(p); if (!(p > 0)) return null; if (p <= 20) return "20"; if (p <= 50) return "50"; if (p <= 100) return "100"; return null; }
-  function pct(d) { var w = Number(d.was), p = Number(d.price); return (w > p && p > 0) ? Math.round((1 - p / w) * 100) : 0; }
+  function pct(d) { var w = Number(d.was), p = Number(d.price); return (w > p && p > 0) ? Math.floor((1 - p / w) * 100 + 1e-6) : 0; }
   function live(d) { if (!d.ends) return true; var t = Date.parse(d.ends); return isNaN(t) || t > Date.now(); }
   function fmtTime(iso) { var t = Date.parse(iso); if (isNaN(t)) return ""; return new Date(t).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" }); }
   function guessType(d) {
