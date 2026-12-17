@@ -1,1564 +1,1146 @@
 {
-  "updated": "2026-12-16T06:45:00Z",
-  "deals": [
-    {
-      "id": "footlocker-nike-air-max-90-baby-black",
-      "title": "Nike Air Max 90 Baby Shoes, Black",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/product/model/nike-air-max-90-baby-shoes/172193.html",
-      "price": 28,
-      "was": 59.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-11-22T12:54:42Z",
-      "note": "Save £31.99; baby sizes; checked on Foot Locker's product page 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "tgjones-lego-speed-champions-ferrari-sf-24-f1-race-car-77242",
-      "title": "LEGO Speed Champions Ferrari SF-24 F1 Race Car 77242",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-ferrari-sf-24-f1-race-car-77242/15675076",
-      "price": 18,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa",
-        "fathers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816098.jpg&feedId=96702&k=761dd582344a84f785a66d465360108121b4cbc2",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816098.jpg"
-    },
-    {
-      "id": "tgjones-lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251",
-      "title": "LEGO Speed Champions McLaren F1 Team MCL38 Race Car 77251",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251/15675079",
-      "price": 18,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa",
-        "fathers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816180.jpg&feedId=96702&k=e37c61b0beaa9f8473aa0b289d46f20dd1d443a6",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816180.jpg"
-    },
-    {
-      "id": "tgjones-lego-minecraft-the-armadillo-mine-expedition-21269",
-      "title": "LEGO Minecraft The Armadillo Mine Expedition 21269",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-minecraft-the-armadillo-mine-expedition-21269/15675075",
-      "price": 20,
-      "was": 25,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017815435.jpg&feedId=96702&k=084269efb43d5b7c4da284d7aaedef92a3ff1230",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017815435.jpg"
-    },
-    {
-      "id": "tgjones-lego-creator-retro-telephone-31174",
-      "title": "LEGO Creator Retro Telephone 31174",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-creator-retro-telephone-31174/15803258",
-      "price": 20,
-      "was": 25,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "her",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017879963.jpg&feedId=96702&k=525841b3d3053662aaafd6a408d1e4ad6c62ad86",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017879963.jpg"
-    },
-    {
-      "id": "tgjones-lego-harry-potter-hogwarts-castle-herbology-class-76445",
-      "title": "LEGO Harry Potter Hogwarts Castle: Herbology Class 76445",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-harry-potter-hogwarts-castle-herbology-class-76445/15803235",
-      "price": 36,
-      "was": 45,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £9; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017812830.jpg&feedId=96702&k=abb4479c6a3d6e47982543ca09cee84d8bcfb162",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017812830.jpg"
-    },
-    {
-      "id": "tgjones-lego-botanicals-wildflower-bouquet-10313",
-      "title": "LEGO Botanicals Wildflower Bouquet 10313",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-wildflower-bouquet-10313/15803227",
-      "price": 44,
-      "was": 55,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T13:40:00Z",
-      "note": "save £11; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "her",
-        "home"
-      ],
-      "occasions": [
-        "christmas",
-        "mothers-day",
-        "valentines",
-        "birthday",
-        "thank-you"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020174%2F5702017416663.jpg&feedId=96702&k=945ed57ead9676645f17fd477c628ee5aa7f591b",
-      "image2": "https://whs.dmmserver.com/media/640/57020174/5702017416663.jpg"
-    },
-    {
-      "id": "tgjones-lego-speed-champions-oracle-red-bull-racing-rb20-f1-race-car-77243",
-      "title": "LEGO Speed Champions Oracle Red Bull Racing RB20 F1 Race Car 77243",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-oracle-red-bull-racing-rb20-f1-race-car-77243/15675077",
-      "price": 18,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T14:30:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816104.jpg&feedId=96702&k=987cad474646869ea5831c5e8c2f0a995a77fc81",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816104.jpg"
-    },
-    {
-      "id": "tgjones-lego-speed-champions-mercedes-amg-f1-w15-race-car-77244",
-      "title": "LEGO Speed Champions Mercedes-AMG F1 W15 Race Car 77244",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-mercedes-amg-f1-w15-race-car-77244/15675078",
-      "price": 18,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T14:30:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816111.jpg&feedId=96702&k=17ece36adc3a03486835ed7463cb9a6aa92222e0",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816111.jpg"
-    },
-    {
-      "id": "tgjones-lego-speed-champions-aston-martin-aramco-f1-amr24-race-car-77245",
-      "title": "LEGO Speed Champions Aston Martin Aramco F1 AMR24 Race Car 77245",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-aston-martin-aramco-f1-amr24-race-car-77245/15803247",
-      "price": 18,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T14:30:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816128.jpg&feedId=96702&k=074f225d516de35d84f19e27710811bfd8afadfe",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816128.jpg"
-    },
-    {
-      "id": "tgjones-lego-star-wars-327th-star-corps-clone-troopers-battle-pack-75431",
-      "title": "LEGO Star Wars 327th Star Corps Clone Troopers Battle Pack 75431",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-star-wars-327th-star-corps-clone-troopers-battle-pack-75431/15803259",
-      "price": 28,
-      "was": 35,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-11-27T14:30:00Z",
-      "note": "save £7; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020179%2F5702017901213.jpg&feedId=96702&k=c10a009014b2a58b5d4cc38e29453132e37d5376",
-      "image2": "https://whs.dmmserver.com/media/640/57020179/5702017901213.jpg"
-    },
-    {
-      "id": "footlocker-nike-air-max-90-gs-anthracite",
-      "title": "Nike Air Max 90 Grade School Shoes, Anthracite/Dark Smoke Grey",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-air-max-90-grade-school-shoes/316707169104.html",
-      "price": 50.0,
-      "was": 89.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-01T06:35:00Z",
-      "note": "Save £39.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "dunelm-digital-kettle",
-      "title": "Dunelm Digital Kettle",
-      "retailer": "Dunelm",
-      "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
-      "price": 17.5,
-      "was": 35.0,
-      "checked": "2026-12-15T06:30:00Z",
-      "added": "2026-12-01T06:35:00Z",
-      "note": "Half price (clearance) at Dunelm, shown as 'Original £35'; rated 4.8/5 (16 reviews); checked on Dunelm's product page 15 Dec",
-      "category": "kitchen",
-      "for": [
-        "home"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "housewarming"
-      ]
-    },
-    {
-      "id": "argos-olay-radiance-renewal-giftset",
-      "title": "Olay Radiance Renewal Gift Set",
-      "retailer": "Argos",
-      "url": "https://www.argos.co.uk/product/7797440",
-      "price": 20,
-      "was": 70,
-      "checked": "2026-12-15T06:30:00Z",
-      "added": "2026-12-04T06:33:40Z",
-      "note": "Save £50; Was £70 at Argos; stock depends on postcode; checked on Argos premium skincare listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "birthday"
-      ]
-    },
-    {
-      "id": "argos-olay-super-serum-retinol24-giftset",
-      "title": "Olay Super Serum and Retinol24 Night Cream Gift Set",
-      "retailer": "Argos",
-      "url": "https://www.argos.co.uk/product/7818381",
-      "price": 35,
-      "was": 70,
-      "checked": "2026-12-15T06:30:00Z",
-      "added": "2026-12-04T06:33:40Z",
-      "note": "Save £35; Half price; stock depends on postcode; checked on Argos premium skincare listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "argos-old-spice-treasure-chest-giftset",
-      "title": "Old Spice Treasure Chest Gift Set",
-      "retailer": "Argos",
-      "url": "https://www.argos.co.uk/product/7797787",
-      "price": 11,
-      "was": 22,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £11; Half price; stock depends on postcode; checked on Argos toiletries gift set listing 14 Dec",
-      "category": "beauty",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "birthday",
-        "fathers-day",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "argos-olay-regenerist-day-night-giftset",
-      "title": "Olay Regenerist Day Cream SPF30 & Night Cream Gift Set",
-      "retailer": "Argos",
-      "url": "https://www.argos.co.uk/product/7798607",
-      "price": 25,
-      "was": 50,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £25; Half price; stock depends on postcode; checked on Argos premium skincare listing 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "mothers-day"
-      ]
-    },
-    {
-      "id": "footlocker-nike-dunk-low-gs-white-black",
-      "title": "Nike Dunk Low Grade School Shoes, White/Black",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-dunk-low-grade-school-shoes/316707025504.html",
-      "price": 50,
-      "was": 69.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "footlocker-nike-cosmic-runner-gs-black",
-      "title": "Nike Cosmic Runner Road Grade School Shoes, Black/White",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-cosmic-runner-road-grade-school-shoes/316706179104.html",
-      "price": 25,
-      "was": 44.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "footlocker-nike-air-force-1-low-gs-white-black",
-      "title": "Nike Air Force 1 Low Grade School Shoes, White/Black",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-air-force-1-low-grade-school-shoes/316701834604.html",
-      "price": 55,
-      "was": 74.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £19.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "footlocker-nike-p-6000-gs-neutral-olive",
-      "title": "Nike P-6000 Grade School Shoes, Neutral Olive/Black/Sail",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-p-6000-grade-school-shoes/316707020604.html",
-      "price": 50,
-      "was": 77.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £27.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "footlocker-nike-air-max-tuned-1-gs-black-red",
-      "title": "Nike Air Max Tuned 1 Grade School Shoes, Black/Silver/University Red",
-      "retailer": "Foot Locker",
-      "url": "https://www.footlocker.co.uk/en/product/nike-air-max-tuned-1-grade-school-shoes/316707017204.html",
-      "price": 65,
-      "was": 109.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-07T06:30:41Z",
-      "note": "Save £44.99; older kids' sizes; checked on Foot Locker's kids sale listing 14 Dec",
-      "category": "sport",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "sephora-laneige-hydration-heroes-set",
-      "title": "Laneige Hydration Heroes Day & Night Routine Set",
-      "retailer": "Sephora",
-      "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
-      "price": 23.8,
-      "was": 34,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-08T06:31:36Z",
-      "note": "Save £10.20; stock may vary; checked on Sephora product page 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "jl-elemis-rose-ritual-giftset",
-      "title": "Elemis The Rose Ritual Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-the-rose-ritual-skincare-gift-set/p115855773",
-      "price": 88,
-      "was": 110,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-08T06:31:36Z",
-      "note": "Save £22; checked on John Lewis Elemis gift sets listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines"
-      ]
-    },
-    {
-      "id": "jl-elemis-luxury-body-edit-giftset",
-      "title": "Elemis The Luxury Body Edit Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-the-luxury-body-edit-gift-set/p115855762",
-      "price": 64.0,
-      "was": 80.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-08T06:31:36Z",
-      "note": "Save £16; checked on John Lewis Elemis gift sets listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines"
-      ]
-    },
-    {
-      "id": "jl-elemis-melt-the-day-away-giftset",
-      "title": "Elemis Melt The Day Away Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-melt-the-day-away-skincare-gift-set/p115855727",
-      "price": 44.0,
-      "was": 55.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-08T06:31:36Z",
-      "note": "Save £11; checked on John Lewis Elemis gift sets listing 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "jl-elemis-mens-daily-trio-giftset",
-      "title": "Elemis The Men's Daily Trio Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-the-mens-daily-trio-skincare-gift-set/p115855733",
-      "price": 52.0,
-      "was": 65.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-08T06:31:36Z",
-      "note": "Save £13; checked on John Lewis Elemis gift sets listing 14 Dec",
-      "category": "beauty",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "tgjones-lego-speed-champions-disney-cars-lightning-mcqueen-77255",
-      "title": "LEGO Speed Champions Disney Cars Lightning McQueen 77255",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-disney-cars-lightning-mcqueen-77255/16056041",
-      "price": 18.4,
-      "was": 23,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-12-08T13:35:00Z",
-      "note": "save £4.6; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018068212.jpg&feedId=96702&k=efe7dcfe12e10e8df0ee1bfed57ea3d6b21118e2",
-      "image2": "https://whs.dmmserver.com/media/640/57020180/5702018068212.jpg"
-    },
-    {
-      "id": "tgjones-lego-pok-mon-munchlax-72150",
-      "title": "LEGO Pokémon Munchlax 72150",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-pok-mon-munchlax-72150/16140457",
-      "price": 48,
-      "was": 60,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-12-08T13:35:00Z",
-      "note": "save £12; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "toys",
-      "for": [
-        "kids"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018069257.jpg&feedId=96702&k=e3422d61d158d6a45c1b52d0475693647c179dc5",
-      "image2": "https://whs.dmmserver.com/media/640/57020180/5702018069257.jpg"
-    },
-    {
-      "id": "tgjones-lego-botanicals-sunflower-bouquet-11502",
-      "title": "LEGO Botanicals Sunflower Bouquet 11502",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-sunflower-bouquet-11502/15962260",
-      "price": 44,
-      "was": 55,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-12-08T13:35:00Z",
-      "note": "save £11; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "home",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018061794.jpg&feedId=96702&k=7115cd26f2bf776e9f5f3059e19ef5f0c0e7a173",
-      "image2": "https://whs.dmmserver.com/media/640/57020180/5702018061794.jpg"
-    },
-    {
-      "id": "tgjones-lego-botanicals-mini-orchid-10343",
-      "title": "LEGO Botanicals Mini Orchid 10343",
-      "retailer": "TGJones",
-      "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-mini-orchid-10343/15675072",
-      "price": 20,
-      "was": 25,
-      "checked": "2026-12-14T08:42:00Z",
-      "added": "2026-12-08T13:35:00Z",
-      "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
-      "category": "home",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017814643.jpg&feedId=96702&k=e03d65b81e981b36179ea6cd2071b2440f4432d8",
-      "image2": "https://whs.dmmserver.com/media/640/57020178/5702017814643.jpg"
-    },
-    {
-      "id": "jl-sonic-racing-crossworlds-ps5",
-      "title": "Sonic Racing: CrossWorlds, PS5 (PEGI 3)",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/sonic-racing-crossworlds-ps5/p115903441",
-      "price": 20,
-      "was": 35.99,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-09T06:55:00Z",
-      "note": "PEGI 3; save £15.99; checked on John Lewis product page 14 Dec",
-      "category": "gaming",
-      "for": [
-        "kids",
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "sephora-maria-nila-true-soft-beauty-box",
-      "title": "Maria Nila True Soft Beauty Box with Hair Mist",
-      "retailer": "Sephora",
-      "url": "https://www.sephora.co.uk/p/maria-nila-beauty-box-true-soft-P10063206",
-      "price": 27.6,
-      "was": 46,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-10T06:30:00Z",
-      "note": "Save £18.40; limited edition haircare set; stock may vary; checked on Sephora product page 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "jl-elemis-frangipani-delights-giftset",
-      "title": "Elemis Frangipani Delights Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-frangipani-delights-skincare-gift-set/p115855721",
-      "price": 29.6,
-      "was": 37,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-10T06:30:00Z",
-      "note": "Save £7.40; checked on John Lewis Elemis gift sets listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "jl-elemis-nourish-smooth-green-fig-duo",
-      "title": "Elemis Nourish & Smooth Duo Green Fig Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-nourish-smooth-duo-green-fig-stocking-filler-skincare-gift-set/p115855738",
-      "price": 24.0,
-      "was": 30.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-11T06:28:00Z",
-      "note": "Save £6; stocking filler; checked on John Lewis Elemis gift sets listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "jl-elemis-resurface-glow-duo",
-      "title": "Elemis Resurface & Glow Duo Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-resurface-glow-duo-skincare-gift-set/p115855756",
-      "price": 56.0,
-      "was": 70.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-11T06:28:00Z",
-      "note": "Save £14; checked on John Lewis Elemis gift sets listing 15 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "mothers-day"
-      ]
-    },
-    {
-      "id": "jl-elemis-ultimate-getaway-collection",
-      "title": "Elemis The Ultimate Getaway Collection Skincare Gift Set",
-      "retailer": "John Lewis",
-      "url": "https://www.johnlewis.com/elemis-the-ultimate-getaway-collection-skincare-gift-set/p115855704",
-      "price": 88.0,
-      "was": 110.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-11T06:28:00Z",
-      "note": "Save £22; checked on John Lewis Elemis gift sets listing 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary"
-      ]
-    },
-    {
-      "id": "sephora-benefit-porefessional-pour-set",
-      "title": "Benefit The Porefessional Pour Priming & Setting Christmas Set",
-      "retailer": "Sephora",
-      "url": "https://www.sephora.co.uk/p/benefit-cosmetics-the-porefessional-pour-priming-setting-christmas-beauty-set",
-      "price": 16.0,
-      "was": 20.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-11T06:28:00Z",
-      "note": "Save £4; 7.5ml + 5ml; stock may vary; checked on Sephora product page 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "birthday"
-      ]
-    },
-    {
-      "id": "sephora-bobbi-brown-surprise-for-eyes-cracker",
-      "title": "Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set",
-      "retailer": "Sephora",
-      "url": "https://www.sephora.co.uk/p/bobbi-brown-holiday-cracker",
-      "price": 36.0,
-      "was": 45.0,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-11T06:28:00Z",
-      "note": "Save £9; Bellini + Taupe; stock may vary; checked on Sephora product page 14 Dec",
-      "category": "beauty",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday"
-      ]
-    },
-    {
-      "id": "dunelm-bourbon-creme-candle",
-      "title": "Dunelm Bourbon Creme Candle",
-      "retailer": "Dunelm",
-      "url": "https://www.dunelm.com/product/bourbon-creme-candle-1000298344",
-      "price": 10.5,
-      "was": 15,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-13T06:31:00Z",
-      "note": "Save £4.50; checked on Dunelm product page 14 Dec",
-      "category": "home",
-      "for": [
-        "her",
-        "home"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "housewarming",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "dunelm-stocking-satsuma-diffuser",
-      "title": "Dunelm Stocking Satsuma Reed Diffuser",
-      "retailer": "Dunelm",
-      "url": "https://www.dunelm.com/product/stocking-satsuma-diffuser-1000298350",
-      "price": 12.6,
-      "was": 18,
-      "checked": "2026-12-16T06:45:00Z",
-      "added": "2026-12-13T06:31:00Z",
-      "note": "Save £5.40; checked on Dunelm product page 14 Dec",
-      "category": "home",
-      "for": [
-        "her",
-        "home"
-      ],
-      "occasions": [
-        "christmas",
-        "secret-santa",
-        "housewarming",
-        "thank-you"
-      ]
-    },
-    {
-      "id": "goldsmiths-guess-g-lace-34mm-ladies-watch-gold",
-      "title": "Guess G Lace 34mm Ladies Watch, Gold",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Guess-G-Lace-34mm-Ladies-Watch-Gold-GW0944L2/p/17824180",
-      "price": 75.0,
-      "was": 159.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £84.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824180%2F17824180_1.jpg&feedId=24349&k=1d99294cf9b81806c61e42af074fff03e4839ddc",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824180%2F17824180_1.jpg&feedId=24349&k=1d99294cf9b81806c61e42af074fff03e4839ddc"
-    },
-    {
-      "id": "goldsmiths-guess-ivy-32mm-ladies-watch-gold",
-      "title": "Guess Ivy 32mm Ladies Watch, Gold",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Guess-Ivy-32mm-Ladies-Watch-Gold-GW0943L2/p/17824189",
-      "price": 79.0,
-      "was": 165.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £86.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824189%2F17824189_1.jpg&feedId=24349&k=d5de0b117e600ef2be352d866055b1ae55eb79d7",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824189%2F17824189_1.jpg&feedId=24349&k=d5de0b117e600ef2be352d866055b1ae55eb79d7"
-    },
-    {
-      "id": "goldsmiths-rotary-cocktail-25mm-ladies-watch-black",
-      "title": "Rotary Cocktail 25mm Ladies Watch Black",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Rotary-Cocktail-25mm-Ladies-Watch-Black-RLB10001/04/p/17750604",
-      "price": 84.0,
-      "was": 169.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £85.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750604%2F17750604_1.jpg&feedId=24349&k=ab32df0526416cf94cb7e5c4f971fdf9da53676b",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750604%2F17750604_1.jpg&feedId=24349&k=ab32df0526416cf94cb7e5c4f971fdf9da53676b"
-    },
-    {
-      "id": "goldsmiths-rotary-cocktail-25mm-ladies-watch-mother-of-pearl",
-      "title": "Rotary Cocktail 25mm Ladies Watch Mother Of Pearl",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Rotary-Cocktail-25mm-Ladies-Watch-Mother-Of-Pearl-RLB10002/07/p/17750605",
-      "price": 99.0,
-      "was": 199.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £100.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750605%2F17750605_1.jpg&feedId=24349&k=c8618dfab531db098bed7df634616cb9706a6145",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750605%2F17750605_1.jpg&feedId=24349&k=c8618dfab531db098bed7df634616cb9706a6145"
-    },
-    {
-      "id": "goldsmiths-swarovski-yellow-gold-coloured-chroma-stud-earrings",
-      "title": "Swarovski Chroma Gold Stud Earrings",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Swarovski-Yellow-Gold-Coloured-Chroma-Stud-Earrings-5613680/p/37742241",
-      "price": 40.0,
-      "was": 80.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £40.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742241%2F37742241_1.jpg&feedId=24349&k=d1d28bb17f45e853f3be3822f0fdd8d7853a1b55",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742241%2F37742241_1.jpg&feedId=24349&k=d1d28bb17f45e853f3be3822f0fdd8d7853a1b55"
-    },
-    {
-      "id": "goldsmiths-timex-trend-transcend-34mm-gold-ladies-watch",
-      "title": "Timex Trend Transcend 34mm Gold Ladies Watch",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Timex-Trend-Transcend-34mm-Gold-Ladies-Watch-TW2V92800/p/17160705",
-      "price": 45.0,
-      "was": 90.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £45.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17160705%2F17160705_1.jpg&feedId=24349&k=2dac7459f10dd1d84bc694ec876cb12fd7f00176",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17160705%2F17160705_1.jpg&feedId=24349&k=2dac7459f10dd1d84bc694ec876cb12fd7f00176"
-    },
-    {
-      "id": "goldsmiths-ted-baker-molina-yellow-gold-coloured-monogram-crystal-bracelet",
-      "title": "Ted Baker Molina Monogram Bracelet",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Ted-Baker-Molina-Yellow-Gold-Coloured-Monogram-Crystal-Bracelet-TBJ3942+02+268/p/37240989",
-      "price": 25.0,
-      "was": 40.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £15.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240989%2F37240989_1.jpg&feedId=24349&k=da5bb5f345dca9c6d988f5bb290698ce2892ca20",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240989%2F37240989_1.jpg&feedId=24349&k=da5bb5f345dca9c6d988f5bb290698ce2892ca20"
-    },
-    {
-      "id": "goldsmiths-michael-kors-custom-rose-gold-coloured-cubic-zirconia-necklace",
-      "title": "Michael Kors Rose Gold Crystal Necklace",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Michael-Kors-Custom-Rose-Gold-Coloured-Cubic-Zirconia-Necklace-MKC1208AN791/p/37200758",
-      "price": 80.0,
-      "was": 115.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200758%2F37200758_1.jpg&feedId=24349&k=4a4e34824469bf3299aa68bf568f52c2c6c652dd",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200758%2F37200758_1.jpg&feedId=24349&k=4a4e34824469bf3299aa68bf568f52c2c6c652dd"
-    },
-    {
-      "id": "goldsmiths-michael-kors-sterling-silver-mk-logo-padlock-earrings",
-      "title": "Michael Kors Silver MK Padlock Earrings",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Michael-Kors-Sterling-Silver-MK-Logo-Padlock-Earrings-MKC1628AN710/p/37200960",
-      "price": 80.0,
-      "was": 115.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200960%2F37200960_1.jpg&feedId=24349&k=daf7f64feabcef33535d025700fa7af622fd4875",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200960%2F37200960_1.jpg&feedId=24349&k=daf7f64feabcef33535d025700fa7af622fd4875"
-    },
-    {
-      "id": "goldsmiths-ted-baker-yellow-gold-coloured-crystal-heart-bracelet",
-      "title": "Ted Baker Gold Crystal Heart Bracelet",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Ted-Baker-Yellow-Gold-Coloured-Crystal-Heart-Bracelet-TBJ3178+02+02/p/37240865",
-      "price": 26.4,
-      "was": 33.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £6.60; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day",
-        "secret-santa"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240865%2F37240865_1.jpg&feedId=24349&k=6e6c41da2376c09161c2413dc45b95cf75349e8e",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240865%2F37240865_1.jpg&feedId=24349&k=6e6c41da2376c09161c2413dc45b95cf75349e8e"
-    },
-    {
-      "id": "goldsmiths-ted-baker-yellow-gold-coloured-soltell-cubic-zirconia-pendant-necklace",
-      "title": "Ted Baker Soltell Gold Pendant Necklace",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Ted-Baker-Yellow-Gold-Coloured-Soltell-Cubic-Zirconia-Pendant-Necklace-TBJ3695+02+02/p/37241038",
-      "price": 30.4,
-      "was": 38.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £7.60; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37241038%2F37241038_1.jpg&feedId=24349&k=6c265250c00ebe51a8a55d52c992684aea3e1453",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37241038%2F37241038_1.jpg&feedId=24349&k=6c265250c00ebe51a8a55d52c992684aea3e1453"
-    },
-    {
-      "id": "goldsmiths-thomas-sabo-sterling-silver-heart-bracelet",
-      "title": "Thomas Sabo Sterling Silver Heart Bracelet",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Thomas-Sabo-Sterling-Silver-Heart-Bracelet-A2044+001+21+L19V/p/37300902",
-      "price": 64.0,
-      "was": 80.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £16.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300902%2F37300902_1.jpg&feedId=24349&k=aefe385bd48987c4b23ebe01c5e0487f52903069",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300902%2F37300902_1.jpg&feedId=24349&k=aefe385bd48987c4b23ebe01c5e0487f52903069"
-    },
-    {
-      "id": "goldsmiths-swarovski-idyllia-silver-coloured-cubic-zirconia-snowflake-pendant-nec",
-      "title": "Swarovski Idyllia Snowflake Necklace",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Idyllia-Silver-Coloured-Cubic-Zirconia-Snowflake-Pendant-Necklace-5691484/p/37742366",
-      "price": 95.2,
-      "was": 119.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £23.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742366%2F37742366_1.jpg&feedId=24349&k=86e966ffb028170caa5c858f462329b63454b311",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742366%2F37742366_1.jpg&feedId=24349&k=86e966ffb028170caa5c858f462329b63454b311"
-    },
-    {
-      "id": "goldsmiths-swarovski-idyllia-lilia-yellow-gold-coloured-cubic-zirconia-butterfly-",
-      "title": "Swarovski Idyllia Gold Butterfly Necklace",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Idyllia-Lilia-Yellow-Gold-Coloured-Cubic-Zirconia-Butterfly-Pendant-Necklace-5736068/p/37742563",
-      "price": 79.2,
-      "was": 99.0,
-      "checked": "2026-12-14T23:25:00Z",
-      "added": "2026-12-14T23:25:00Z",
-      "note": "save £19.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742563%2F37742563_1.jpg&feedId=24349&k=a5821fce84ae2c6fb9a4455aca88e0107a045166",
-      "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742563%2F37742563_1.jpg&feedId=24349&k=a5821fce84ae2c6fb9a4455aca88e0107a045166"
-    },
-    {
-      "id": "goldsmiths-boss-symphony-38mm-watch",
-      "title": "BOSS Symphony 38mm Watch",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/BOSS-Symphony-Watch-38mm-1502423/p/17851193",
-      "price": 99.0,
-      "was": 199.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £100.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17851193%2F17851193_1.jpg&feedId=24349&k=4379715ba0fad1adce7e5bae81b7c4f7e25819be",
-      "image2": "https://content.thewosgroup.com/productimage/17851193/17851193_1.jpg"
-    },
-    {
-      "id": "goldsmiths-boss-kassy-light-gold-bracelet",
-      "title": "BOSS Kassy Light Gold Bracelet",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/BOSS-Ladies-BOSS-Kassy-Light-Gold-IP-Bracelet-1580593/p/37990525",
-      "price": 71.2,
-      "was": 89.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £17.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37990525%2F37990525_1.jpg&feedId=24349&k=b8b90cb02987ba64a0b666c4c066f08292c46bee",
-      "image2": "https://content.thewosgroup.com/productimage/37990525/37990525_1.jpg"
-    },
-    {
-      "id": "goldsmiths-boss-ares-black-leather-bracelet-men-s",
-      "title": "BOSS Ares Black Leather Bracelet (men's)",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/BOSS-Gents-BOSS-Ares-Black-Leather-Bracelet-1580489M/p/37990382",
-      "price": 55.2,
-      "was": 69.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £13.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "fathers-day",
-        "valentines"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37990382%2F37990382_1.jpg&feedId=24349&k=a7e98ed589ada47e1c858cfb346192c9f8a1aa87",
-      "image2": "https://content.thewosgroup.com/productimage/37990382/37990382_1.jpg"
-    },
-    {
-      "id": "goldsmiths-swarovski-matrix-pearl-hoop-earrings",
-      "title": "Swarovski Matrix Pearl Hoop Earrings",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Matrix-Silver-Coloured-Cubic-Zirconia-and.-Pearl-Hoop-Earrings-5692260/p/37742473",
-      "price": 71.2,
-      "was": 89.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £17.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742473%2F37742473_1.jpg&feedId=24349&k=77f21c629c515f87852c914b163a08c071977035",
-      "image2": "https://content.thewosgroup.com/productimage/37742473/37742473_1.jpg"
-    },
-    {
-      "id": "goldsmiths-swarovski-matrix-gold-tennis-bracelet",
-      "title": "Swarovski Matrix Gold Tennis Bracelet",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Matrix-Yellow-Gold-Coloured-Cubic-Zirconia-Tennis-Bracelet-5730709/p/37742535",
-      "price": 95.0,
-      "was": 119.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £24.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742535%2F37742535_1.jpg&feedId=24349&k=78970e940ed0a2453e574ee32287c0661737e009",
-      "image2": "https://content.thewosgroup.com/productimage/37742535/37742535_1.jpg"
-    },
-    {
-      "id": "goldsmiths-michael-kors-rose-gold-pav-logo-necklace",
-      "title": "Michael Kors Rose Gold Pavé Logo Necklace",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Michael-Kors-Rose-Gold-Coloured-Pave-Logo-Necklace-MKC1655CZ791/p/37200976",
-      "price": 95.0,
-      "was": 135.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £40.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "valentines",
-        "mothers-day"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200976%2F37200976_1.jpg&feedId=24349&k=55150bb36945f4862bfca1232a276ed27ae7885d",
-      "image2": "https://content.thewosgroup.com/productimage/37200976/37200976_1.jpg"
-    },
-    {
-      "id": "goldsmiths-tommy-hilfiger-multifunction-44mm-watch-men-s",
-      "title": "Tommy Hilfiger Multifunction 44mm Watch (men's)",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Tommy-Hilfiger-Multifunction-44mm-Quartz-Watch-1792117/p/17280314",
-      "price": 94.0,
-      "was": 189.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £95.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "fathers-day",
-        "valentines"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17280314%2F17280314_1.jpg&feedId=24349&k=34e0533624d871ce12ea5dd70cbea74d800f273d",
-      "image2": "https://content.thewosgroup.com/productimage/17280314/17280314_1.jpg"
-    },
-    {
-      "id": "goldsmiths-emporio-armani-ea-logo-pendant-men-s",
-      "title": "Emporio Armani EA Logo Pendant (men's)",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Emporio-Armani-Gents-EA-Logo-Stainless-Steel-Pendant-EGS2916040/p/37331221",
-      "price": 80.0,
-      "was": 115.0,
-      "checked": "2026-12-15T12:35:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "fathers-day",
-        "valentines"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37331221%2F37331221_1.jpg&feedId=24349&k=8754c690d273a5e58c76bd3bf42ea53551f67d32",
-      "image2": "https://content.thewosgroup.com/productimage/37331221/37331221_1.jpg"
-    },
-    {
-      "id": "goldsmiths-thomas-sabo-brown-bead-bracelet-men-s",
-      "title": "Thomas Sabo Brown Bead Bracelet (men's)",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Thomas-Sabo-Mens-Brown-Bead-Bracelet-A1408+806+2+L17..5./p/37300907",
-      "price": 72.0,
-      "was": 90.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £18.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "fathers-day",
-        "valentines"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300907%2F37300907_1.jpg&feedId=24349&k=c7ced27250a3935e12d063a51a2e0387825815e4",
-      "image2": "https://content.thewosgroup.com/productimage/37300907/37300907_1.jpg"
-    },
-    {
-      "id": "goldsmiths-casio-g-shock-ga-2300-watch-men-s",
-      "title": "Casio G-SHOCK GA-2300 Watch (men's)",
-      "retailer": "Goldsmiths",
-      "url": "https://www.goldsmiths.co.uk/Casio-Classic-GA+2300-Series-Mens-Watch-GA+2300+1AER/p/17051050",
-      "price": 81.75,
-      "was": 109.0,
-      "checked": "2026-12-15T00:05:00Z",
-      "added": "2026-12-15T00:05:00Z",
-      "note": "save £27.25; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
-      "category": "fashion",
-      "for": [
-        "him"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "anniversary",
-        "fathers-day",
-        "valentines"
-      ],
-      "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17051050%2F17051050_1.jpg&feedId=24349&k=51268d68ae3701eaa73963da6bbc855d8535403e",
-      "image2": "https://content.thewosgroup.com/productimage/17051050/17051050_1.jpg"
-    },
-    {
-      "id": "lucy-and-yak-arlo-organic-corduroy-wide-leg-dungaree-in-dark-raspberry",
-      "title": "Lucy & Yak Arlo Corduroy Dungarees, Dark Raspberry",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/arlo-organic-corduroy-wide-leg-dungaree-in-dark-raspberry",
-      "price": 30.0,
-      "was": 77.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £47.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/AW26_ARLO_DARK_RASP_238.jpg?v=1791292854",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/AW26_ARLO_DARK_RASP_238.jpg?v=1791292854"
-    },
-    {
-      "id": "lucy-and-yak-tilda-organic-corduroy-jumpsuit-in-pomegranate",
-      "title": "Lucy & Yak Tilda Corduroy Jumpsuit, Pomegranate",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/tilda-organic-corduroy-jumpsuit-in-pomegranate",
-      "price": 34.0,
-      "was": 85.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £51.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/TILDA_JUMPSUIT_MAROON_CORD_2.jpg?v=1791196662",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/TILDA_JUMPSUIT_MAROON_CORD_2.jpg?v=1791196662"
-    },
-    {
-      "id": "lucy-and-yak-nicks-full-zip-polar-fleece-in-navy-folk-floral",
-      "title": "Lucy & Yak Nicks Full-Zip Fleece, Navy Folk Floral",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/nicks-full-zip-polar-fleece-in-navy-folk-floral",
-      "price": 30.0,
-      "was": 75.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £45.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/NICKS_FLEECE_NAVY_FOLK_FLORAL_4.jpg?v=1791387231",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/NICKS_FLEECE_NAVY_FOLK_FLORAL_4.jpg?v=1791387231"
-    },
-    {
-      "id": "lucy-and-yak-stevie-recycled-polyester-fleece-in-studio-arohj-yak",
-      "title": "Lucy & Yak Stevie Fleece, Studio Arhoj print",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/stevie-recycled-polyester-fleece-in-studio-arohj-yak",
-      "price": 30.0,
-      "was": 77.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £47.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/LUCY_YAK_ARHOJ0078.jpg?v=1790847798",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/LUCY_YAK_ARHOJ0078.jpg?v=1790847798"
-    },
-    {
-      "id": "lucy-and-yak-blake-cropped-polar-fleece-in-celestial-checkerboard",
-      "title": "Lucy & Yak Blake Cropped Fleece, Celestial Checkerboard",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/blake-cropped-polar-fleece-in-celestial-checkerboard",
-      "price": 24.0,
-      "was": 62.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £38.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/BLAKE_FLEECE_CELESTIAL_CHECKERBOARD1.jpg?v=1792586460",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/BLAKE_FLEECE_CELESTIAL_CHECKERBOARD1.jpg?v=1792586460"
-    },
-    {
-      "id": "lucy-and-yak-micah-dress-in-ditsy-checkerboard-floral",
-      "title": "Lucy & Yak Micah Long-Sleeve Midi Dress, Ditsy Check",
-      "retailer": "Lucy & Yak",
-      "url": "https://lucyandyak.com/products/micah-dress-in-ditsy-checkerboard-floral",
-      "price": 36.0,
-      "was": 72.0,
-      "checked": "2026-12-16T20:58:00Z",
-      "added": "2026-12-16T20:58:00Z",
-      "note": "save £36.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
-      "category": "fashion",
-      "for": [
-        "her"
-      ],
-      "occasions": [
-        "christmas",
-        "birthday",
-        "treat-yourself"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/MICAH_DRESS_DITSY_FLORAL_CHECKERBOARD_2.jpg?v=1785533724",
-      "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/MICAH_DRESS_DITSY_FLORAL_CHECKERBOARD_2.jpg?v=1785533724"
-    }
-  ]
+ "updated": "2026-12-17T06:25:09Z",
+ "deals": [
+  {
+   "id": "tgjones-lego-speed-champions-ferrari-sf-24-f1-race-car-77242",
+   "title": "LEGO Speed Champions Ferrari SF-24 F1 Race Car 77242",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-ferrari-sf-24-f1-race-car-77242/15675076",
+   "price": 18,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa",
+    "fathers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816098.jpg&feedId=96702&k=761dd582344a84f785a66d465360108121b4cbc2",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816098.jpg"
+  },
+  {
+   "id": "tgjones-lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251",
+   "title": "LEGO Speed Champions McLaren F1 Team MCL38 Race Car 77251",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-mclaren-f1-team-mcl38-race-car-77251/15675079",
+   "price": 18,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa",
+    "fathers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816180.jpg&feedId=96702&k=e37c61b0beaa9f8473aa0b289d46f20dd1d443a6",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816180.jpg"
+  },
+  {
+   "id": "tgjones-lego-minecraft-the-armadillo-mine-expedition-21269",
+   "title": "LEGO Minecraft The Armadillo Mine Expedition 21269",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-minecraft-the-armadillo-mine-expedition-21269/15675075",
+   "price": 20,
+   "was": 25,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017815435.jpg&feedId=96702&k=084269efb43d5b7c4da284d7aaedef92a3ff1230",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017815435.jpg"
+  },
+  {
+   "id": "tgjones-lego-creator-retro-telephone-31174",
+   "title": "LEGO Creator Retro Telephone 31174",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-creator-retro-telephone-31174/15803258",
+   "price": 20,
+   "was": 25,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "her",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017879963.jpg&feedId=96702&k=525841b3d3053662aaafd6a408d1e4ad6c62ad86",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017879963.jpg"
+  },
+  {
+   "id": "tgjones-lego-harry-potter-hogwarts-castle-herbology-class-76445",
+   "title": "LEGO Harry Potter Hogwarts Castle: Herbology Class 76445",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-harry-potter-hogwarts-castle-herbology-class-76445/15803235",
+   "price": 36,
+   "was": 45,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £9; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017812830.jpg&feedId=96702&k=abb4479c6a3d6e47982543ca09cee84d8bcfb162",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017812830.jpg"
+  },
+  {
+   "id": "tgjones-lego-botanicals-wildflower-bouquet-10313",
+   "title": "LEGO Botanicals Wildflower Bouquet 10313",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-wildflower-bouquet-10313/15803227",
+   "price": 44,
+   "was": 55,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T13:40:00Z",
+   "note": "save £11; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "her",
+    "home"
+   ],
+   "occasions": [
+    "christmas",
+    "mothers-day",
+    "valentines",
+    "birthday",
+    "thank-you"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020174%2F5702017416663.jpg&feedId=96702&k=945ed57ead9676645f17fd477c628ee5aa7f591b",
+   "image2": "https://whs.dmmserver.com/media/640/57020174/5702017416663.jpg"
+  },
+  {
+   "id": "tgjones-lego-speed-champions-oracle-red-bull-racing-rb20-f1-race-car-77243",
+   "title": "LEGO Speed Champions Oracle Red Bull Racing RB20 F1 Race Car 77243",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-oracle-red-bull-racing-rb20-f1-race-car-77243/15675077",
+   "price": 18,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T14:30:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816104.jpg&feedId=96702&k=987cad474646869ea5831c5e8c2f0a995a77fc81",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816104.jpg"
+  },
+  {
+   "id": "tgjones-lego-speed-champions-mercedes-amg-f1-w15-race-car-77244",
+   "title": "LEGO Speed Champions Mercedes-AMG F1 W15 Race Car 77244",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-mercedes-amg-f1-w15-race-car-77244/15675078",
+   "price": 18,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T14:30:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816111.jpg&feedId=96702&k=17ece36adc3a03486835ed7463cb9a6aa92222e0",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816111.jpg"
+  },
+  {
+   "id": "tgjones-lego-speed-champions-aston-martin-aramco-f1-amr24-race-car-77245",
+   "title": "LEGO Speed Champions Aston Martin Aramco F1 AMR24 Race Car 77245",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-aston-martin-aramco-f1-amr24-race-car-77245/15803247",
+   "price": 18,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T14:30:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids",
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017816128.jpg&feedId=96702&k=074f225d516de35d84f19e27710811bfd8afadfe",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017816128.jpg"
+  },
+  {
+   "id": "tgjones-lego-star-wars-327th-star-corps-clone-troopers-battle-pack-75431",
+   "title": "LEGO Star Wars 327th Star Corps Clone Troopers Battle Pack 75431",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-star-wars-327th-star-corps-clone-troopers-battle-pack-75431/15803259",
+   "price": 28,
+   "was": 35,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-11-27T14:30:00Z",
+   "note": "save £7; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020179%2F5702017901213.jpg&feedId=96702&k=c10a009014b2a58b5d4cc38e29453132e37d5376",
+   "image2": "https://whs.dmmserver.com/media/640/57020179/5702017901213.jpg"
+  },
+  {
+   "id": "dunelm-digital-kettle",
+   "title": "Dunelm Digital Kettle",
+   "retailer": "Dunelm",
+   "url": "https://www.dunelm.com/product/digital-kettle-1000276407",
+   "price": 17.5,
+   "was": 35.0,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-01T06:35:00Z",
+   "note": "Half price (clearance) at Dunelm, shown as 'Original £35'; rated 4.8/5 (16 reviews); checked on Dunelm's product page 15 Dec",
+   "category": "kitchen",
+   "for": [
+    "home"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "housewarming"
+   ]
+  },
+  {
+   "id": "argos-olay-radiance-renewal-giftset",
+   "title": "Olay Radiance Renewal Gift Set",
+   "retailer": "Argos",
+   "url": "https://www.argos.co.uk/product/7797440",
+   "price": 20,
+   "was": 70,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-04T06:33:40Z",
+   "note": "Save £50; Was £70 at Argos; stock depends on postcode; checked on Argos premium skincare listing 15 Dec",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-laneige-hydration-heroes-set",
+   "title": "Laneige Hydration Heroes Day & Night Routine Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
+   "price": 23.8,
+   "was": 34,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-08T06:31:36Z",
+   "note": "Save £10.20; stock may vary; checked on Sephora product page 14 Dec",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "tgjones-lego-speed-champions-disney-cars-lightning-mcqueen-77255",
+   "title": "LEGO Speed Champions Disney Cars Lightning McQueen 77255",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-speed-champions-disney-cars-lightning-mcqueen-77255/16056041",
+   "price": 18.4,
+   "was": 23,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-12-08T13:35:00Z",
+   "note": "save £4.6; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018068212.jpg&feedId=96702&k=efe7dcfe12e10e8df0ee1bfed57ea3d6b21118e2",
+   "image2": "https://whs.dmmserver.com/media/640/57020180/5702018068212.jpg"
+  },
+  {
+   "id": "tgjones-lego-pok-mon-munchlax-72150",
+   "title": "LEGO Pokémon Munchlax 72150",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-pok-mon-munchlax-72150/16140457",
+   "price": 48,
+   "was": 60,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-12-08T13:35:00Z",
+   "note": "save £12; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "toys",
+   "for": [
+    "kids"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018069257.jpg&feedId=96702&k=e3422d61d158d6a45c1b52d0475693647c179dc5",
+   "image2": "https://whs.dmmserver.com/media/640/57020180/5702018069257.jpg"
+  },
+  {
+   "id": "tgjones-lego-botanicals-sunflower-bouquet-11502",
+   "title": "LEGO Botanicals Sunflower Bouquet 11502",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-sunflower-bouquet-11502/15962260",
+   "price": 44,
+   "was": 55,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-12-08T13:35:00Z",
+   "note": "save £11; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "home",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020180%2F5702018061794.jpg&feedId=96702&k=7115cd26f2bf776e9f5f3059e19ef5f0c0e7a173",
+   "image2": "https://whs.dmmserver.com/media/640/57020180/5702018061794.jpg"
+  },
+  {
+   "id": "tgjones-lego-botanicals-mini-orchid-10343",
+   "title": "LEGO Botanicals Mini Orchid 10343",
+   "retailer": "TGJones",
+   "url": "https://www.tgjonesonline.co.uk/product/lego-botanicals-mini-orchid-10343/15675072",
+   "price": 20,
+   "was": 25,
+   "checked": "2026-12-14T08:42:00Z",
+   "added": "2026-12-08T13:35:00Z",
+   "note": "save £5; was-price shown on TGJones's own LEGO sale page, checked 2026-12-10",
+   "category": "home",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017814643.jpg&feedId=96702&k=e03d65b81e981b36179ea6cd2071b2440f4432d8",
+   "image2": "https://whs.dmmserver.com/media/640/57020178/5702017814643.jpg"
+  },
+  {
+   "id": "sephora-maria-nila-true-soft-beauty-box",
+   "title": "Maria Nila True Soft Beauty Box with Hair Mist",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/maria-nila-beauty-box-true-soft-P10063206",
+   "price": 27.6,
+   "was": 46,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-10T06:30:00Z",
+   "note": "Save £18.40; limited edition haircare set; stock may vary; checked on Sephora product page 14 Dec",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "thank-you"
+   ]
+  },
+  {
+   "id": "sephora-benefit-porefessional-pour-set",
+   "title": "Benefit The Porefessional Pour Priming & Setting Christmas Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/benefit-cosmetics-the-porefessional-pour-priming-setting-christmas-beauty-set",
+   "price": 16.0,
+   "was": 20.0,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-11T06:28:00Z",
+   "note": "Save £4; 7.5ml + 5ml; stock may vary; checked on Sephora product page 14 Dec",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "secret-santa",
+    "birthday"
+   ]
+  },
+  {
+   "id": "sephora-bobbi-brown-surprise-for-eyes-cracker",
+   "title": "Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set",
+   "retailer": "Sephora",
+   "url": "https://www.sephora.co.uk/p/bobbi-brown-holiday-cracker",
+   "price": 36.0,
+   "was": 45.0,
+   "checked": "2026-12-17T06:25:09Z",
+   "added": "2026-12-11T06:28:00Z",
+   "note": "Save £9; Bellini + Taupe; stock may vary; checked on Sephora product page 14 Dec",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday"
+   ]
+  },
+  {
+   "id": "goldsmiths-guess-g-lace-34mm-ladies-watch-gold",
+   "title": "Guess G Lace 34mm Ladies Watch, Gold",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Guess-G-Lace-34mm-Ladies-Watch-Gold-GW0944L2/p/17824180",
+   "price": 75.0,
+   "was": 159.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £84.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824180%2F17824180_1.jpg&feedId=24349&k=1d99294cf9b81806c61e42af074fff03e4839ddc",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824180%2F17824180_1.jpg&feedId=24349&k=1d99294cf9b81806c61e42af074fff03e4839ddc"
+  },
+  {
+   "id": "goldsmiths-guess-ivy-32mm-ladies-watch-gold",
+   "title": "Guess Ivy 32mm Ladies Watch, Gold",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Guess-Ivy-32mm-Ladies-Watch-Gold-GW0943L2/p/17824189",
+   "price": 79.0,
+   "was": 165.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £86.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824189%2F17824189_1.jpg&feedId=24349&k=d5de0b117e600ef2be352d866055b1ae55eb79d7",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17824189%2F17824189_1.jpg&feedId=24349&k=d5de0b117e600ef2be352d866055b1ae55eb79d7"
+  },
+  {
+   "id": "goldsmiths-rotary-cocktail-25mm-ladies-watch-black",
+   "title": "Rotary Cocktail 25mm Ladies Watch Black",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Rotary-Cocktail-25mm-Ladies-Watch-Black-RLB10001/04/p/17750604",
+   "price": 84.0,
+   "was": 169.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £85.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750604%2F17750604_1.jpg&feedId=24349&k=ab32df0526416cf94cb7e5c4f971fdf9da53676b",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750604%2F17750604_1.jpg&feedId=24349&k=ab32df0526416cf94cb7e5c4f971fdf9da53676b"
+  },
+  {
+   "id": "goldsmiths-rotary-cocktail-25mm-ladies-watch-mother-of-pearl",
+   "title": "Rotary Cocktail 25mm Ladies Watch Mother Of Pearl",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Rotary-Cocktail-25mm-Ladies-Watch-Mother-Of-Pearl-RLB10002/07/p/17750605",
+   "price": 99.0,
+   "was": 199.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £100.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750605%2F17750605_1.jpg&feedId=24349&k=c8618dfab531db098bed7df634616cb9706a6145",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17750605%2F17750605_1.jpg&feedId=24349&k=c8618dfab531db098bed7df634616cb9706a6145"
+  },
+  {
+   "id": "goldsmiths-swarovski-yellow-gold-coloured-chroma-stud-earrings",
+   "title": "Swarovski Chroma Gold Stud Earrings",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Swarovski-Yellow-Gold-Coloured-Chroma-Stud-Earrings-5613680/p/37742241",
+   "price": 40.0,
+   "was": 80.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £40.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742241%2F37742241_1.jpg&feedId=24349&k=d1d28bb17f45e853f3be3822f0fdd8d7853a1b55",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742241%2F37742241_1.jpg&feedId=24349&k=d1d28bb17f45e853f3be3822f0fdd8d7853a1b55"
+  },
+  {
+   "id": "goldsmiths-timex-trend-transcend-34mm-gold-ladies-watch",
+   "title": "Timex Trend Transcend 34mm Gold Ladies Watch",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Timex-Trend-Transcend-34mm-Gold-Ladies-Watch-TW2V92800/p/17160705",
+   "price": 45.0,
+   "was": 90.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £45.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17160705%2F17160705_1.jpg&feedId=24349&k=2dac7459f10dd1d84bc694ec876cb12fd7f00176",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17160705%2F17160705_1.jpg&feedId=24349&k=2dac7459f10dd1d84bc694ec876cb12fd7f00176"
+  },
+  {
+   "id": "goldsmiths-ted-baker-molina-yellow-gold-coloured-monogram-crystal-bracelet",
+   "title": "Ted Baker Molina Monogram Bracelet",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Ted-Baker-Molina-Yellow-Gold-Coloured-Monogram-Crystal-Bracelet-TBJ3942+02+268/p/37240989",
+   "price": 25.0,
+   "was": 40.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £15.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240989%2F37240989_1.jpg&feedId=24349&k=da5bb5f345dca9c6d988f5bb290698ce2892ca20",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240989%2F37240989_1.jpg&feedId=24349&k=da5bb5f345dca9c6d988f5bb290698ce2892ca20"
+  },
+  {
+   "id": "goldsmiths-michael-kors-custom-rose-gold-coloured-cubic-zirconia-necklace",
+   "title": "Michael Kors Rose Gold Crystal Necklace",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Michael-Kors-Custom-Rose-Gold-Coloured-Cubic-Zirconia-Necklace-MKC1208AN791/p/37200758",
+   "price": 80.0,
+   "was": 115.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200758%2F37200758_1.jpg&feedId=24349&k=4a4e34824469bf3299aa68bf568f52c2c6c652dd",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200758%2F37200758_1.jpg&feedId=24349&k=4a4e34824469bf3299aa68bf568f52c2c6c652dd"
+  },
+  {
+   "id": "goldsmiths-michael-kors-sterling-silver-mk-logo-padlock-earrings",
+   "title": "Michael Kors Silver MK Padlock Earrings",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Michael-Kors-Sterling-Silver-MK-Logo-Padlock-Earrings-MKC1628AN710/p/37200960",
+   "price": 80.0,
+   "was": 115.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200960%2F37200960_1.jpg&feedId=24349&k=daf7f64feabcef33535d025700fa7af622fd4875",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200960%2F37200960_1.jpg&feedId=24349&k=daf7f64feabcef33535d025700fa7af622fd4875"
+  },
+  {
+   "id": "goldsmiths-ted-baker-yellow-gold-coloured-crystal-heart-bracelet",
+   "title": "Ted Baker Gold Crystal Heart Bracelet",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Ted-Baker-Yellow-Gold-Coloured-Crystal-Heart-Bracelet-TBJ3178+02+02/p/37240865",
+   "price": 26.4,
+   "was": 33.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £6.60; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day",
+    "secret-santa"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240865%2F37240865_1.jpg&feedId=24349&k=6e6c41da2376c09161c2413dc45b95cf75349e8e",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37240865%2F37240865_1.jpg&feedId=24349&k=6e6c41da2376c09161c2413dc45b95cf75349e8e"
+  },
+  {
+   "id": "goldsmiths-ted-baker-yellow-gold-coloured-soltell-cubic-zirconia-pendant-necklace",
+   "title": "Ted Baker Soltell Gold Pendant Necklace",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Ted-Baker-Yellow-Gold-Coloured-Soltell-Cubic-Zirconia-Pendant-Necklace-TBJ3695+02+02/p/37241038",
+   "price": 30.4,
+   "was": 38.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £7.60; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37241038%2F37241038_1.jpg&feedId=24349&k=6c265250c00ebe51a8a55d52c992684aea3e1453",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37241038%2F37241038_1.jpg&feedId=24349&k=6c265250c00ebe51a8a55d52c992684aea3e1453"
+  },
+  {
+   "id": "goldsmiths-thomas-sabo-sterling-silver-heart-bracelet",
+   "title": "Thomas Sabo Sterling Silver Heart Bracelet",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Thomas-Sabo-Sterling-Silver-Heart-Bracelet-A2044+001+21+L19V/p/37300902",
+   "price": 64.0,
+   "was": 80.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £16.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300902%2F37300902_1.jpg&feedId=24349&k=aefe385bd48987c4b23ebe01c5e0487f52903069",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300902%2F37300902_1.jpg&feedId=24349&k=aefe385bd48987c4b23ebe01c5e0487f52903069"
+  },
+  {
+   "id": "goldsmiths-swarovski-idyllia-silver-coloured-cubic-zirconia-snowflake-pendant-nec",
+   "title": "Swarovski Idyllia Snowflake Necklace",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Idyllia-Silver-Coloured-Cubic-Zirconia-Snowflake-Pendant-Necklace-5691484/p/37742366",
+   "price": 95.2,
+   "was": 119.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £23.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742366%2F37742366_1.jpg&feedId=24349&k=86e966ffb028170caa5c858f462329b63454b311",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742366%2F37742366_1.jpg&feedId=24349&k=86e966ffb028170caa5c858f462329b63454b311"
+  },
+  {
+   "id": "goldsmiths-swarovski-idyllia-lilia-yellow-gold-coloured-cubic-zirconia-butterfly-",
+   "title": "Swarovski Idyllia Gold Butterfly Necklace",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Idyllia-Lilia-Yellow-Gold-Coloured-Cubic-Zirconia-Butterfly-Pendant-Necklace-5736068/p/37742563",
+   "price": 79.2,
+   "was": 99.0,
+   "checked": "2026-12-14T23:25:00Z",
+   "added": "2026-12-14T23:25:00Z",
+   "note": "save £19.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-14",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742563%2F37742563_1.jpg&feedId=24349&k=a5821fce84ae2c6fb9a4455aca88e0107a045166",
+   "image2": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742563%2F37742563_1.jpg&feedId=24349&k=a5821fce84ae2c6fb9a4455aca88e0107a045166"
+  },
+  {
+   "id": "goldsmiths-boss-symphony-38mm-watch",
+   "title": "BOSS Symphony 38mm Watch",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/BOSS-Symphony-Watch-38mm-1502423/p/17851193",
+   "price": 99.0,
+   "was": 199.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £100.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17851193%2F17851193_1.jpg&feedId=24349&k=4379715ba0fad1adce7e5bae81b7c4f7e25819be",
+   "image2": "https://content.thewosgroup.com/productimage/17851193/17851193_1.jpg"
+  },
+  {
+   "id": "goldsmiths-boss-kassy-light-gold-bracelet",
+   "title": "BOSS Kassy Light Gold Bracelet",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/BOSS-Ladies-BOSS-Kassy-Light-Gold-IP-Bracelet-1580593/p/37990525",
+   "price": 71.2,
+   "was": 89.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £17.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37990525%2F37990525_1.jpg&feedId=24349&k=b8b90cb02987ba64a0b666c4c066f08292c46bee",
+   "image2": "https://content.thewosgroup.com/productimage/37990525/37990525_1.jpg"
+  },
+  {
+   "id": "goldsmiths-boss-ares-black-leather-bracelet-men-s",
+   "title": "BOSS Ares Black Leather Bracelet (men's)",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/BOSS-Gents-BOSS-Ares-Black-Leather-Bracelet-1580489M/p/37990382",
+   "price": 55.2,
+   "was": 69.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £13.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "fathers-day",
+    "valentines"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37990382%2F37990382_1.jpg&feedId=24349&k=a7e98ed589ada47e1c858cfb346192c9f8a1aa87",
+   "image2": "https://content.thewosgroup.com/productimage/37990382/37990382_1.jpg"
+  },
+  {
+   "id": "goldsmiths-swarovski-matrix-pearl-hoop-earrings",
+   "title": "Swarovski Matrix Pearl Hoop Earrings",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Matrix-Silver-Coloured-Cubic-Zirconia-and.-Pearl-Hoop-Earrings-5692260/p/37742473",
+   "price": 71.2,
+   "was": 89.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £17.80; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742473%2F37742473_1.jpg&feedId=24349&k=77f21c629c515f87852c914b163a08c071977035",
+   "image2": "https://content.thewosgroup.com/productimage/37742473/37742473_1.jpg"
+  },
+  {
+   "id": "goldsmiths-swarovski-matrix-gold-tennis-bracelet",
+   "title": "Swarovski Matrix Gold Tennis Bracelet",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/SWAROVSKI-Matrix-Yellow-Gold-Coloured-Cubic-Zirconia-Tennis-Bracelet-5730709/p/37742535",
+   "price": 95.0,
+   "was": 119.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £24.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37742535%2F37742535_1.jpg&feedId=24349&k=78970e940ed0a2453e574ee32287c0661737e009",
+   "image2": "https://content.thewosgroup.com/productimage/37742535/37742535_1.jpg"
+  },
+  {
+   "id": "goldsmiths-michael-kors-rose-gold-pav-logo-necklace",
+   "title": "Michael Kors Rose Gold Pavé Logo Necklace",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Michael-Kors-Rose-Gold-Coloured-Pave-Logo-Necklace-MKC1655CZ791/p/37200976",
+   "price": 95.0,
+   "was": 135.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £40.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "valentines",
+    "mothers-day"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37200976%2F37200976_1.jpg&feedId=24349&k=55150bb36945f4862bfca1232a276ed27ae7885d",
+   "image2": "https://content.thewosgroup.com/productimage/37200976/37200976_1.jpg"
+  },
+  {
+   "id": "goldsmiths-tommy-hilfiger-multifunction-44mm-watch-men-s",
+   "title": "Tommy Hilfiger Multifunction 44mm Watch (men's)",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Tommy-Hilfiger-Multifunction-44mm-Quartz-Watch-1792117/p/17280314",
+   "price": 94.0,
+   "was": 189.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £95.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "fathers-day",
+    "valentines"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17280314%2F17280314_1.jpg&feedId=24349&k=34e0533624d871ce12ea5dd70cbea74d800f273d",
+   "image2": "https://content.thewosgroup.com/productimage/17280314/17280314_1.jpg"
+  },
+  {
+   "id": "goldsmiths-emporio-armani-ea-logo-pendant-men-s",
+   "title": "Emporio Armani EA Logo Pendant (men's)",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Emporio-Armani-Gents-EA-Logo-Stainless-Steel-Pendant-EGS2916040/p/37331221",
+   "price": 80.0,
+   "was": 115.0,
+   "checked": "2026-12-15T12:35:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £35.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "fathers-day",
+    "valentines"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37331221%2F37331221_1.jpg&feedId=24349&k=8754c690d273a5e58c76bd3bf42ea53551f67d32",
+   "image2": "https://content.thewosgroup.com/productimage/37331221/37331221_1.jpg"
+  },
+  {
+   "id": "goldsmiths-thomas-sabo-brown-bead-bracelet-men-s",
+   "title": "Thomas Sabo Brown Bead Bracelet (men's)",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Thomas-Sabo-Mens-Brown-Bead-Bracelet-A1408+806+2+L17..5./p/37300907",
+   "price": 72.0,
+   "was": 90.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £18.00; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "fathers-day",
+    "valentines"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F37300907%2F37300907_1.jpg&feedId=24349&k=c7ced27250a3935e12d063a51a2e0387825815e4",
+   "image2": "https://content.thewosgroup.com/productimage/37300907/37300907_1.jpg"
+  },
+  {
+   "id": "goldsmiths-casio-g-shock-ga-2300-watch-men-s",
+   "title": "Casio G-SHOCK GA-2300 Watch (men's)",
+   "retailer": "Goldsmiths",
+   "url": "https://www.goldsmiths.co.uk/Casio-Classic-GA+2300-Series-Mens-Watch-GA+2300+1AER/p/17051050",
+   "price": 81.75,
+   "was": 109.0,
+   "checked": "2026-12-15T00:05:00Z",
+   "added": "2026-12-15T00:05:00Z",
+   "note": "save £27.25; was-price shown on Goldsmiths' own product page ('You Save'), checked 2026-12-15",
+   "category": "fashion",
+   "for": [
+    "him"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "anniversary",
+    "fathers-day",
+    "valentines"
+   ],
+   "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontent.thewosgroup.com%2Fproductimage%2F17051050%2F17051050_1.jpg&feedId=24349&k=51268d68ae3701eaa73963da6bbc855d8535403e",
+   "image2": "https://content.thewosgroup.com/productimage/17051050/17051050_1.jpg"
+  },
+  {
+   "id": "lucy-and-yak-arlo-organic-corduroy-wide-leg-dungaree-in-dark-raspberry",
+   "title": "Lucy & Yak Arlo Corduroy Dungarees, Dark Raspberry",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/arlo-organic-corduroy-wide-leg-dungaree-in-dark-raspberry",
+   "price": 30.0,
+   "was": 77.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £47.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/AW26_ARLO_DARK_RASP_238.jpg?v=1791292854",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/AW26_ARLO_DARK_RASP_238.jpg?v=1791292854"
+  },
+  {
+   "id": "lucy-and-yak-tilda-organic-corduroy-jumpsuit-in-pomegranate",
+   "title": "Lucy & Yak Tilda Corduroy Jumpsuit, Pomegranate",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/tilda-organic-corduroy-jumpsuit-in-pomegranate",
+   "price": 34.0,
+   "was": 85.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £51.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/TILDA_JUMPSUIT_MAROON_CORD_2.jpg?v=1791196662",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/TILDA_JUMPSUIT_MAROON_CORD_2.jpg?v=1791196662"
+  },
+  {
+   "id": "lucy-and-yak-nicks-full-zip-polar-fleece-in-navy-folk-floral",
+   "title": "Lucy & Yak Nicks Full-Zip Fleece, Navy Folk Floral",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/nicks-full-zip-polar-fleece-in-navy-folk-floral",
+   "price": 30.0,
+   "was": 75.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £45.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/NICKS_FLEECE_NAVY_FOLK_FLORAL_4.jpg?v=1791387231",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/NICKS_FLEECE_NAVY_FOLK_FLORAL_4.jpg?v=1791387231"
+  },
+  {
+   "id": "lucy-and-yak-stevie-recycled-polyester-fleece-in-studio-arohj-yak",
+   "title": "Lucy & Yak Stevie Fleece, Studio Arhoj print",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/stevie-recycled-polyester-fleece-in-studio-arohj-yak",
+   "price": 30.0,
+   "was": 77.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £47.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/LUCY_YAK_ARHOJ0078.jpg?v=1790847798",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/LUCY_YAK_ARHOJ0078.jpg?v=1790847798"
+  },
+  {
+   "id": "lucy-and-yak-blake-cropped-polar-fleece-in-celestial-checkerboard",
+   "title": "Lucy & Yak Blake Cropped Fleece, Celestial Checkerboard",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/blake-cropped-polar-fleece-in-celestial-checkerboard",
+   "price": 24.0,
+   "was": 62.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £38.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/BLAKE_FLEECE_CELESTIAL_CHECKERBOARD1.jpg?v=1792586460",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/BLAKE_FLEECE_CELESTIAL_CHECKERBOARD1.jpg?v=1792586460"
+  },
+  {
+   "id": "lucy-and-yak-micah-dress-in-ditsy-checkerboard-floral",
+   "title": "Lucy & Yak Micah Long-Sleeve Midi Dress, Ditsy Check",
+   "retailer": "Lucy & Yak",
+   "url": "https://lucyandyak.com/products/micah-dress-in-ditsy-checkerboard-floral",
+   "price": 36.0,
+   "was": 72.0,
+   "checked": "2026-12-16T20:58:00Z",
+   "added": "2026-12-16T20:58:00Z",
+   "note": "save £36.00; was-price shown on lucyandyak.com UK store (compare-at price), checked 2026-12-16",
+   "category": "fashion",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "treat-yourself"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/MICAH_DRESS_DITSY_FLORAL_CHECKERBOARD_2.jpg?v=1785533724",
+   "image2": "https://cdn.shopify.com/s/files/1/1979/9235/files/MICAH_DRESS_DITSY_FLORAL_CHECKERBOARD_2.jpg?v=1785533724"
+  }
+ ]
 }
