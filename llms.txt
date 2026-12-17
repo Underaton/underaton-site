@@ -13,6 +13,8 @@ Editorial rules: a deal is listed only when the retailer itself shows a higher p
 - [Gift guides index](https://underaton.co.uk/guides/)
 - [Today's deals as JSON](https://underaton.co.uk/deals.json): title, retailer, price, was price, url, date checked
 
+Price freshness: Goldsmiths, TG Jones and Lucy & Yak block automatic checks, so when one of their items was last checked more than 3 days ago we show no price or saving for it (its price and was price in deals.json are then out of date); see today's price on the shop's own website.
+
 ## Guides
 - [Beauty and fragrance gifts under £100](https://underaton.co.uk/guides/beauty-and-fragrance-gifts-under-100.html)
 - [Beauty gift sets on sale: skincare, make-up and fragrance under £20, £50 and £100](https://underaton.co.uk/guides/beauty-gift-sets.html)

@@ -32,10 +32,27 @@ updated = d.get("updated", "") or now.isoformat()
 try: upd_txt = datetime.datetime.fromisoformat(updated.replace("Z", "+00:00")).strftime("%-d %B %Y")
 except Exception: upd_txt = now.strftime("%-d %B %Y")
 
+# ---- Stale partner prices (pure function of deals.json + build date; same rule in guides.py and index.html JS) ----
+# Partner shops whose sites block our automatic checks: once a deal's last live check ("checked") is more than
+# STALE_DAYS calendar days (Europe/London) before the build date, we show no price, was-price or % saving for it,
+# only "See today's price at <Shop>" with the same link. Build date = today (Europe/London) or $UAT_BUILD_DATE (YYYY-MM-DD, tests).
+from zoneinfo import ZoneInfo
+LONDON = ZoneInfo("Europe/London")
+NOCHECK_PARTNERS = {"Goldsmiths", "TG Jones", "TGJones", "Lucy & Yak"}
+STALE_DAYS = 3
+BUILD_DATE = datetime.date.fromisoformat(os.environ["UAT_BUILD_DATE"]) if os.environ.get("UAT_BUILD_DATE") else datetime.datetime.now(LONDON).date()
+def stale(x):
+    if x.get("retailer") not in NOCHECK_PARTNERS: return False
+    try: c = datetime.datetime.fromisoformat(str(x["checked"]).replace("Z", "+00:00")).astimezone(LONDON).date()
+    except Exception: return True
+    return (BUILD_DATE - c).days > STALE_DAYS
+def see_price(x): return f"See today's price at {x['retailer']}"
+
 def live(x):
     try: return not x.get("ends") or datetime.datetime.fromisoformat(x["ends"].replace("Z", "+00:00")) > now
     except Exception: return True
 def pct(x):
+    if stale(x): return 0
     w, p = float(x.get("was") or 0), float(x["price"]); return int((1 - p / w) * 100 + 1e-6) if w > p > 0 else 0
 def money(v):
     v = float(v); return "£%d" % v if v == int(v) else "£%.2f" % v
@@ -115,14 +132,15 @@ def short_date(iso):
 # ---- static gift grid (JS replaces it on load) ----
 cards = []
 for x in top:
-    off = pct(x); link = aff(x); star = "*" if "awin1.com" in link else ""
+    off = pct(x); link = aff(x); star = "*" if "awin1.com" in link else ""; st = stale(x)
     wasl = (f'<span class="wasl">{html.escape(x["retailer"])}’s own was-price, checked {short_date(x.get("checked"))}</span>' if off and x.get("checked") else "")
     cards.append(f'<article class="deal ssr"><div class="dbody"><h3>{html.escape(x["title"])}</h3><p class="small">{html.escape(x["retailer"])}</p>'
-                 f'<div class="price"><span class="now">{money(x["price"])}</span>'
-                 + (f'<span class="was">{money(x["was"])}</span><span class="save">{off}% off</span>{wasl}' if off else "")
-                 + '</div>'
-                 + (f'<p class="chk">Price check: {html.escape(CHECKS[x["id"]])}</p>' if CHECKS.get(x.get("id")) else "")
-                 + f'<a class="cta" {cta_attrs(link, "home")} target="_blank" rel="sponsored noopener noreferrer">See it at {html.escape(x["retailer"])}{star}</a>'
+                 + ("" if st else
+                    f'<div class="price"><span class="now">{money(x["price"])}</span>'
+                    + (f'<span class="was">{money(x["was"])}</span><span class="save">{off}% off</span>{wasl}' if off else "")
+                    + '</div>'
+                    + (f'<p class="chk">Price check: {html.escape(CHECKS[x["id"]])}</p>' if CHECKS.get(x.get("id")) else ""))
+                 + f'<a class="cta" {cta_attrs(link, "home")} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{star}</a>'
                  + (f'<a class="share" href="/{PAGES[x["id"]]}">Compare prices &amp; ratings</a>' if x.get("id") in PAGES else "")
                  + '</div></article>')
 grid = "".join(cards) or "<p>Today's gifts land at 7am.</p>"
@@ -149,12 +167,13 @@ ld = {"@context": "https://schema.org", "@graph": [
      "description": "Beautiful gifts from the UK's best shops, made simple.", "publisher": {"@id": "https://underaton.co.uk/#org"}},
     {"@type": "WebPage", "name": "Under a Ton – Beautiful gifts, made simple", "url": "https://underaton.co.uk/", "dateModified": updated, "isPartOf": {"@id": "https://underaton.co.uk/#site"}},
     {"@type": "ItemList", "name": "Today's best gifts under £100", "numberOfItems": len(top), "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], "offers": {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP",
-         "url": x["url"], "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": x["retailer"]}}}} for i, x in enumerate(top)]},
+        {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **({} if stale(x) else {"offers": {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP",
+         "url": x["url"], "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": x["retailer"]}}})}} for i, x in enumerate(top)]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]}
+STALE_IDS = {x.get("id") for x in d.get("deals", []) if stale(x)}
 ld_html = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 checks_html = ('<script type="application/json" id="checksdata">'
-               + json.dumps({"checks": CHECKS, "pages": PAGES}, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+               + json.dumps({"checks": {k: v for k, v in CHECKS.items() if k not in STALE_IDS}, "pages": PAGES}, ensure_ascii=False).replace("</", "<\\/") + "</script>")
 
 p = os.path.join(ROOT, "index.html"); src = open(p, encoding="utf-8").read()
 src = sub(src, "LD", ld_html)
@@ -162,6 +181,9 @@ src = sub(src, "GRID", grid)
 src = sub(src, "FAQ", faq_html)
 src = sub(src, "UPDATED", f'Updated {html.escape(upd_txt)}')
 src = sub(src, "CHECKS", checks_html)
+if "<!--SSR:JEWEL-->" in src:
+    _gs = [pct(x) for x in deals if x["retailer"] == "Goldsmiths" and pct(x) > 0]
+    src = sub(src, "JEWEL", "New: BOSS, Michael Kors &amp; Swarovski gifts" + (f", up to {max(_gs)}% off" if _gs else "") + " at Goldsmiths →")
 open(p, "w", encoding="utf-8").write(src)
 
 # ---- llms.txt ----
@@ -178,11 +200,12 @@ L = ["# Under a Ton", "",
      "Real deal check: every listed deal is re-checked on the retailer's site at least daily; each deal shows how many times it has been checked since first spotted and whether its price changed. Method: https://underaton.co.uk/how-we-check.html", "",
      "Editorial rules: a deal is listed only when the retailer itself shows a higher price it actually charged before; no 'worth' values; no unauthorised voucher codes; all posts and pages disclose affiliate links.", "",
      "## Key pages", "- [Home: all of today's deals](https://underaton.co.uk/)", "- [Gift guides index](https://underaton.co.uk/guides/)",
-     "- [Today's deals as JSON](https://underaton.co.uk/deals.json): title, retailer, price, was price, url, date checked", ""]
+     "- [Today's deals as JSON](https://underaton.co.uk/deals.json): title, retailer, price, was price, url, date checked", "",
+     f"Price freshness: Goldsmiths, TG Jones and Lucy & Yak block automatic checks, so when one of their items was last checked more than {STALE_DAYS} days ago we show no price or saving for it (its price and was price in deals.json are then out of date); see today's price on the shop's own website.", ""]
 L += ["## Guides"] + [f"- [{t}]({u})" for t, u in pages("guides")] + [""]
 L += ["## Product price comparisons"] + [f"- [{x['title']} price comparison](https://underaton.co.uk/{PAGES[x['id']]})" for x in deals if x.get("id") in PAGES] + [""]
 L += ["## Deals by retailer"] + [f"- [{t}]({u})" for t, u in pages("deals")] + [""]
-L += ["## Today's top 10 deals"] + [f"- {x['title']} – {money(x['price'])} at {x['retailer']}" + (f" (was {money(x['was'])}, {pct(x)}% off)" if pct(x) else "") for x in deals[:10]] + [""]
+L += ["## Today's top 10 deals"] + [(f"- {x['title']} – see today's price at {x['retailer']}" if stale(x) else f"- {x['title']} – {money(x['price'])} at {x['retailer']}" + (f" (was {money(x['was'])}, {pct(x)}% off)" if pct(x) else "")) for x in deals[:10]] + [""]
 L += ["## About", "- [About Under a Ton](https://underaton.co.uk/about.html)", "- [Affiliate disclosure](https://underaton.co.uk/affiliate-disclosure.html)", "- [Contact](https://underaton.co.uk/contact.html): hello@underaton.co.uk", ""]
 open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(L))
 
