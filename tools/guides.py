@@ -88,6 +88,7 @@ def go_link(retailer, url):
     return f"/go/{_rslug(retailer)}/#" + quote(url, safe="")
 def partner(name): return next((r for r in settings.get("retailers", []) if r.get("name") == name and r.get("approved") and r.get("template")), None)
 def aff(x):
+    if (x.get("aw") or "").startswith("https://www.awin1.com/"): return x["aw"]  # feed picks: the feed's own Awin deep link
     url = x["url"]
     if not url.startswith(("https://", "http://")):
         return "#"
@@ -114,7 +115,11 @@ BUILD_DATE = datetime.date.fromisoformat(os.environ["UAT_BUILD_DATE"]) if os.env
 def ldate(s):
     try: return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).astimezone(LONDON).date()
     except Exception: return None
+FEED_STALE_DAYS = 14  # feed picks (normal-price partners): price shown from the shop's own product feed for this many days, then the item leaves the page
 def stale(x):
+    if x.get("src") == "feed":
+        try: return (BUILD_DATE - datetime.date.fromisoformat(x["feed_date"])).days > FEED_STALE_DAYS
+        except Exception: return True
     if x.get("retailer") not in NOCHECK_PARTNERS: return False
     c = ldate(x.get("checked"))
     return True if c is None else (BUILD_DATE - c).days > STALE_DAYS
@@ -128,9 +133,16 @@ upd_txt = dlong(BUILD_DATE)
 def check_line(x):
     """One clean line per card, exactly one check date: 'Was £77 at Lucy & Yak · checked 16 Dec'."""
     dd = dshort(x.get("checked")); r = html.escape(x["retailer"])
+    if x.get("src") == "feed": return feed_line(x)
     if stale(x): return f"At {r} · last checked {dd}" if dd else f"At {r}"
     if pct(x): return f"Was {money(x['was'])} at {r} · checked {dd}"
     return f"At {r} · checked {dd}" if dd else f"At {r}"
+def feed_line(x):
+    """Feed picks: 'Price from Bunches, feed of 14 Dec · Delivery £4.99, tracked delivery in 1–2 working days'."""
+    fd = datetime.date.fromisoformat(x["feed_date"]); r = html.escape(x["retailer"])
+    src = f"Price from {r}, feed of {fd.day} {fd.strftime('%b')}" if x.get("feed_dated") else f"Price from {html.escape(_poss(x['retailer']))} product feed, received {fd.day} {fd.strftime('%b')}"
+    if stale(x): return f"At {r}"
+    return src + (f" · {html.escape(x['delivery'])}" if x.get("delivery") else "")
 def pill(x): return f'<span class="pill">{pct(x)}% off</span>' if pct(x) else ""
 def bk_price(x, save_suffix=False):
     """Price block for card-style guides: price + neutral pill, then the one-line check record."""
@@ -244,6 +256,18 @@ def _load_why():
             if isinstance(o, dict) and o.get("id") and isinstance(o.get("why") or o.get("note"), str): out[o["id"]] = (o.get("why") or o.get("note")).strip()
     return out
 WHY = _load_why()
+# ---- feed picks (tools/data/feed-picks.json): products from our normal-price partners' Awin feeds (Bunches, Scottish Fine Soaps,
+# Social Stories Club, Tenth Muse, Sentier). Shop's own listed price, no saving; shown until FEED_STALE_DAYS after the feed date ----
+def _load_feed_picks():
+    out = []
+    for o in data_load("feed-picks.json", {}).get("items", []):
+        try: x = dict(o, src="feed", was=0, price=float(o["price"]), delivery=re.sub(r"(\d)\s*-\s*(\d)", r"\1–\2", o.get("delivery") or ""))
+        except Exception: continue
+        if not (x.get("id") and x.get("title") and x.get("retailer") and x["price"] > 0): continue
+        if x.get("why"): WHY.setdefault(x["id"], x["why"])
+        out.append(x)
+    return out
+FEED_PICKS = _load_feed_picks()
 def why_html(x, tag="p"):
     t = WHY.get(x.get("id") or "")
     return f'<{tag} class="why">{html.escape(t)}</{tag}>' if t else ""
@@ -279,16 +303,26 @@ def _site(shops): return "website" if len(shops) == 1 else "websites"
 def _has_dates(items): return any(x.get("checked") for x in items)
 def checked_line(items):
     """Visible line: whose websites the shown prices were checked on, and when (the dates on the cards below)."""
-    pi = [x for x in items if priced(x)]
+    fe = [x for x in items if x.get("src") == "feed" and priced(x)]
+    pi = [x for x in items if priced(x) and x.get("src") != "feed"]
     st = [x for x in items if not priced(x)]
     out = ""
+    if fe:
+        fs = sorted({x["retailer"] for x in fe}, key=str.lower)
+        out = (f"Prices for {_and(fs)} are the shops’ own listed prices from their product feeds (dated or received {_feed_range(fe)}), not sale prices, "
+               "and we haven’t re-checked them on the shops’ websites, so see the current price at the shop.")
     if pi:
+        out += " " if out else ""
         shops = sorted({x["retailer"] for x in pi}, key=str.lower)
-        out = f"Prices shown were last checked on {_and(_poss(r) for r in shops)} own {_site(shops)} {_chk_range(pi)}."
+        out += f"Prices shown were last checked on {_and(_poss(r) for r in shops)} own {_site(shops)} {_chk_range(pi)}."
     if st:
         ss = sorted({x["retailer"] for x in st}, key=str.lower)
         out += (" " if out else "") + (f"{len(st)} {'gift' if len(st) == 1 else 'gifts'} from {_and(ss)} {'has' if len(st) == 1 else 'have'} no price shown because our last check is more than {STALE_DAYS} days old, so see today’s price at the shop.")
     return out
+def _feed_range(items):
+    ds = sorted({datetime.date.fromisoformat(x["feed_date"]) for x in items})
+    f = lambda d_: f"{d_.day} {d_.strftime('%b')}"
+    return f(ds[0]) if ds[0] == ds[-1] else (f"{ds[0].day}–{f(ds[-1])}" if ds[0].month == ds[-1].month else f"{f(ds[0])}–{f(ds[-1])}")
 def _short(t): return re.split(r",\s|\s\(", t)[0].strip()
 def answer_text(phrase, items, noun="gift ideas"):
     """35–45 word direct answer: what the picks are, and when prices were checked on the shops' own sites."""
@@ -332,7 +366,7 @@ def quick_picks(items, n=5):
     rows = []
     for x in items[:n]:
         link = aff(x)
-        gift = f'<a href="/{PAGES[x["id"]]}">{html.escape(x["title"])}</a>' if x.get("id") in PAGES else html.escape(x["title"])
+        gift = f'<a href="/{PAGES[x["id"]]}">{html.escape(x["title"])}</a>' if x.get("id") in PAGES else f'<span class="qn">{html.escape(x["title"])}</span>'
         price = (f'<strong>{money(x["price"])}</strong>' if priced(x) else "See today’s price") + f'<span class="ckl">{check_line(x)}</span>'
         rows.append(f'<tr><td class="qg">{gift}</td><td class="qf">{html.escape(best_for(x))}</td><td class="qpr">{price}</td>'
                     f'<td class="qc"><a class="qbtn" href="{html.escape(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer">{html.escape(cta_text(x, link))}</a></td></tr>')
@@ -543,7 +577,7 @@ table{font-variant-numeric:tabular-nums}th{font-weight:600}
 tr.best td{background:var(--accent-soft)}
 table.dates{border:1px solid var(--line);border-radius:12px;font-size:15px}table.dates th{background:var(--imgbg);color:var(--muted);font-size:13px}table.dates th,table.dates td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:middle}table.dates tr:last-child td{border-bottom:0}
 table.qp td:first-child a{color:var(--ink);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
-table.qp .qpr{white-space:nowrap}table.qp .qpr strong{font-size:16px}table.qp .qpr .ckl{display:block;white-space:normal;font-size:12px;margin:2px 0 0}
+table.qp .qn{font-weight:600}table.qp .qpr{white-space:nowrap}table.qp .qpr strong{font-size:16px}table.qp .qpr .ckl{display:block;white-space:normal;font-size:12px;margin:2px 0 0}
 table.qp a.qbtn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:14px;border-radius:8px;padding:9px 14px;text-decoration:none;white-space:nowrap}table.qp a.qbtn:hover{background:var(--accent-hover)}
 svg.hist{border-color:var(--line)!important;border-radius:12px}svg.hist path{stroke:var(--accent)}svg.hist circle{fill:var(--accent)}
 .pimg img{background:var(--imgbg)!important;padding:12px;border-radius:12px!important}
@@ -560,6 +594,7 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 vie
            + ACCENT.lstrip("#") + "%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 fill=%27%23FAF8F5%27%3EU%3C/text%3E%3C/svg%3E")
 FONT_LINK = '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">'
 
+FOOTER_GUIDES = []  # (path, label) of guides listed in every footer; filled once the guides' items are known
 def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, robots=""):
     """canonical: None = this page, False = no canonical tag, else a site path. robots: e.g. NOINDEX."""
     _tt = meta_title(tt or title); _d = meta_desc(desc)
@@ -589,7 +624,7 @@ def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, rob
 {body}
 </main>
 <footer class="wrap">
-<nav aria-label="Site information"><a href="/guides/">Gift guides</a><a href="/guides/january-sales-2027.html">January sales 2027</a><a href="/how-we-check.html">How we check</a><a href="/about.html">About</a><a href="/partners.html">For brands</a><a href="/contact.html">Contact</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy &amp; cookies</a><a href="/terms.html">Terms</a></nav>
+<nav aria-label="Site information"><a href="/guides/">Gift guides</a><a href="/guides/january-sales-2027.html">January sales 2027</a>{"".join(f'<a href="/{p_}">{html.escape(t_)}</a>' for p_, t_ in FOOTER_GUIDES)}<a href="/how-we-check.html">How we check</a><a href="/about.html">About</a><a href="/partners.html">For brands</a><a href="/contact.html">Contact</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy &amp; cookies</a><a href="/terms.html">Terms</a></nav>
 <p>© 2026 Under a Ton · underaton.co.uk · <a href="mailto:hello@underaton.co.uk">hello@underaton.co.uk</a></p>
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "db2f8f2a04c149f3b67841dc65327a5b"}}'></script><!-- End Cloudflare Web Analytics -->
@@ -631,7 +666,7 @@ for g in GUIDES:
 # guide tags: used to pick 3–5 related guides
 def _tags(slug):
     t = set()
-    for k, ws in (("her", ("-her", "jewellery", "beauty")), ("him", ("-him",)), ("kids", ("kids", "lego", "toys", "book")), ("christmas", ("christmas", "secret-santa")),
+    for k, ws in (("her", ("-her", "jewellery", "beauty")), ("him", ("-him",)), ("kids", ("kids", "lego", "toys", "book")), ("christmas", ("christmas", "secret-santa", "letterbox")), ("small", ("letterbox", "secret-santa", "under-20", "under-30")),
                   ("beauty", ("beauty",)), ("home", ("home",)), ("tech", ("tech", "video-game")), ("u20", ("under-20",)), ("u50", ("under-50",)), ("u100", ("under-100",)), ("sale", ("january",))):
         if any(w in slug for w in ws): t.add(k)
     return t
@@ -710,18 +745,32 @@ h1{{font:800 78px/1.02 B;letter-spacing:-3px;margin-top:70px;max-width:900px}}p{
 <body><div class="c"></div><div class="l"><i>£</i>Under a Ton</div><h1>{html.escape(title)}</h1><p>{html.escape(sub)}</p>
 <div class="t"><b style="background:#eef0ff">£20</b><b style="background:#fff1e6">£50</b><b style="background:#e8f7ef">£100</b></div></body></html>"""
 
+# ---- JSON-LD brand: only when the brand is certain (a known brand at the start of the product title) ----
+KNOWN_BRANDS = ["BOSS", "Swarovski", "Michael Kors", "Guess", "Tommy Hilfiger", "Emporio Armani", "Ted Baker", "Thomas Sabo", "Rotary", "Timex", "Casio",
+                "LEGO", "Lucy & Yak", "Sentier", "Olay", "Laneige", "Bobbi Brown", "Benefit", "Maria Nila", "Scottish Fine Soaps", "Tenth Muse",
+                "Bunches", "Social Stories Club", "Charlotte Tilbury", "Clinique", "Estée Lauder", "Dyson", "Ninja", "JBL", "Sony", "Apple", "Nintendo"]
+def brand_of(title):
+    t = (title or "").strip()
+    for b in sorted(KNOWN_BRANDS, key=len, reverse=True):
+        if t == b or t.startswith(b + " "): return b
+    return ""
+def ld_brand(x):
+    b = brand_of(x.get("title"))
+    return {"brand": {"@type": "Brand", "name": b}} if b else {}
+def ld_offer(x):
+    """Offer only for a shown price; InStock only where we know it (a deal checked on the shop's site; feed picks carry no stock check by us); no priceValidUntil."""
+    o = {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"]}
+    if x.get("src") != "feed": o["availability"] = "https://schema.org/InStock"
+    o["seller"] = {"@type": "Organization", "name": x["retailer"]}
+    return o
 def jsonld_for(g, items, url, faqs=(), mod=None):
-    def offer(x):
-        o = {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"], "availability": "https://schema.org/InStock",
-             "seller": {"@type": "Organization", "name": x["retailer"]}}
-        if x.get("ends"): o["priceValidUntil"] = x["ends"][:10]
-        return o
+    offer = ld_offer
     data = [{"@context": "https://schema.org", "@type": "WebPage", "name": g["title"], "url": url, "description": g["desc"], "inLanguage": "en-GB",
              "dateModified": (mod or BUILD_DATE).isoformat(), "isPartOf": {"@type": "WebSite", "name": "Under a Ton", "url": "https://underaton.co.uk/"},
              "publisher": {"@type": "Organization", "name": "Under a Ton", "url": "https://underaton.co.uk/", "logo": "https://underaton.co.uk/img/logo.png"}},
             {"@context": "https://schema.org", "@type": "ItemList", "name": g["title"], "url": url,
              "numberOfItems": len(items),
-             "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **({"offers": offer(x)} if priced(x) else {}), **({"image": feed_img(x)} if feed_img(x) else {})}} for i, x in enumerate(items)]},
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **ld_brand(x), **({"offers": offer(x)} if priced(x) else {}), **({"image": feed_img(x)} if feed_img(x) else {})}} for i, x in enumerate(items)]},
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Under a Ton", "item": "https://underaton.co.uk/"},
                 {"@type": "ListItem", "position": 2, "name": "Gift guides", "item": "https://underaton.co.uk/guides/"},
@@ -769,18 +818,41 @@ _lp = [x for x in _lego if priced(x)]; _lst = [x for x in _lego if not priced(x)
 _litems = sorted(_lp, key=curated_key) + _lst
 _beauty = [x for x in live_deals if x.get("category") == "beauty" and float(x.get("was") or 0) > float(x["price"])]
 _bitems_b = sorted([x for x in _beauty if priced(x)], key=curated_key) + [x for x in _beauty if not priced(x)]
+# letterbox and small gifts under £30 (feed picks) and beauty and fragrance gifts under £50 (checked beauty deals + feed picks)
+FEED_BRAND_ORDER = ["Scottish Fine Soaps", "Bunches", "Sentier Fragrance", "Tenth Muse", "Social Stories Club"]  # best-known first
+def _brand_mix(items):
+    """Brand-first order, one per shop in turn, so no shop dominates the top of the page."""
+    groups = {}
+    for x in sorted(items, key=lambda x: (float(x["price"]), x["title"])): groups.setdefault(x["retailer"], []).append(x)
+    order = sorted(groups, key=lambda r: FEED_BRAND_ORDER.index(r) if r in FEED_BRAND_ORDER else len(FEED_BRAND_ORDER))
+    out = []
+    while any(groups.values()):
+        for r in order:
+            if groups[r]: out.append(groups[r].pop(0))
+    return out
+_lb_all = [x for x in FEED_PICKS if x.get("guide") == "letterbox" and priced(x) and float(x["price"]) <= 30]
+_lb_items = _brand_mix(_lb_all)  # brands mixed; the page's sections split letterbox gifts from other small gifts
+_b50_deals = []  # beauty and fragrance under £50: added in the next commit
+_b50_feed = []
+import itertools
+_b50_items = [y for pair in itertools.zip_longest(_b50_deals, _brand_mix(_b50_feed)) for y in pair if y]  # best-known brands first, checked deals and feed picks in turn
+FOOTER_GUIDES += [(p_, t_) for p_, t_, its_ in (("guides/letterbox-gifts-under-30.html", "Letterbox gifts under £30", _lb_items),
+                                                ("guides/beauty-and-fragrance-gifts-under-50.html", "Beauty and fragrance under £50", _b50_items)) if its_]
 try: _nbooks = len(json.load(open(data_path("books.json"), encoding="utf-8")).get("books", []))
 except Exception: _nbooks = 0
 
 # ---- one page per topic: a guide or shop page is indexable only with 8+ gifts that are really in its band/category,
 # and only if under 70% of its gifts are already on a stronger page; otherwise noindex + canonical to that page ----
 MIN_ITEMS, MAX_OVERLAP = 8, 0.7
-_PRIO = {"guides/jewellery-gifts-for-her.html": 0, "guides/lego-deals.html": 1, "guides/beauty-gift-sets.html": 2, "guides/book-gifts-under-20.html": 3,
+_PRIO = {"guides/jewellery-gifts-for-her.html": 0, "guides/lego-deals.html": 1, "guides/beauty-and-fragrance-gifts-under-50.html": 2, "guides/beauty-gift-sets.html": 2.5,
+         "guides/letterbox-gifts-under-30.html": 2.6, "guides/book-gifts-under-20.html": 3,
          "guides/gifts-for-her-under-100.html": 4, "guides/gifts-for-him-under-100.html": 5, "guides/gifts-for-kids-under-100.html": 6, "guides/secret-santa-gifts-under-20.html": 7}
 CANDS = [{"path": g["path"], "ids": {x.get("id") for x in g["items"]}, "n": len(g["items"]), "prio": _PRIO.get(g["path"], {"guide": 10, "budget": 20, "retailer": 30}[g["group"]])} for g in GUIDES]
 CANDS += [{"path": "guides/jewellery-gifts-for-her.html", "ids": {x["id"] for x in _jitems}, "n": len(_jitems), "prio": 0},
           {"path": "guides/lego-deals.html", "ids": {x["id"] for x in _litems}, "n": len(_litems), "prio": 1},
-          {"path": "guides/beauty-gift-sets.html", "ids": {x["id"] for x in _bitems_b}, "n": len(_bitems_b), "prio": 2},
+          {"path": "guides/beauty-gift-sets.html", "ids": {x["id"] for x in _bitems_b}, "n": len(_bitems_b), "prio": 2.5},
+          {"path": "guides/beauty-and-fragrance-gifts-under-50.html", "ids": {x["id"] for x in _b50_items}, "n": len(_b50_items), "prio": 2},
+          {"path": "guides/letterbox-gifts-under-30.html", "ids": {x["id"] for x in _lb_items}, "n": len(_lb_items), "prio": 2.6},
           {"path": "guides/book-gifts-under-20.html", "ids": {f"book{i}" for i in range(_nbooks)}, "n": _nbooks, "prio": 3}]
 INDEXABLE, CANON = set(), {}
 for c in sorted(CANDS, key=lambda c: (c["prio"], -c["n"], c["path"])):
@@ -790,7 +862,7 @@ for c in sorted(CANDS, key=lambda c: (c["prio"], -c["n"], c["path"])):
     else: INDEXABLE.add(c["path"])
 for c in CANDS:
     if c["path"] in INDEXABLE or c["path"] in CANON or not c["n"]: continue
-    best = max((a for a in CANDS if a["path"] in INDEXABLE), key=lambda a: len(c["ids"] & a["ids"]), default=None)
+    best = max((a for a in CANDS if a["path"] in INDEXABLE), key=lambda a: (len(c["ids"] & a["ids"]), -a["prio"]), default=None)
     if best and len(c["ids"] & best["ids"]) >= MAX_OVERLAP * c["n"]: CANON[c["path"]] = best["path"]
 # date-led editorial pages (their value is the dates and advice, not the product list) are always indexable
 INDEXABLE |= {"guides/christmas-last-order-dates-2026.html", "guides/january-sales-2027.html"}
@@ -798,9 +870,11 @@ def is_indexable(path): return path in INDEXABLE
 TITLE_OF = {g["path"]: (g.get("h1") or g["title"]) for g in GUIDES}
 TITLE_OF.update({"guides/jewellery-gifts-for-her.html": "Jewellery and watch gifts (UK)", "guides/lego-deals.html": "LEGO sets on sale (UK)",
                  "guides/beauty-gift-sets.html": "Beauty gift sets on sale (UK)", "guides/book-gifts-under-20.html": "Book gifts under £20 (UK)",
+                 "guides/beauty-and-fragrance-gifts-under-50.html": "Beauty and fragrance gifts under £50 (UK)", "guides/letterbox-gifts-under-30.html": "Letterbox and small gifts under £30 (UK)",
                  "guides/january-sales-2027.html": "January sales 2027 (UK)", "guides/christmas-last-order-dates-2026.html": "Christmas last order dates 2026 (UK)"})
 COUNT_OF = {c["path"]: c["n"] for c in CANDS}
-EDITORIAL_LINKS = {"jewellery-gifts-for-her": "Jewellery and watch gifts", "beauty-gift-sets": "Beauty gift sets",
+EDITORIAL_LINKS = {"jewellery-gifts-for-her": "Jewellery and watch gifts", "beauty-and-fragrance-gifts-under-50": "Beauty and fragrance gifts under £50",
+                   "letterbox-gifts-under-30": "Letterbox and small gifts under £30", "beauty-gift-sets": "Beauty gift sets",
                    "lego-deals": "LEGO sets on sale", "book-gifts-under-20": "Book gifts under £20", "january-sales-2027": "January sales 2027 (UK)"}
 if today_d <= datetime.date(2026, 12, 24): EDITORIAL_LINKS["christmas-last-order-dates-2026"] = "Christmas last order dates 2026"
 def related_guides(slug, own_items=(), n=5):
@@ -849,7 +923,8 @@ def intro_trim(t):
 def page_head(h1, items, mod):
     return (f'<h1>{html.escape(h1)}</h1>' + f'<p class="answer">{html.escape(answer_text(h1.replace(" (UK)", ""), items))}</p>'
             + f'<p class="meta">{html.escape(checked_line(items))} Page updated <time datetime="{mod.isoformat()}">{dlong(mod)}</time>.</p>')
-FAQ_SCHEMA_PAGES = {"guides/christmas-last-order-dates-2026.html", "guides/january-sales-2027.html", "guides/jewellery-gifts-for-her.html"}  # + homepage
+FAQ_SCHEMA_PAGES = {"guides/christmas-last-order-dates-2026.html", "guides/january-sales-2027.html", "guides/jewellery-gifts-for-her.html",
+                    "guides/letterbox-gifts-under-30.html", "guides/beauty-and-fragrance-gifts-under-50.html"}  # + homepage
 for g in GUIDES:
     path = g["path"]; url = "https://underaton.co.uk/" + path; items = g["items"]
     h1 = g.get("h1") or g["title"]
@@ -904,10 +979,9 @@ def editorial(slug, title, desc, body_html, faqs, sub, banner_slug=None, cards_h
     if faqs and path in FAQ_SCHEMA_PAGES:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
     if items:
-        def _offer(x):
-            return {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"], "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": x["retailer"]}}
+        _offer = ld_offer
         ld.insert(1, {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": url, "numberOfItems": len(items),
-                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **({"offers": _offer(x)} if priced(x) and x.get("url") else {}),
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **ld_brand(x), **({"offers": _offer(x)} if priced(x) and x.get("url") else {}),
                                                                                          **({"image": feed_img(x)} if feed_img(x) else {})}} for i, x in enumerate(items)]})
     jl = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     if items:
@@ -1058,6 +1132,78 @@ if len(_jitems) >= 6:
               _jb, _jfaq, "BOSS, Michael Kors, Swarovski and more", items=_jitems, h1="Jewellery and watch gifts (UK): BOSS, Michael Kors, Swarovski and more", tt="Jewellery and watch gifts (UK)", phrase="Jewellery and watch gifts", noun="gift ideas")
     os.makedirs(os.path.join(ROOT, "jewellery"), exist_ok=True)
     open(os.path.join(ROOT, "jewellery", "index.html"), "w").write('<!doctype html><meta charset="utf-8"><title>Jewellery and watch gifts – Under a Ton</title><link rel="canonical" href="https://underaton.co.uk/guides/jewellery-gifts-for-her.html"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=/guides/jewellery-gifts-for-her.html?utm_source=tiktok&amp;utm_medium=organic&amp;utm_campaign=jewellery"><a href="/guides/jewellery-gifts-for-her.html">Jewellery and watch gifts</a>')
+
+# ---- Letterbox and small gifts under £30: feed picks from our normal-price partners. "Letterbox" only where the shop's own name or
+# description says letterbox; delivery only where the feed gives it; noindex automatically below 8 gifts ----
+def _nm_price(x):
+    """Name (price at shop); the shop is left out when the product name already starts with the shop's brand."""
+    shop = not x["title"].lower().startswith(x["retailer"].split()[0].lower())
+    return _short(x["title"]) + (f' ({money(x["price"])}' + (f' at {x["retailer"]}' if shop else "") + ')' if priced(x) else (f' at {x["retailer"]}' if shop else ""))
+_LB_PATH = "guides/letterbox-gifts-under-30.html"
+if _lb_items:
+    _lbl = [x for x in _lb_items if x.get("letterbox")]; _lbs = [x for x in _lb_items if not x.get("letterbox")]
+    _lshops = [r for r in FEED_BRAND_ORDER if any(x["retailer"] == r for x in _lb_items)]
+    _lanswer = (f"Our top letterbox and small gifts under £30 are {_and(_nm_price(x) for x in _lb_items[:3])}. "
+                f"We list {_ideas(len(_lb_items))} from {len(_lshops)} UK shops at their normal prices"
+                + (f"; {len(_lbl)} are sold by the shop as letterbox gifts." if _lbl else "."))
+    _lbb = (GRID_CSS
+            + '<p>Flowers, sweets, afternoon tea, solid perfume and pampering sets for £30 or less, from UK shops we work with. '
+              'We call a gift a letterbox gift only when the shop itself describes it that way; the others are simply small gifts.</p>'
+            + (f'<h2 id="letterbox">Letterbox gifts</h2><p>The shop describes each of these as a letterbox gift, letterbox-friendly, or designed to fit through the letterbox.</p><ul class="bkl">{"".join(grid_li(x) for x in _lbl)}</ul>' if _lbl else "")
+            + (f'<h2 id="small">{"More small gifts" if _lbl else "Small gifts"} under £30</h2><p>Small gifts that the shop doesn\'t sell as letterbox gifts.</p><ul class="bkl">{"".join(grid_li(x) for x in _lbs)}</ul>' if _lbs else "")
+            + '<h2>Buying tips</h2><ul class="tips">'
+              '<li>Check the delivery cost and dates on the shop\'s own website before you order: we show delivery only where the shop\'s product feed gives it.</li>'
+              '<li>These are normal prices, not sale prices, so there is no saving to compare.</li>'
+              + ('<li>Ordering for Christmas? See our <a href="/guides/christmas-last-order-dates-2026.html">Christmas last order dates</a>.</li>' if BUILD_DATE <= datetime.date(2026, 12, 24) else "")
+            + '</ul>')
+    _dl = {}
+    for x in _lb_items:
+        if x.get("delivery"): _dl.setdefault(x["retailer"], set()).add(x["delivery"].split(",")[0].replace("Delivery ", "").replace("Free delivery", "free"))
+    _lfaq = []
+    if _lbl:
+        _lfaq.append(("What are the best letterbox gifts under £30 in the UK?",
+                      f"Our top letterbox picks are {_and(_nm_price(x) for x in _lbl[:3])}. Each is described by the shop as a letterbox gift or letterbox-friendly. "
+                      f"We list {_ideas(len(_lb_items))} under £30 on this page."))
+    _lfaq.append(("Do all of these gifts fit through a letterbox?",
+                  "No. Only the gifts in our Letterbox gifts section are sold by the shop as letterbox gifts. We haven't measured them ourselves, and the other gifts are small gifts that aren't sold as letterbox gifts."))
+    _lfaq.append(("Are these sale prices?",
+                  "No. Each price is the shop's own listed price from its product feed, and each gift shows the feed date. We haven't re-checked them on the shops' websites, so see the current price at the shop."))
+    _lfaq.append(("How much is delivery?",
+                  ("Where the shop's feed gives a delivery cost we show it on the gift: " + "; ".join(f"{r} {_and(sorted(v))}" for r, v in sorted(_dl.items())) + ". "
+                   if _dl else "") + "For the other shops, see the delivery cost at checkout on the shop's own website."))
+    editorial("letterbox-gifts-under-30", "Letterbox and small gifts under £30 (UK)",
+              "Letterbox and small gifts under £30 from Bunches, Scottish Fine Soaps, Social Stories Club, Tenth Muse and Sentier, at the shops' normal prices.",
+              _lbb, _lfaq, "Flowers, treats and pampering by post", items=_lb_items, h1="Letterbox and small gifts under £30 (UK)",
+              tt="Letterbox and small gifts under £30 (UK)", phrase="Letterbox and small gifts under £30", noun="gifts", answer=_lanswer)
+elif os.path.exists(os.path.join(ROOT, _LB_PATH)): redirect_stub(_LB_PATH)
+
+# ---- Beauty and fragrance gifts under £50: beauty deals checked on the shop's own website + Sentier and Tenth Muse feed picks ----
+_B50_PATH = "guides/beauty-and-fragrance-gifts-under-50.html"
+if _b50_items:
+    _bshops_d = sorted({x["retailer"] for x in _b50_deals}, key=str.lower); _bshops_f = [r for r in FEED_BRAND_ORDER if any(x["retailer"] == r for x in _b50_feed)]
+    _banswer = (f"Our top beauty and fragrance gifts under £50 are {_and(_nm_price(x) for x in _b50_items[:3])}. "
+                + (f"We list {len(_b50_deals)} reduced gift sets checked on {_and(_poss(r) for r in _bshops_d)} own {_site(_bshops_d)}" if _b50_deals else "")
+                + (f"{', plus ' if _b50_deals else 'We list '}{len(_b50_feed)} fragrance gifts from {_and(_bshops_f)} at their normal prices." if _b50_feed else "."))
+    _b50b = (GRID_CSS
+             + (f'<h2 id="sets">Beauty gift sets reduced now</h2><p>Each was-price is the one the shop shows on its own website for that exact set.</p><ul class="bkl">{"".join(grid_li(x) for x in _b50_deals)}</ul>' if _b50_deals else "")
+             + (f'<h2 id="fragrance">Fragrance gifts at normal prices</h2><p>Discovery sets, small bottles and solid perfumes from {_and(_bshops_f)}. These are full-price picks, so no saving is shown.</p><ul class="bkl">{"".join(grid_li(x) for x in _brand_mix(_b50_feed))}</ul>' if _b50_feed else "")
+             + '<h2>Buying tips</h2><ul class="tips">'
+               '<li>Eau de parfum (EDP) usually lasts longer than eau de toilette (EDT), which is why it costs more.</li>'
+               '<li>Not sure of their taste? A discovery set or a small bottle is an easier way to give fragrance.</li>'
+               '<li>Buy beauty from the shop directly, so you know where it came from.</li></ul>')
+    _bstd = std_faqs("Beauty and fragrance gifts under £50", _b50_items)
+    _bfaq50 = [(_bstd[0][0], _bstd[0][1].replace(CHECK_CLAIM, "Each reduced set shows the date we last checked it on the shop's own website, and each fragrance gift shows the date of the shop's product feed." if _b50_feed else CHECK_CLAIM)), _bstd[1]]
+    if _b50_feed:
+        _bfaq50.append(("Why do some gifts have no saving shown?",
+                        f"{_and(_bshops_f)} gifts are shown at the shop's normal price from its product feed, with the feed date on each gift. They aren't reduced, so there is no saving to show."))
+    _bfaq50.append(_bstd[2])
+    editorial("beauty-and-fragrance-gifts-under-50", "Beauty and fragrance gifts under £50 (UK)",
+              meta_desc(f"Beauty and fragrance gifts under £50"
+                        + (f": {_and(list(dict.fromkeys(b_ for b_ in (brand_of(x['title']) for x in _b50_deals) if b_))[:3])} sets checked on the shop's site" if _b50_deals else "")
+                        + (f"{', plus' if _b50_deals else ':'} {_and(r.replace(' Fragrance', '') for r in _bshops_f)} fragrance." if _b50_feed else ".")),
+              _b50b, _bfaq50, "Gift sets and fragrance", items=_b50_items, h1="Beauty and fragrance gifts under £50 (UK)",
+              tt="Beauty and fragrance gifts under £50 (UK)", phrase="Beauty and fragrance gifts under £50", noun="gifts", answer=_banswer)
+elif os.path.exists(os.path.join(ROOT, _B50_PATH)): redirect_stub(_B50_PATH)
 
 # ---- January sales 2027 guide. Before Boxing Day: a short "what to expect and when" page, with any list clearly labelled
 # "Reduced now, before the sales". From Boxing Day: picks by recipient (date-based, from the build date) ----
@@ -1256,7 +1402,7 @@ for x in live_deals:
             + '<h2>Questions</h2><div class="faq">' + "".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faqs) + '</div>')
     offers_ld = ([] if xst else [{"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"], "seller": {"@type": "Organization", "name": x["retailer"]}, "availability": "https://schema.org/InStock"}]) \
         + [{"@type": "Offer", "price": "%.2f" % o["price"], "priceCurrency": "GBP", "url": o["url"], "seller": {"@type": "Organization", "name": o["retailer"]}} for o in others]
-    ld = [{"@context": "https://schema.org", "@type": "Product", "name": x["title"], "url": url, **({"image": im} if im else {}),
+    ld = [{"@context": "https://schema.org", "@type": "Product", "name": x["title"], "url": url, **ld_brand(x), **({"image": im} if im else {}),
            **({"offers": offers_ld[0] if len(offers_ld) == 1 else {"@type": "AggregateOffer", "priceCurrency": "GBP", "lowPrice": "%.2f" % min(float(o["price"]) for o in offers_ld),
                                                                    "highPrice": "%.2f" % max(float(o["price"]) for o in offers_ld), "offerCount": len(offers_ld), "offers": offers_ld}} if offers_ld else {})},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -1423,9 +1569,9 @@ _SRC_JS = ('<script>(function(){var v="direct",ss=null;try{ss=window.sessionStor
            'if(/tiktok|musical_ly|bytedance|trill/i.test(navigator.userAgent||"")&&(v=="direct"||/^ref-/.test(v)))v="tiktok-app";'
            'var c=/tiktok|^tt/.test(v)?"tt":/google/.test(v)?"go":/bing/.test(v)?"bi":/chatgpt|openai|perplexity|claude/.test(v)?"ai":/instagram|facebook/.test(v)?"ig":v=="direct"?"dr":/^ref-/.test(v)?"rf":"ut";'
            'function fix(a){try{var u=a.getAttribute("data-aw")||a.href;if(u.indexOf("clickref3=")>-1){a.href=u;return}a.href=u.replace(/([?&]clickref=)([^&]*)/,function(m,k,r){return k+(c+"."+decodeURIComponent(r).replace(/^nj\\./,"")).slice(0,40)})+"&clickref3="+encodeURIComponent(v)}catch(x){}}'
-           'function all(){var l=document.querySelectorAll("a[data-aw],a[href*=\'awin1.com/cread.php\']");for(var i=0;i<l.length;i++)fix(l[i])}'
+           'function all(){var l=document.querySelectorAll("a[data-aw],a[href*=\'awin1.com/cread.php\'],a[href*=\'awin1.com/pclick.php\']");for(var i=0;i<l.length;i++)fix(l[i])}'
            'all();document.addEventListener("DOMContentLoaded",all);'
-           'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-aw],a[href*=\'awin1.com/cread.php\']");if(a)fix(a)},true)})();</script>')
+           'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-aw],a[href*=\'awin1.com/cread.php\'],a[href*=\'awin1.com/pclick.php\']");if(a)fix(a)},true)})();</script>')
 # Awin merchant id -> shop, for the no-JavaScript fallback page /go/out/<shop>/
 MID2SHOP = {}
 for _r in settings.get("retailers", []):
@@ -1437,11 +1583,12 @@ def _track(fp, ref):
     parts = re.split(r'(<script type="application/ld\+json">.*?</script>)', h, flags=re.S)  # JSON-LD is left alone (raw URLs, no HTML escaping)
     for i in range(0, len(parts), 2):
         t = parts[i]
-        t = re.sub(r'(https://www\.awin1\.com/cread\.php\?[^"\']*?)(?=["\'])', lambda m: m.group(1) if "clickref=" in m.group(1) else m.group(1) + "&amp;clickref=nj." + ref, t)
+        # cread.php (shop deep links) and pclick.php (product links from Awin feeds) both take clickref
+        t = re.sub(r'(https://www\.awin1\.com/(?:cread|pclick)\.php\?[^"\']*?)(?=["\'])', lambda m: m.group(1) if "clickref=" in m.group(1) else m.group(1) + "&amp;clickref=nj." + ref, t)
         def _href(m):
-            mid = re.search(r"awinmid=(\d+)", m.group(1)); shop = MID2SHOP.get(mid.group(1)) if mid else None
+            mid = re.search(r"(?:awinmid|[?&;]m)=(\d+)", m.group(1)); shop = MID2SHOP.get(mid.group(1)) if mid else None
             return f'href="/go/out/{_rslug(shop)}/" data-aw="{m.group(1)}"' if shop else f'href="/go/out/" data-aw="{m.group(1)}"'
-        t = re.sub(r'href="(https://www\.awin1\.com/cread\.php\?[^"]*)"', _href, t)
+        t = re.sub(r'href="(https://www\.awin1\.com/(?:cread|pclick)\.php\?[^"]*)"', _href, t)
         parts[i] = t
     h2 = "".join(parts)
     h2 = re.sub(r"<script>\(function\(\)\{.*?uat_src.*?</script>", "", h2, flags=re.S)
@@ -1462,7 +1609,7 @@ from urllib.parse import urlparse as _up
 def _home_of(name):
     r = next((r for r in settings.get("retailers", []) if r.get("name") == name), {}) or {}
     if (r.get("home") or "").startswith("https://"): return r["home"]
-    for x in deals:
+    for x in deals + FEED_PICKS:
         if x["retailer"] == name:
             try: return f"https://{_up(x['url']).hostname}/"
             except Exception: pass

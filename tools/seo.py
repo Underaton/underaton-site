@@ -336,6 +336,13 @@ faq_html = ('<section class="block wrap faqsec" id="faq"><div class="sechead"><h
             + "".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faqs)
             + '<p class="small">More: <a href="/guides/january-sales-2027.html">January sales 2027</a> · <a href="/guides/christmas-last-order-dates-2026.html">Christmas last order dates 2026</a> · <a href="/guides/">All gift guides</a></p></section>')
 
+KNOWN_BRANDS = ["BOSS", "Swarovski", "Michael Kors", "Guess", "Tommy Hilfiger", "Emporio Armani", "Ted Baker", "Thomas Sabo", "Rotary", "Timex", "Casio",
+                "LEGO", "Lucy & Yak", "Sentier", "Olay", "Laneige", "Bobbi Brown", "Benefit", "Maria Nila", "Scottish Fine Soaps", "Tenth Muse",
+                "Bunches", "Social Stories Club", "Charlotte Tilbury", "Clinique", "Estée Lauder", "Dyson", "Ninja", "JBL", "Sony", "Apple", "Nintendo"]  # same list as guides.py
+def _brand(x):
+    t = (x.get("title") or "").strip()
+    b = next((b for b in sorted(KNOWN_BRANDS, key=len, reverse=True) if t == b or t.startswith(b + " ")), "")
+    return {"brand": {"@type": "Brand", "name": b}} if b else {}
 def _offer(x):
     return {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"], "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": x["retailer"]}}
 ld = {"@context": "https://schema.org", "@graph": [
@@ -346,7 +353,7 @@ ld = {"@context": "https://schema.org", "@graph": [
      "description": "Beautiful gifts from the UK's best shops, made simple.", "publisher": {"@id": "https://underaton.co.uk/#org"}},
     {"@type": "WebPage", "name": "Under a Ton – Beautiful gifts, made simple", "url": "https://underaton.co.uk/", "dateModified": HOME_DATE.isoformat(), "isPartOf": {"@id": "https://underaton.co.uk/#site"}},
     {"@type": "ItemList", "name": "Gift ideas under £100", "numberOfItems": len(deals), "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **({} if stale(x) else {"offers": _offer(x)}),
+        {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **_brand(x), **({} if stale(x) else {"offers": _offer(x)}),
                                                           **({"image": x["image"]} if (x.get("image") or "").startswith("https://") else {})}} for i, x in enumerate(deals)]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]}
 STALE_IDS = {x.get("id") for x in d.get("deals", []) if stale(x)}
