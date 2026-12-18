@@ -6,10 +6,10 @@
 <title>How we check prices – Under a Ton</title>
 <meta name="description" content="How Under a Ton checks every price on the shop's own website, when we show an earlier price, and what we do when we can't re-check one.">
 <link rel="canonical" href="https://underaton.co.uk/how-we-check.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%2716%27 fill=%27%232346f5%27/%3E%3Ctext x=%2716%27 y=%2724%27 font-size=%2722%27 text-anchor=%27middle%27 font-family=%27Arial Black,Arial%27 fill=%27%23ffffff%27%3E%C2%A3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 fill=%27%23FAF8F5%27%3EU%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root { --ink:#161a33; --paper:#fff; --card:#fff; --muted:#5b6078; --line:#e4e6f0; --tag:#ff8a3d; --brand:#2346f5; --tint:#eef0ff; }
 * { box-sizing:border-box; } html,body { margin:0; }
@@ -32,6 +32,35 @@ footer nav { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px; }
 .lw { display:inline-flex; flex-direction:column; line-height:1.05; font-weight:800; } .tagl { font:600 12px "Rethink Sans",system-ui,sans-serif; color:var(--muted); margin-top:3px; }
 .navl a { color:var(--muted); font-weight:600; font-size:15px; text-decoration:none; margin-left:14px; }
 .whostrip { display:flex; gap:8px; overflow-x:auto; padding-top:4px; padding-bottom:12px; scrollbar-width:none; } .whostrip a { flex:0 0 auto; border:1.5px solid #e6e8f2; border-radius:999px; padding:6px 13px; font-weight:600; font-size:14px; color:var(--ink); text-decoration:none; background:#fff; }
+/* Restyle Dec 2026, option A (founder-approved 18 Dec). One accent: change --accent only. */
+:root { --accent:#1B4332; --accent-hover:color-mix(in srgb,var(--accent) 82%,#000); --ink:#1C1B19; --ink-2:#3A3733; --muted:#655F56; --paper:#FAF8F5; --card:#fff; --line:#E8E3DC; --rule:#E5DFD5; --imgbg:#F4F1EC; --brand:var(--accent); --tag:var(--accent); --tint:var(--imgbg); --serif:"Fraunces",Georgia,"Times New Roman",serif; }
+body { background:var(--paper); color:var(--ink); }
+a { text-underline-offset:2px; } a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+main a, .card a { color:var(--accent); }
+.top { background:var(--paper); border-bottom:1px solid var(--rule); }
+.nav { padding-top:20px; padding-bottom:16px; }
+.logo { font:600 28px/1 var(--serif); letter-spacing:-.02em; }
+.logo > span:first-child { display:none; }
+.logo span.lw { display:inline-flex; flex-direction:column; line-height:1.05; background:none; color:inherit; width:auto; height:auto; border-radius:0; font-size:inherit; }
+.tagl { font:italic 400 14px/1.2 var(--serif); color:var(--muted); margin-top:5px; }
+.back { color:var(--ink-2); font-weight:500; }
+.back:hover { color:var(--accent); text-decoration:underline; }
+h1 { font:500 clamp(36px,6vw,56px)/1.05 var(--serif); letter-spacing:-.025em; margin:56px 0 12px; }
+h2 { font:500 clamp(24px,3.2vw,30px)/1.2 var(--serif); letter-spacing:-.015em; margin:56px 0 12px; padding-top:22px; border-top:1px solid var(--rule); }
+.meta { color:var(--muted); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px 26px; }
+.mail { background:var(--accent); color:#fff !important; border-radius:8px; font-weight:600; padding:12px 20px; }
+.mail:hover { background:var(--accent-hover); }
+footer { border-top:1px solid var(--rule); margin-top:80px; padding-top:28px; }
+footer a { color:var(--ink); }
+@media (max-width:560px) { .logo { font-size:25px; } h1 { margin-top:36px; } }
+.lw { font-weight:600; } .navl a { color:var(--ink-2); font-weight:500; } .navl a:hover { color:var(--accent); text-decoration:underline; }
+.whostrip { padding-bottom:16px; } .whostrip a { border:1px solid var(--line); background:var(--card); font-weight:500; } .whostrip a:hover { border-color:var(--accent); color:var(--accent); }
+.whostrip a, .navl a, footer a { color:var(--ink); }
+main p, main li { color:var(--ink); } strong { font-weight:600; }
+table { border-collapse:collapse; width:100%; background:var(--card); border:1px solid var(--line); font-variant-numeric:tabular-nums; } th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); } th { background:var(--imgbg); font-weight:600; }
+@media (max-width:560px) { .tagl { font-size:13px; } }
+
 </style>
 </head>
 <body>

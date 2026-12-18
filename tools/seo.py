@@ -272,8 +272,9 @@ def price_html(x):
 def card_html(x, ref="home"):
     link = aff(x); star = "*" if "awin1.com" in link else ""; st = stale(x)
     img = x.get("image") or ""
-    art = (f'<div class="art photo"><img src="{html.escape(img)}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>' if img.startswith("https://") else "")
-    return (f'<article class="deal ssr{"" if art else " noimg"}">{art}<div class="dbody"><h3>{html.escape(x["title"])}</h3>{why_html(x)}'
+    art = (f'<div class="art photo"><img src="{html.escape(img)}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>' if img.startswith("https://")
+           else f'<div class="art ph" aria-hidden="true"><span>{html.escape(x["retailer"])}</span></div>')  # no feed photo: same tinted square, shop name only
+    return (f'<article class="deal ssr">{art}<div class="dbody"><h3>{html.escape(x["title"])}</h3>{why_html(x)}'
             + price_html(x) + f'<p class="ckl">{check_line(x)}</p>'
             + f'<div><a class="cta" {cta_attrs(link, ref, x["retailer"])} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{star}</a>'
             + (f'<a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
@@ -300,7 +301,15 @@ if _sp:
 # ---- static gift grid (JS replaces it on load); the standout gift is shown on its own, not twice ----
 _spot_id = (_sp[0].get("id") if _sp else None)
 top = [x for x in deals if not (_spot_id and x.get("id") == _spot_id)][:24]
-grid = "".join(card_html(x) for x in top)
+# Story band (founder favourite, restored in compact form with the Dec 2026 restyle): pre-rendered after the first two gifts,
+# spans the whole grid row; the page JS keeps it in the same place when it re-draws the grid.
+STORY_HTML = ('<aside class="story" id="story" aria-labelledby="story-h"><div class="storyin"><h2 id="story-h">Beautiful things, perfectly timed</h2>'
+              '<p class="lead">The watch she’s had her eye on. The perfume you’ve been meaning to try. We bring the brands you love together at their most tempting moment.</p>'
+              '<ul class="three"><li><b>The best UK shops</b><span>BOSS, Swarovski, Lucy &amp; Yak and more, in one place.</span></li>'
+              '<li><b>Checked on the shop’s own site</b><span>Real prices, never an inflated RRP.</span></li>'
+              '<li><b>Found in seconds</b><span>For her, him, kids, the home or you.</span></li></ul></div></aside>')
+_cards = [card_html(x) for x in top]
+grid = "".join(_cards[:2]) + (STORY_HTML if _cards else "") + "".join(_cards[2:])
 gridhead = (f'<div class="sechead"><h2>Gift ideas</h2><p>{_ideas(len(deals))} under £100. Each one shows the date we last checked its price.</p></div>' if top else "")
 
 _soc = social_links()

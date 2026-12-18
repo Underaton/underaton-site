@@ -333,9 +333,9 @@ def quick_picks(items, n=5):
     for x in items[:n]:
         link = aff(x)
         gift = f'<a href="/{PAGES[x["id"]]}">{html.escape(x["title"])}</a>' if x.get("id") in PAGES else html.escape(x["title"])
-        price = (f'<strong>{money(x["price"])}</strong>' + (f' <span class="qw">was {money(x["was"])}</span>' if pct(x) else "")) if priced(x) else "See today’s price"
-        rows.append(f'<tr><td data-l="Gift">{gift}</td><td data-l="Best for">{html.escape(best_for(x))}</td><td data-l="Price">{price}</td>'
-                    f'<td data-l=""><a href="{html.escape(link)}" target="_blank" rel="sponsored noopener noreferrer">{html.escape(cta_text(x, link))}</a></td></tr>')
+        price = (f'<strong>{money(x["price"])}</strong>' if priced(x) else "See today’s price") + f'<span class="ckl">{check_line(x)}</span>'
+        rows.append(f'<tr><td class="qg">{gift}</td><td class="qf">{html.escape(best_for(x))}</td><td class="qpr">{price}</td>'
+                    f'<td class="qc"><a class="qbtn" href="{html.escape(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer">{html.escape(cta_text(x, link))}</a></td></tr>')
     if not rows: return ""
     return ('<h2>Quick picks</h2>' + AD_LINE + '<div class="tw"><table class="dates qp"><thead><tr><th>Gift</th><th>Best for</th><th>Price</th><th>Shop</th></tr></thead><tbody>'
             + "".join(rows) + '</tbody></table></div>')
@@ -505,6 +505,61 @@ table.qp tr{background:#fff;border:1.5px solid var(--line);border-radius:16px;pa
 table.qp td[data-l]:not([data-l=""])::before{content:attr(data-l) ": ";color:#5b6078;font-size:13px}table.qp td:first-child{font-weight:700}table.qp td:first-child::before{display:none}
 table.qp th:nth-child(2),table.qp td:nth-child(2){display:block}.tw{overflow:visible}}"""
 
+# Restyle Dec 2026, option A (founder-approved 18 Dec): modern British lifestyle magazine. The ONE accent colour lives here.
+ACCENT = "#1B4332"
+RESTYLE = """
+:root{--accent:%%ACCENT%%;--accent-hover:color-mix(in srgb,var(--accent) 82%,#000);--accent-soft:color-mix(in srgb,var(--accent) 8%,#fff);--ink:#1C1B19;--ink-2:#3A3733;--muted:#655F56;--paper:#FAF8F5;--card:#fff;--line:#E8E3DC;--rule:#E5DFD5;--imgbg:#F4F1EC;--brand:var(--accent);--hot:var(--ink-2);--tag:var(--accent);--tint:var(--imgbg);--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Rethink Sans","Segoe UI",system-ui,sans-serif}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans)}
+a{text-underline-offset:2px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.top{background:var(--paper);border-bottom:1px solid var(--rule)}.nav{padding-top:20px;padding-bottom:14px}
+.logo{font:600 28px/1 var(--serif);letter-spacing:-.02em}.logo>span{display:none}.lw{font-weight:600}
+.tagl{font:italic 400 14px/1.2 var(--serif);color:var(--muted);margin-top:5px;letter-spacing:0}
+.navl a{color:var(--ink-2);font-weight:500}.navl a:hover{color:var(--accent);text-decoration:underline}
+.whostrip{padding-bottom:16px}.whostrip a{border:1px solid var(--line);background:var(--card);font-weight:500}.whostrip a:hover{border-color:var(--accent);color:var(--accent)}
+h1{font:500 clamp(34px,6vw,56px)/1.06 var(--serif);letter-spacing:-.025em;margin:48px 0 16px}
+h2{font:500 clamp(25px,3.4vw,32px)/1.15 var(--serif);letter-spacing:-.015em;margin:56px 0 16px;padding-top:24px;border-top:1px solid var(--rule)}
+h3{font-family:var(--sans)}
+.meta{color:var(--muted);font-size:14px}
+.adline{background:transparent;border-left:2px solid var(--accent);border-radius:0;padding:2px 0 2px 14px;margin:8px 0 20px;color:var(--ink-2);font-size:14px}.adline a{color:var(--accent);font-weight:600}
+.answer{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:none;padding:22px 26px;margin:24px 0}.answer strong{color:var(--accent);font-family:var(--sans);font-weight:600}
+p.answer{font:400 20px/1.5 var(--serif);letter-spacing:-.005em}
+ol.deals{gap:16px}
+ol.deals li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;gap:8px 20px}
+ol.deals .th{width:88px;height:88px;border-radius:10px;background:var(--imgbg);padding:8px}ol.deals .th img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;mix-blend-mode:multiply}
+.t{font-weight:600}.r{color:var(--muted)}
+.now{font:700 24px var(--sans);letter-spacing:-.01em;font-variant-numeric:tabular-nums}.p{font-variant-numeric:tabular-nums}
+.off{color:var(--ink-2);font-weight:600}
+.pill{color:var(--ink-2);background:var(--imgbg);font-weight:600;font-variant-numeric:tabular-nums}
+.ckl,.qw{color:var(--muted)}
+.go{background:var(--accent);color:#fff;border-radius:8px;font-weight:600;padding:12px 20px;margin-top:6px}.go:hover{background:var(--accent-hover)}
+.wa,a.wa{display:inline-flex;align-items:center;min-height:40px;margin-top:8px!important;padding:0 4px;color:var(--muted)!important;font-weight:500!important;font-size:13px!important;text-decoration:underline;text-decoration-color:var(--line)}.wa:hover{color:var(--accent)!important}
+.chk{color:var(--accent);font-size:13px}.chk a{color:var(--accent);font-weight:500}
+.badge{font-weight:600}.b-new{background:var(--accent-soft);color:var(--accent)}.b-end{background:var(--imgbg);color:var(--ink-2)}
+.why{color:var(--ink-2)}
+main a:not([class]){color:var(--accent)}.cards a,.cards a:not([class]){color:var(--ink)}
+.cards{gap:20px}.cards a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;font-weight:600}.cards a:hover{border-color:var(--accent)}
+.faq details{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:none;padding:16px 0;margin:0}.faq details:first-child{border-top:1px solid var(--rule)}.faq summary{font-weight:600}
+table{font-variant-numeric:tabular-nums}th{font-weight:600}
+tr.best td{background:var(--accent-soft)}
+table.dates{border:1px solid var(--line);border-radius:12px;font-size:15px}table.dates th{background:var(--imgbg);color:var(--muted);font-size:13px}table.dates th,table.dates td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:middle}table.dates tr:last-child td{border-bottom:0}
+table.qp td:first-child a{color:var(--ink);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
+table.qp .qpr{white-space:nowrap}table.qp .qpr strong{font-size:16px}table.qp .qpr .ckl{display:block;white-space:normal;font-size:12px;margin:2px 0 0}
+table.qp a.qbtn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:14px;border-radius:8px;padding:9px 14px;text-decoration:none;white-space:nowrap}table.qp a.qbtn:hover{background:var(--accent-hover)}
+svg.hist{border-color:var(--line)!important;border-radius:12px}svg.hist path{stroke:var(--accent)}svg.hist circle{fill:var(--accent)}
+.pimg img{background:var(--imgbg)!important;padding:12px;border-radius:12px!important}
+.bk h3,.bt h3{font-weight:600}
+footer{border-top:1px solid var(--rule);margin-top:80px;padding-top:28px}footer a{color:var(--ink)}
+@media(max-width:640px){table.qp,table.qp thead,table.qp tbody,table.qp tr,table.qp td{display:block;width:100%}table.qp thead{display:none}table.qp{border:0;background:none;border-radius:0}
+table.qp tr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 .75rem}
+table.qp td{border:0!important;padding:2px 0;min-width:0!important;white-space:normal}table.qp td::before{display:none!important}
+table.qp td.qf{display:block!important;color:var(--muted);font-size:14px}table.qp td.qf::before{content:"Best for: "!important;display:inline!important;font-weight:600;color:var(--muted)}
+table.qp td.qpr{margin-top:4px}table.qp td.qc{margin-top:10px}table.qp a.qbtn{display:block;text-align:center;white-space:normal;padding:11px 14px}.tw{overflow:visible}}
+@media(max-width:560px){.logo{font-size:25px}.tagl{font-size:13px}h1{margin-top:32px}h2{margin-top:44px}ol.deals li{padding:16px;gap:8px 14px}ol.deals .th{width:72px;height:72px;padding:6px}ol.deals li{grid-template-columns:72px minmax(0,1fr);align-items:start}ol.deals li.noimg{grid-template-columns:minmax(0,1fr)}ol.deals li .p{grid-column:2;text-align:left}ol.deals li.noimg .p{grid-column:1}ol.deals .th{grid-row:span 2}p.answer{font-size:18px}.answer{padding:18px}}
+""".replace("%%ACCENT%%", ACCENT)
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23"
+           + ACCENT.lstrip("#") + "%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 fill=%27%23FAF8F5%27%3EU%3C/text%3E%3C/svg%3E")
+FONT_LINK = '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">'
+
 def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, robots=""):
     """canonical: None = this page, False = no canonical tag, else a site path. robots: e.g. NOINDEX."""
     _tt = meta_title(tt or title); _d = meta_desc(desc)
@@ -523,10 +578,10 @@ def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, rob
 <meta property="og:type" content="website"><meta property="og:url" content="https://underaton.co.uk/{path}">
 <meta property="og:image" content="{html.escape(_og)}"><meta name="twitter:card" content="summary_large_image">
 {jsonld}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%2716%27 fill=%27%232346f5%27/%3E%3Ctext x=%2716%27 y=%2724%27 font-size=%2722%27 text-anchor=%27middle%27 font-family=%27Arial Black,Arial%27 fill=%27%23ffffff%27%3E%C2%A3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+{FONT_LINK}
+<style>{CSS}{RESTYLE}</style>
 </head>
 <body>
 <header class="top"><div class="wrap nav"><a class="logo" href="/"><span>£</span><b class="lw">Under a Ton<small class="tagl">Beautiful things, perfectly timed</small></b></a><nav class="navl"><a href="/">All gifts</a><a href="/guides/">Gift guides</a></nav></div><nav class="whostrip wrap" aria-label="Who it's for"><a href="/#for-her">For her</a><a href="/#for-him">For him</a><a href="/guides/beauty-gift-sets.html">Treat yourself</a><a href="/#for-kids">For kids</a><a href="/#for-home">For the home</a><a href="/guides/jewellery-gifts-for-her.html">Jewellery</a><a href="/guides/christmas-last-order-dates-2026.html">Christmas</a><a href="/guides/january-sales-2027.html">January sales</a></nav></header>
@@ -784,6 +839,13 @@ def card_li(x, url):
             + f'</div><a class="go" href="{html.escape(link)}" target="_blank" rel="sponsored noopener noreferrer">{html.escape(cta_text(x, link))}</a>'
             + (f'<a class="wa" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
             + '</li>')
+_CHK_SENT = re.compile(r"checked|sells? out|sold out|back up in price|was-price", re.I)
+def intro_trim(t):
+    """Guide intros: keep the editorial sentences; the price-check explanation is already in the answer box and the checked line above."""
+    t = re.sub(r",\s*(?:all £(\d+) or less when we last checked the price on the shop’s own website)", r", all £\1 or less", t)
+    t = re.sub(r",\s*each checked on the shop’s own website", "", t)
+    sents = re.split(r"(?<=[.!?])\s+", t.strip())
+    return " ".join(x for x in sents if x and not _CHK_SENT.search(x)).strip()
 def page_head(h1, items, mod):
     return (f'<h1>{html.escape(h1)}</h1>' + f'<p class="answer">{html.escape(answer_text(h1.replace(" (UK)", ""), items))}</p>'
             + f'<p class="meta">{html.escape(checked_line(items))} Page updated <time datetime="{mod.isoformat()}">{dlong(mod)}</time>.</p>')
@@ -800,7 +862,7 @@ for g in GUIDES:
     body = (f'<h1>{html.escape(h1)}</h1>'
             + f'<p class="answer">{html.escape(answer_text(g["phrase"], items))}</p>'
             + f'<p class="meta">{html.escape(checked_line(items))} Page updated <time datetime="{mod.isoformat()}">{dlong(mod)}</time>.</p>'
-            + "".join(f"<p>{html.escape(t)}</p>" for t in g["intro"])
+            + "".join(f"<p>{html.escape(t)}</p>" for t in (intro_trim(t) for t in g["intro"]) if t)
             + quick_picks(items)
             + f'<h2>All {_ideas(len(items))}</h2>' + AD_LINE + f'<ol class="deals">{"".join(card_li(x, url) for x in items)}</ol>'
             + "<h2>Buying tips</h2><ul class=\"tips\">" + "".join(f"<li>{html.escape(t)}</li>" for t in g["tips"]) + "</ul>"
@@ -898,17 +960,18 @@ open(os.path.join(ROOT, _bfd), "w").write(page("Black Friday 2026 has finished",
 NOINDEX_PATHS.add(_bfd)
 
 # ---- card grid used by the editorial product guides (real feed photos or no picture; quiet was-price text) ----
-GRID_CSS = ('<style>.bkl,.btl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}'
-            '.bk,.bt{display:flex;flex-direction:column;background:#fff;border:1.5px solid #e6e8f2;border-radius:18px;overflow:hidden}'
-            '.bk .cv{background:#fff;display:grid;place-items:center;height:230px;padding:12px}.bk .cv img{max-height:206px;max-width:100%;object-fit:contain}'
-            '.bk .tx,.bt .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.bk h3,.bt h3{font-size:16px;line-height:1.3;margin:0}'
-            '.bk p,.bt p{margin:0}.bkp{font-size:15px;margin-top:auto!important}.bk .cta,.bt .cta{margin-top:10px;display:block;text-align:center;background:#161a33;color:#fff;border-radius:999px;padding:10px 14px;text-decoration:none;font-weight:700;font-size:14px}'
-            '.bk .cta:hover,.bt .cta:hover{background:#2346f5}'
-            '@media(max-width:560px){.bkl,.btl{grid-template-columns:1fr 1fr;gap:12px}.bk .cv{height:170px}.bk .cv img{max-height:150px}.bk h3,.bt h3{font-size:14px}.bk .tx,.bt .tx{padding:12px}}</style>')
+GRID_CSS = ('<style>.bkl,.btl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:24px}'
+            '.bk,.bt{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}'
+            '.bk .cv{background:var(--imgbg);display:grid;place-items:center;aspect-ratio:1/1;padding:16px}.cv.ph span{font:italic 500 18px/1.2 var(--serif);color:var(--muted);text-align:center}.bk .cv img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}'
+            '.bk .tx,.bt .tx{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}.bk h3,.bt h3{font-size:16px;line-height:1.3;margin:0}'
+            '.bk p,.bt p{margin:0}.bkp{font-size:15px;margin-top:auto!important}.bk .cta,.bt .cta{margin-top:10px;display:block;text-align:center;background:var(--accent);color:#fff;border-radius:8px;padding:12px 14px;text-decoration:none;font-weight:600;font-size:14px}'
+            '.bk .cta:hover,.bt .cta:hover{background:var(--accent-hover)}.bkp strong{font-size:20px;font-variant-numeric:tabular-nums}'
+            '@media(max-width:560px){.bkl,.btl{grid-template-columns:1fr 1fr;gap:20px 14px}.bk .cv{padding:12px}.bk h3,.bt h3{font-size:14px}.bk .tx,.bt .tx{padding:12px}}</style>')
 def grid_li(x, extra=""):
     """A card for the editorial grids: photo (only the deal's feed image), title, note, price + neutral pill, one check line, button."""
     link = aff(x); im = feed_img(x)
-    img = f'<div class="cv"><img src="{html.escape(im)}" alt="{html.escape(x["title"])}" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></div>' if im else ""
+    img = (f'<div class="cv"><img src="{html.escape(im)}" alt="{html.escape(x["title"])}" loading="lazy" onerror="this.remove()"></div>' if im
+           else f'<div class="cv ph" aria-hidden="true"><span>{html.escape(x["retailer"])}</span></div>')
     return (f'<li class="bk">{img}<div class="tx"><h3>{html.escape(x["title"])}</h3>{extra}{why_html(x)}'
             + bk_price(x)
             + f'<a class="cta" href="{html.escape(link)}" target="_blank" rel="sponsored noopener noreferrer">{html.escape(cta_text(x, link))}</a></div></li>')
@@ -1128,12 +1191,12 @@ def hist_svg(cid, listed_ret):
     for i, (t, v) in enumerate(pts):
         if i == 0: d += f"M{X(t):.1f},{Y(v):.1f}"
         else: d += f" H{X(t):.1f} V{Y(v):.1f}"
-    dots = "".join(f'<circle cx="{X(t):.1f}" cy="{Y(v):.1f}" r="3.5" fill="#2346f5"><title>{t.strftime("%-d %b %H:%M")}: {money(v)}</title></circle>' for t, v in pts)
-    yt = "".join(f'<text x="{L-8}" y="{Y(v)+4:.1f}" text-anchor="end">{money(v)}</text><line x1="{L}" x2="{W-R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="#e4e6f0"/>' for v in sorted(set([lo, hi])))
+    dots = "".join(f'<circle cx="{X(t):.1f}" cy="{Y(v):.1f}" r="3.5" fill="#1B4332"><title>{t.strftime("%-d %b %H:%M")}: {money(v)}</title></circle>' for t, v in pts)
+    yt = "".join(f'<text x="{L-8}" y="{Y(v)+4:.1f}" text-anchor="end">{money(v)}</text><line x1="{L}" x2="{W-R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="#E8E3DC"/>' for v in sorted(set([lo, hi])))
     xt = f'<text x="{L}" y="{H-10}">{pts[0][0].strftime("%-d %b")}</text><text x="{W-R}" y="{H-10}" text-anchor="end">{pts[-1][0].strftime("%-d %b")}</text>'
     return (f'<h2>Price history</h2><p class="meta">{html.escape(listed_ret)} price at each of our {len(pts)} checks since {pts[0][0].strftime("%-d %b")}.</p>'
-            f'<svg class="hist" viewBox="0 0 {W} {H}" role="img" aria-label="Price history: from {money(pts[0][1])} to {money(pts[-1][1])}, lowest {money(lo)}" style="width:100%;height:auto;background:#fff;border:1.5px solid #e4e6f0;border-radius:16px;font:12px Rethink Sans,system-ui,sans-serif;fill:#5b6078">'
-            f'{yt}<path d="{d}" fill="none" stroke="#2346f5" stroke-width="3" stroke-linejoin="round"/>{dots}{xt}</svg>')
+            f'<svg class="hist" viewBox="0 0 {W} {H}" role="img" aria-label="Price history: from {money(pts[0][1])} to {money(pts[-1][1])}, lowest {money(lo)}" style="width:100%;height:auto;background:#fff;border:1px solid #E8E3DC;border-radius:12px;font:12px Rethink Sans,system-ui,sans-serif;fill:#5b6078">'
+            f'{yt}<path d="{d}" fill="none" stroke="#1B4332" stroke-width="3" stroke-linejoin="round"/>{dots}{xt}</svg>')
 PDIR = os.path.join(ROOT, "p")
 # Keep old product pages: any page not rewritten in this run becomes a "no longer listed" page (see end of script)
 import time as _time
@@ -1218,7 +1281,7 @@ for it in TREND:
     sl = "watch-" + (slugify(it.get("id") or it["title"])[:70])
     TWATCH.append((it, offs, f"p/{sl}.html"))
 def pegi_badge(n):
-    return f'<span class="badge" style="background:#161a33;color:#fff;font-size:13px;font-weight:700;line-height:1.6;letter-spacing:0;vertical-align:middle">PEGI {int(n)}</span>' if n else ""
+    return f'<span class="badge" style="background:#1C1B19;color:#fff;font-size:13px;font-weight:600;line-height:1.6;letter-spacing:0;vertical-align:middle">PEGI {int(n)}</span>' if n else ""
 for it, offs, path in TWATCH:
     url = "https://underaton.co.uk/" + path
     instock = [o for o in offs if o.get("inStock") is not False] or offs
@@ -1404,7 +1467,7 @@ def _home_of(name):
             try: return f"https://{_up(x['url']).hostname}/"
             except Exception: pass
     return ""
-_GO_CSS = '<style>body{font:18px/1.5 system-ui,sans-serif;max-width:560px;margin:80px auto;padding:0 20px;color:#161a33}a{color:#2346f5;font-weight:700}</style>'
+_GO_CSS = '<style>body{font:18px/1.5 system-ui,sans-serif;max-width:560px;margin:80px auto;padding:0 20px;color:#1C1B19;background:#FAF8F5}h1{font-family:Georgia,serif;font-weight:500}a{color:#1B4332;font-weight:600}</style>'
 _homes = []
 for _r in settings.get("retailers", []):
     if not (_r.get("approved") and _r.get("template")): continue
@@ -1439,7 +1502,7 @@ for rn, hs in _hosts.items():
         '<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">'
         '<meta name="viewport" content="width=device-width,initial-scale=1"><title>Taking you to ' + html.escape(rn) + '…</title>'
         "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"db2f8f2a04c149f3b67841dc65327a5b\"}'></script>"
-        '<style>body{font:18px system-ui,sans-serif;display:grid;place-items:center;height:90vh;color:#161a33}</style></head><body>'
+        '<style>body{font:18px system-ui,sans-serif;display:grid;place-items:center;height:90vh;color:#1C1B19;background:#FAF8F5}</style></head><body>'
         '<p>Taking you to ' + html.escape(rn) + '…</p><script>(function(){var ok=' + allowed + ';var u;'
         'try{u=new URL(decodeURIComponent(location.hash.slice(1)))}catch(e){}'
         'if(!u||u.protocol!=="https:"||ok.indexOf(u.hostname)<0){location.replace("/");return}'
