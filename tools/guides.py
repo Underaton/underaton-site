@@ -1456,7 +1456,7 @@ for x in live_deals:
 data_save("pages.json", PAGES)
 
 # ---------- trending price watch (trending.json): most-wanted toys + video games ----------
-TREND = data_load("trending.json", {}).get("items", [])  # price-watch data (tools/data); shown only while prices are under 72 hours old
+TREND = []  # games/toys price watch switched off 18 Dec 2026 (Google described the site as a video-game tracker); was: data_load("trending.json", {}).get("items", [])  # price-watch data (tools/data); shown only while prices are under 72 hours old
 def _fresh(o):
     try: return (now - datetime.datetime.fromisoformat(str(o.get("checked")).replace("Z", "+00:00"))).total_seconds() < 72 * 3600
     except Exception: return False
