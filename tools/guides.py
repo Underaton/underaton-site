@@ -515,7 +515,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--brand);outline-offset:2p
 .logo{font:800 24px "Rethink Sans","Segoe UI",system-ui,sans-serif;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
 .logo span{background:var(--brand);color:#fff;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;font-size:20px}
 .navl a{color:var(--muted);font-weight:600;font-size:15px;text-decoration:none;margin-left:14px}
-.lw{display:inline-flex;flex-direction:column;line-height:1.05;font-weight:800}.tagl{font:600 12px "Inter",system-ui,sans-serif;color:var(--muted);margin-top:3px}
+.lw{display:inline-flex;flex-direction:column;line-height:1.05;font-weight:800}.tsep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.tagl{font:600 12px "Inter",system-ui,sans-serif;color:var(--muted);margin-top:3px}
 .whostrip{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 12px;scrollbar-width:none}.whostrip a{flex:0 0 auto;border:1.5px solid #e6e8f2;border-radius:999px;padding:6px 13px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none;background:#fff}.whostrip a:hover{border-color:var(--ink)}
 h1{font:800 clamp(32px,6vw,50px)/1.05 "Rethink Sans","Segoe UI",system-ui,sans-serif;margin:34px 0 8px;letter-spacing:-.035em;text-wrap:balance}
 h2{letter-spacing:-.025em;font:800 26px/1.2 "Rethink Sans","Segoe UI",system-ui,sans-serif;margin:34px 0 10px}
@@ -632,7 +632,7 @@ def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, rob
 <style>{CSS}{RESTYLE}</style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="logo" href="/"><span>£</span> <b class="lw">Under a Ton <small class="tagl">Beautiful things, perfectly timed</small></b></a><nav class="navl"><a href="/">All gifts</a> <a href="/guides/">Gift guides</a></nav></div><nav class="whostrip wrap" aria-label="Who it's for"><a href="/#for-her">For her</a> <a href="/#for-him">For him</a> <a href="/guides/beauty-and-fragrance-gifts-under-50.html">Treat yourself</a> <a href="/#for-kids">For kids</a> <a href="/#for-home">For the home</a> <a href="/guides/jewellery-gifts-for-her.html">Jewellery</a> <a href="/guides/christmas-last-order-dates-2026.html">Christmas</a> <a href="/guides/january-sales-2027.html">January sales</a></nav></header>
+<header class="top"><div class="wrap nav"><a class="logo" href="/"><span>£</span> <b class="lw">Under a Ton <small class="tagl"><span class="tsep">· </span>Beautiful things, perfectly timed</small></b></a><nav class="navl"><a href="/">All gifts</a> <a href="/guides/">Gift guides</a></nav></div><nav class="whostrip wrap" aria-label="Who it's for"><a href="/#for-her">For her</a> <a href="/#for-him">For him</a> <a href="/guides/beauty-and-fragrance-gifts-under-50.html">Treat yourself</a> <a href="/#for-kids">For kids</a> <a href="/#for-home">For the home</a> <a href="/guides/jewellery-gifts-for-her.html">Jewellery</a> <a href="/guides/christmas-last-order-dates-2026.html">Christmas</a> <a href="/guides/january-sales-2027.html">January sales</a></nav></header>
 <main class="wrap">
 {body}
 </main>
