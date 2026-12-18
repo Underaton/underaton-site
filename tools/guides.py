@@ -832,8 +832,8 @@ def _brand_mix(items):
     return out
 _lb_all = [x for x in FEED_PICKS if x.get("guide") == "letterbox" and priced(x) and float(x["price"]) <= 30]
 _lb_items = _brand_mix(_lb_all)  # brands mixed; the page's sections split letterbox gifts from other small gifts
-_b50_deals = []  # beauty and fragrance under £50: added in the next commit
-_b50_feed = []
+_b50_deals = sorted([x for x in live_deals if x.get("category") == "beauty" and priced(x) and float(x["price"]) <= 50], key=curated_key)
+_b50_feed = [x for x in FEED_PICKS if x.get("guide") == "beauty50" and priced(x) and float(x["price"]) <= 50]
 import itertools
 _b50_items = [y for pair in itertools.zip_longest(_b50_deals, _brand_mix(_b50_feed)) for y in pair if y]  # best-known brands first, checked deals and feed picks in turn
 FOOTER_GUIDES += [(p_, t_) for p_, t_, its_ in (("guides/letterbox-gifts-under-30.html", "Letterbox gifts under £30", _lb_items),
