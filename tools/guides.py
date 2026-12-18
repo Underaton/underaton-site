@@ -115,7 +115,7 @@ BUILD_DATE = datetime.date.fromisoformat(os.environ["UAT_BUILD_DATE"]) if os.env
 def ldate(s):
     try: return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).astimezone(LONDON).date()
     except Exception: return None
-FEED_STALE_DAYS = 14  # feed picks (normal-price partners): price shown from the shop's own product feed for this many days, then the item leaves the page
+FEED_STALE_DAYS = 14  # feed picks (normal-price partners): price shown from the shop's own product feed for this many days; after that the item stays, without a price ("See today's price at <shop>"), like the stale partner rule
 def stale(x):
     if x.get("src") == "feed":
         try: return (BUILD_DATE - datetime.date.fromisoformat(x["feed_date"])).days > FEED_STALE_DAYS
@@ -138,9 +138,9 @@ def check_line(x):
     if pct(x): return f"Was {money(x['was'])} at {r} · checked {dd}"
     return f"At {r} · checked {dd}" if dd else f"At {r}"
 def feed_line(x):
-    """Feed picks: 'Price from Bunches, feed of 14 Dec · Delivery £4.99, tracked delivery in 1–2 working days'."""
+    """Feed picks: 'Price from Bunches, 14 Dec · Delivery £4.99, tracked delivery in 1–2 working days'. Stale: 'At Bunches' (no price, no delivery cost)."""
     fd = datetime.date.fromisoformat(x["feed_date"]); r = html.escape(x["retailer"])
-    src = f"Price from {r}, feed of {fd.day} {fd.strftime('%b')}" if x.get("feed_dated") else f"Price from {html.escape(_poss(x['retailer']))} product feed, received {fd.day} {fd.strftime('%b')}"
+    src = f"Price from {r}, {fd.day} {fd.strftime('%b')}"
     if stale(x): return f"At {r}"
     return src + (f" · {html.escape(x['delivery'])}" if x.get("delivery") else "")
 def pill(x): return f'<span class="pill">{pct(x)}% off</span>' if pct(x) else ""
@@ -257,7 +257,7 @@ def _load_why():
     return out
 WHY = _load_why()
 # ---- feed picks (tools/data/feed-picks.json): products from our normal-price partners' Awin feeds (Bunches, Scottish Fine Soaps,
-# Social Stories Club, Tenth Muse, Sentier). Shop's own listed price, no saving; shown until FEED_STALE_DAYS after the feed date ----
+# Social Stories Club, Tenth Muse, Sentier). Shop's own listed price, no saving; the price is hidden FEED_STALE_DAYS after the feed date ----
 def _load_feed_picks():
     out = []
     for o in data_load("feed-picks.json", {}).get("items", []):
@@ -309,12 +309,16 @@ def checked_line(items):
     out = ""
     if fe:
         fs = sorted({x["retailer"] for x in fe}, key=str.lower)
-        out = (f"Prices for {_and(fs)} are the shops’ own listed prices from their product feeds (dated or received {_feed_range(fe)}), not sale prices, "
+        out = (f"Prices for {_and(fs)} are the shops’ own listed prices from their product feeds ({_feed_range(fe)}), not sale prices, "
                "and we haven’t re-checked them on the shops’ websites, so see the current price at the shop.")
     if pi:
         out += " " if out else ""
         shops = sorted({x["retailer"] for x in pi}, key=str.lower)
         out += f"Prices shown were last checked on {_and(_poss(r) for r in shops)} own {_site(shops)} {_chk_range(pi)}."
+    stf = [x for x in st if x.get("src") == "feed"]; st = [x for x in st if x.get("src") != "feed"]
+    if stf:
+        ss = sorted({x["retailer"] for x in stf}, key=str.lower)
+        out += (" " if out else "") + (f"{_and(ss)} {'gifts are' if len(stf) > 1 else 'gift is'} shown without a price because the price we have from the shop is more than {FEED_STALE_DAYS} days old, so see today’s price at the shop.")
     if st:
         ss = sorted({x["retailer"] for x in st}, key=str.lower)
         out += (" " if out else "") + (f"{len(st)} {'gift' if len(st) == 1 else 'gifts'} from {_and(ss)} {'has' if len(st) == 1 else 'have'} no price shown because our last check is more than {STALE_DAYS} days old, so see today’s price at the shop.")
@@ -830,10 +834,10 @@ def _brand_mix(items):
         for r in order:
             if groups[r]: out.append(groups[r].pop(0))
     return out
-_lb_all = [x for x in FEED_PICKS if x.get("guide") == "letterbox" and priced(x) and float(x["price"]) <= 30]
+_lb_all = [x for x in FEED_PICKS if x.get("guide") == "letterbox" and float(x["price"]) <= 30]  # stale feed picks stay (no price shown)
 _lb_items = _brand_mix(_lb_all)  # brands mixed; the page's sections split letterbox gifts from other small gifts
 _b50_deals = sorted([x for x in live_deals if x.get("category") == "beauty" and priced(x) and float(x["price"]) <= 50], key=curated_key)
-_b50_feed = [x for x in FEED_PICKS if x.get("guide") == "beauty50" and priced(x) and float(x["price"]) <= 50]
+_b50_feed = [x for x in FEED_PICKS if x.get("guide") == "beauty50" and float(x["price"]) <= 50]
 import itertools
 _b50_items = [y for pair in itertools.zip_longest(_b50_deals, _brand_mix(_b50_feed)) for y in pair if y]  # best-known brands first, checked deals and feed picks in turn
 FOOTER_GUIDES += [(p_, t_) for p_, t_, its_ in (("guides/letterbox-gifts-under-30.html", "Letterbox gifts under £30", _lb_items),
@@ -1170,7 +1174,7 @@ if _lb_items:
             + '</ul>')
     _dl = {}
     for x in _lb_items:
-        if x.get("delivery"): _dl.setdefault(x["retailer"], set()).add(x["delivery"].split(",")[0].replace("Delivery ", "").replace("Free delivery", "free"))
+        if x.get("delivery") and priced(x): _dl.setdefault(x["retailer"], set()).add(x["delivery"].split(",")[0].replace("Delivery ", "").replace("Free delivery", "free"))
     _lfaq = []
     if _lbl:
         _lfaq.append(("What are the best letterbox gifts under £30 in the UK?",
@@ -1179,7 +1183,7 @@ if _lb_items:
     _lfaq.append(("Do all of these gifts fit through a letterbox?",
                   "No. Only the gifts in our Letterbox gifts section are sold by the shop as letterbox gifts. We haven't measured them ourselves, and the other gifts are small gifts that aren't sold as letterbox gifts."))
     _lfaq.append(("Are these sale prices?",
-                  "No. Each price is the shop's own listed price from its product feed, and each gift shows the feed date. We haven't re-checked them on the shops' websites, so see the current price at the shop."))
+                  f"No. Each price is the shop's own listed price from its product feed, and each gift shows the date of that price. We haven't re-checked them on the shops' websites, so see the current price at the shop. After {FEED_STALE_DAYS} days we stop showing a price and link you to the shop instead."))
     _lfaq.append(("How much is delivery?",
                   ("Where the shop's feed gives a delivery cost we show it on the gift: " + "; ".join(f"{r} {_and(sorted(v))}" for r, v in sorted(_dl.items())) + ". "
                    if _dl else "") + "For the other shops, see the delivery cost at checkout on the shop's own website."))
@@ -1207,7 +1211,7 @@ if _b50_items:
     _bfaq50 = [(_bstd[0][0], _bstd[0][1].replace(CHECK_CLAIM, "Each reduced set shows the date we last checked it on the shop's own website, and each fragrance gift shows the date of the shop's product feed." if _b50_feed else CHECK_CLAIM)), _bstd[1]]
     if _b50_feed:
         _bfaq50.append(("Why do some gifts have no saving shown?",
-                        f"{_and(_bshops_f)} gifts are shown at the shop's normal price from its product feed, with the feed date on each gift. They aren't reduced, so there is no saving to show."))
+                        f"{_and(_bshops_f)} gifts are shown at the shop's normal price from its product feed, with the date of that price on each gift. They aren't reduced, so there is no saving to show."))
     _bfaq50.append(_bstd[2])
     editorial("beauty-and-fragrance-gifts-under-50", "Beauty and fragrance gifts under £50 (UK)",
               meta_desc(f"Beauty and fragrance gifts under £50"
