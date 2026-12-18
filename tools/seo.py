@@ -232,7 +232,11 @@ def _mix(items):
     return out
 def curated_mix(items):
     """Gifts with a real feed photo first (so the first rows are photo-led), then the rest; each part brand-first and mixed across kinds."""
-    return _mix([x for x in items if photo(x)]) + _mix([x for x in items if not photo(x)])
+    out = _mix([x for x in items if photo(x)]) + _mix([x for x in items if not photo(x)])
+    # Sovrn-linked gifts (deal field "sv") go in the first row, third place, so they are seen
+    sv = [x for x in out if (x.get("sv") or "").startswith("https://sovrn.co/") and not stale(x)]
+    rest = [x for x in out if x not in sv]
+    return rest[:2] + sv + rest[2:]
 deals = curated_mix(deals)
 top = deals[:24]
 tiers = {t: len([x for x in deals if lo < float(x["price"]) <= t]) for lo, t in ((0, 20), (20, 50), (50, 100))}
