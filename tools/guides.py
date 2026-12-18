@@ -42,7 +42,7 @@ def private_save(name, obj):
             with open(os.path.join(dd, name), "w", encoding="utf-8") as f: json.dump(obj, f, ensure_ascii=False, indent=1)
         except Exception as e: print("private save skipped:", dd, e)
 # deals.json: public fields only (seo.py does the same; repeated here so guides.py is safe on its own)
-PUBLIC_FIELDS = ("id", "title", "retailer", "url", "price", "was", "ends", "checked", "added", "category", "for", "occasions", "image")
+PUBLIC_FIELDS = ("id", "title", "retailer", "url", "price", "was", "ends", "checked", "added", "category", "for", "occasions", "image", "sv")
 _dp = os.path.join(ROOT, "deals.json")
 _raw = json.load(open(_dp, encoding="utf-8"))
 _extras = private_load("deal-extras.json", {}); _xch = False
@@ -88,6 +88,7 @@ def go_link(retailer, url):
     return f"/go/{_rslug(retailer)}/#" + quote(url, safe="")
 def partner(name): return next((r for r in settings.get("retailers", []) if r.get("name") == name and r.get("approved") and r.get("template")), None)
 def aff(x):
+    if (x.get("sv") or "").startswith("https://sovrn.co/"): return x["sv"]  # Sovrn Commerce short link (affiliate)
     if (x.get("aw") or "").startswith("https://www.awin1.com/"): return x["aw"]  # feed picks: the feed's own Awin deep link
     url = x["url"]
     if not url.startswith(("https://", "http://")):
@@ -125,7 +126,7 @@ def stale(x):
     return True if c is None else (BUILD_DATE - c).days > STALE_DAYS
 def priced(x): return not stale(x)
 def see_price(x): return f"See today's price at {x['retailer']}"
-def cta_text(x, link): return (see_price(x) if stale(x) else f"See it at {x['retailer']}") + ("*" if "awin1.com" in link else "")
+def cta_text(x, link): return (see_price(x) if stale(x) else f"See it at {x['retailer']}") + ("*" if ("awin1.com" in link or "sovrn.co/" in link) else "")
 def dshort(iso):
     c = ldate(iso); return f"{c.day} {c.strftime('%b')}" if c else ""
 def dlong(dt): return f"{dt.day} {dt.strftime('%B %Y')}"

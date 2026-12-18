@@ -74,7 +74,7 @@ if _pub["retailers"]:
 if _settings_added or private_load("settings_full.json", None) is not None: private_save("settings_full.json", settings)
 
 # ---- deals.json: public fields only; anything else (e.g. "note") is kept in the private folder ----
-PUBLIC_FIELDS = ("id", "title", "retailer", "url", "price", "was", "ends", "checked", "added", "category", "for", "occasions", "image")
+PUBLIC_FIELDS = ("id", "title", "retailer", "url", "price", "was", "ends", "checked", "added", "category", "for", "occasions", "image", "sv")
 def split_public(dj):
     extras = private_load("deal-extras.json", {})
     changed = False
@@ -137,6 +137,7 @@ def go_link(retailer, url):
     return f"/go/{_rslug(retailer)}/#" + quote(url, safe="")
 def partner(name): return next((r for r in settings.get("retailers", []) if r.get("name") == name and r.get("approved") and r.get("template")), None)
 def aff(x):
+    if (x.get("sv") or "").startswith("https://sovrn.co/"): return x["sv"]  # Sovrn Commerce short link (affiliate)
     url = x["url"]
     if not url.startswith(("https://", "http://")): return "#"
     r = partner(x.get("retailer"))
@@ -298,7 +299,7 @@ def ph_html(x, attrs):
             f'<span class="phin"><span class="phshop">{r}</span>{VH_SEP}<span class="phtype">{html.escape(ph_type(x))}</span>{VH_SEP}</span>'
             f'<span class="phsee">See the photo at {r}</span></a>')
 def card_html(x, ref="home"):
-    link = aff(x); star = "*" if "awin1.com" in link else ""; st = stale(x)
+    link = aff(x); star = "*" if ("awin1.com" in link or "sovrn.co/" in link) else ""; st = stale(x)
     img = photo(x)
     art = (f'<div class="art photo"><img src="{html.escape(img)}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>' if img
            else ph_html(x, cta_attrs(link, ref, x["retailer"])))
@@ -322,7 +323,7 @@ if _sp:
                  + f'<div class="art photo"><img src="{html.escape(x["image"])}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>'
                  + f'<div class="body"><h3>{html.escape(x["title"])}</h3>{why_html(x)}'
                  + price_html(x) + f'<p class="ckl">{check_line(x)}</p>'
-                 + f'<a class="cta" {cta_attrs(link, "home-spot", x["retailer"])} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{"*" if "awin1.com" in link else ""}</a>'
+                 + f'<a class="cta" {cta_attrs(link, "home-spot", x["retailer"])} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{"*" if ("awin1.com" in link or "sovrn.co/" in link) else ""}</a>'
                  + (f'<span class="vh">. </span><a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
                  + '</div></div></div></section>')
 

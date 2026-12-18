@@ -1084,6 +1084,26 @@
     "birthday",
     "secret-santa"
    ]
+  },
+  {
+   "id": "johnlewis-jimmy-choo-flash-edp-60ml",
+   "title": "Jimmy Choo Flash Eau de Parfum 60ml",
+   "retailer": "John Lewis",
+   "url": "https://www.johnlewis.com/jimmy-choo-flash-eau-de-parfum/p112767421",
+   "price": 28.5,
+   "was": 57,
+   "checked": "2026-12-18T19:43:00Z",
+   "added": "2026-12-18T19:43:00Z",
+   "category": "beauty",
+   "for": [
+    "her"
+   ],
+   "occasions": [
+    "christmas",
+    "birthday",
+    "valentines"
+   ],
+   "sv": "https://sovrn.co/1cinqaq"
   }
  ]
 }
