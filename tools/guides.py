@@ -160,8 +160,13 @@ def money(v):
     return "£%d" % v if v == int(v) else "£%.2f" % v
 def _ideas(n): return f"{n} gift idea" + ("" if n == 1 else "s")
 def feed_img(x):
+    """A real product photo: only from an approved partner's feed (never copied or hotlinked from other shops)."""
     im = x.get("image") or ""
-    return im if im.startswith("https://") else ""
+    return im if (im.startswith("https://") and partner(x["retailer"])) else ""
+def pf(items):
+    """Photo-first within the curated order: gifts with a real feed photo lead the grid, the rest keep their order after them."""
+    items = list(items)
+    return [x for x in items if feed_img(x)] + [x for x in items if not feed_img(x)]
 
 # ---- curated order (same rule as seo.py): partner gifts with a photo first, best-known brands first ----
 BRAND_ORDER = ["boss", "michael kors", "swarovski", "emporio armani", "tommy hilfiger", "thomas sabo", "ted baker", "guess", "rotary", "casio", "timex",
@@ -171,14 +176,17 @@ def brand_rank(x):
     for i, b in enumerate(BRAND_ORDER):
         if t.startswith(" " + b + " ") or (" " + b + " ") in t: return i
     return len(BRAND_ORDER)
-def curated_key(x): return (stale(x), not (partner(x["retailer"]) and feed_img(x)), brand_rank(x), float(x["price"]), x["title"])
+def curated_key(x): return (not feed_img(x), stale(x), brand_rank(x), float(x["price"]), x["title"])
 _JWK = re.compile(r"\b(necklace|pendant|bracelet|earrings?|studs?|rings?|watch|bangle|charm|locket|hoops?)\b", re.I)
 def kind(x):
     if x.get("category") == "fashion" and _JWK.search(x["title"]): return "jewellery"
     if "LEGO" in x["title"]: return "lego"
     return x.get("category") or "other"
 def curated_mix(items):
-    """Brand-first order, mixed across kinds of gift (same rule as the homepage in seo.py)."""
+    """Photo-first, then brand-first and mixed across kinds of gift (same rule as the homepage in seo.py)."""
+    items = list(items)
+    if any(feed_img(x) for x in items) and not all(feed_img(x) for x in items):
+        return curated_mix([x for x in items if feed_img(x)]) + curated_mix([x for x in items if not feed_img(x)])
     groups = {}
     for x in sorted(items, key=curated_key): groups.setdefault(kind(x), []).append(x)
     order = sorted(groups, key=lambda k: curated_key(groups[k][0]))
@@ -371,7 +379,7 @@ def quick_picks(items, n=5):
     for x in items[:n]:
         link = aff(x)
         gift = f'<a href="/{PAGES[x["id"]]}">{html.escape(x["title"])}</a>' if x.get("id") in PAGES else f'<span class="qn">{html.escape(x["title"])}</span>'
-        price = (f'<strong>{money(x["price"])}</strong>' if priced(x) else "See today’s price") + f'<span class="ckl">{check_line(x)}</span>'
+        price = (f'<strong>{money(x["price"])}</strong>' if priced(x) else "See today’s price") + f'<span class="vh">. </span><span class="ckl">{check_line(x)}</span>'
         rows.append(f'<tr><td class="qg">{gift}</td><td class="qf">{html.escape(best_for(x))}</td><td class="qpr">{price}</td>'
                     f'<td class="qc"><a class="qbtn" href="{html.escape(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer">{html.escape(cta_text(x, link))}</a></td></tr>')
     if not rows: return ""
@@ -548,6 +556,7 @@ ACCENT = "#1B4332"
 RESTYLE = """
 :root{--accent:%%ACCENT%%;--accent-hover:color-mix(in srgb,var(--accent) 82%,#000);--accent-soft:color-mix(in srgb,var(--accent) 8%,#fff);--ink:#1C1B19;--ink-2:#3A3733;--muted:#655F56;--paper:#FAF8F5;--card:#fff;--line:#E8E3DC;--rule:#E5DFD5;--imgbg:#F4F1EC;--brand:var(--accent);--hot:var(--ink-2);--tag:var(--accent);--tint:var(--imgbg);--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Rethink Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper);color:var(--ink);font-family:var(--sans)}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 a{text-underline-offset:2px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .top{background:var(--paper);border-bottom:1px solid var(--rule)}.nav{padding-top:20px;padding-bottom:14px}
 .logo{font:600 28px/1 var(--serif);letter-spacing:-.02em}.logo>span{display:none}.lw{font-weight:600}
@@ -623,12 +632,12 @@ def page(title, desc, path, body, jsonld="", og="", tt=None, canonical=None, rob
 <style>{CSS}{RESTYLE}</style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="logo" href="/"><span>£</span><b class="lw">Under a Ton<small class="tagl">Beautiful things, perfectly timed</small></b></a><nav class="navl"><a href="/">All gifts</a><a href="/guides/">Gift guides</a></nav></div><nav class="whostrip wrap" aria-label="Who it's for"><a href="/#for-her">For her</a><a href="/#for-him">For him</a><a href="/guides/beauty-gift-sets.html">Treat yourself</a><a href="/#for-kids">For kids</a><a href="/#for-home">For the home</a><a href="/guides/jewellery-gifts-for-her.html">Jewellery</a><a href="/guides/christmas-last-order-dates-2026.html">Christmas</a><a href="/guides/january-sales-2027.html">January sales</a></nav></header>
+<header class="top"><div class="wrap nav"><a class="logo" href="/"><span>£</span> <b class="lw">Under a Ton <small class="tagl">Beautiful things, perfectly timed</small></b></a><nav class="navl"><a href="/">All gifts</a> <a href="/guides/">Gift guides</a></nav></div><nav class="whostrip wrap" aria-label="Who it's for"><a href="/#for-her">For her</a> <a href="/#for-him">For him</a> <a href="/guides/beauty-and-fragrance-gifts-under-50.html">Treat yourself</a> <a href="/#for-kids">For kids</a> <a href="/#for-home">For the home</a> <a href="/guides/jewellery-gifts-for-her.html">Jewellery</a> <a href="/guides/christmas-last-order-dates-2026.html">Christmas</a> <a href="/guides/january-sales-2027.html">January sales</a></nav></header>
 <main class="wrap">
 {body}
 </main>
 <footer class="wrap">
-<nav aria-label="Site information"><a href="/guides/">Gift guides</a><a href="/guides/january-sales-2027.html">January sales 2027</a>{"".join(f'<a href="/{p_}">{html.escape(t_)}</a>' for p_, t_ in FOOTER_GUIDES)}<a href="/how-we-check.html">How we check</a><a href="/about.html">About</a><a href="/partners.html">For brands</a><a href="/contact.html">Contact</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy &amp; cookies</a><a href="/terms.html">Terms</a></nav>
+<nav aria-label="Site information"><a href="/guides/">Gift guides</a> <a href="/guides/january-sales-2027.html">January sales 2027</a>{"".join(f' <a href="/{p_}">{html.escape(t_)}</a>' for p_, t_ in FOOTER_GUIDES)} <a href="/how-we-check.html">How we check</a> <a href="/about.html">About</a> <a href="/partners.html">For brands</a> <a href="/contact.html">Contact</a> <a href="/affiliate-disclosure.html">Affiliate disclosure</a> <a href="/privacy.html">Privacy &amp; cookies</a> <a href="/terms.html">Terms</a></nav>
 <p>© 2026 Under a Ton · underaton.co.uk · <a href="mailto:hello@underaton.co.uk">hello@underaton.co.uk</a></p>
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "db2f8f2a04c149f3b67841dc65327a5b"}}'></script><!-- End Cloudflare Web Analytics -->
@@ -907,15 +916,15 @@ def links_html(slug, own_items=(), own_path=""):
     return (('<h2>Related gift guides</h2><ul class="cards">' + "".join(f'<li><a href="/{pth}">{html.escape(t)}</a></li>' for pth, t in rel) + '</ul>' if rel else "")
             + ('<h2>Shop sales</h2><ul class="cards">' + "".join(f'<li><a href="/{pth}">{html.escape(t)}</a></li>' for pth, t in br) + '<li><a href="/guides/">All gift guides</a></li></ul>' if br else ""))
 def card_li(x, url):
-    badges = ('<span class="badge b-new">New today</span>' if is_new(x) else "") + ('<span class="badge b-end">Ends soon</span>' if ends_soon(x) else "")
+    badges = ('<span class="badge b-new"><span class="vh">. </span>New today</span>' if is_new(x) else "") + ('<span class="badge b-end"><span class="vh">. </span>Ends soon</span>' if ends_soon(x) else "")
     im = feed_img(x)
     th = f'<div class="th"><img src="{html.escape(im)}" alt="{html.escape(x["title"])}" loading="lazy" width="76" height="76"></div>' if im else ""
     link = aff(x)
     return (f'<li{"" if im else " class=noimg"}>{th}<div><div class="t">{html.escape(x["title"])}{badges}</div>{why_html(x, "div")}'
             + f'<div class="ckl">{check_line(x)}</div></div><div class="p">'
-            + (f'<span class="now">{money(x["price"])}</span>{pill(x)}' if priced(x) else "")
+            + (f'<span class="now">{money(x["price"])}</span>' + ('<span class="vh">, </span>' if pct(x) else "") + pill(x) if priced(x) else "")
             + f'</div><a class="go" href="{html.escape(link)}" target="_blank" rel="sponsored noopener noreferrer">{html.escape(cta_text(x, link))}</a>'
-            + (f'<a class="wa" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
+            + (f'<span class="vh">. </span><a class="wa" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
             + '</li>')
 _CHK_SENT = re.compile(r"checked|sells? out|sold out|back up in price|was-price", re.I)
 def intro_trim(t):
@@ -943,7 +952,7 @@ for g in GUIDES:
             + f'<p class="meta">{html.escape(checked_line(items))} Page updated <time datetime="{mod.isoformat()}">{dlong(mod)}</time>.</p>'
             + "".join(f"<p>{html.escape(t)}</p>" for t in (intro_trim(t) for t in g["intro"]) if t)
             + quick_picks(items)
-            + f'<h2>All {_ideas(len(items))}</h2>' + AD_LINE + f'<ol class="deals">{"".join(card_li(x, url) for x in items)}</ol>'
+            + f'<h2>All {_ideas(len(items))}</h2>' + AD_LINE + f'<ol class="deals">{"".join(card_li(x, url) for x in pf(items))}</ol>'
             + "<h2>Buying tips</h2><ul class=\"tips\">" + "".join(f"<li>{html.escape(t)}</li>" for t in g["tips"]) + "</ul>"
             + '<h2>Frequently asked questions</h2><div class="faq">' + "".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faqs) + '</div>'
             + links_html(g["slug"], items, path))
@@ -954,7 +963,7 @@ for g in GUIDES:
     open(os.path.join(ROOT, path), "w").write(page(h1, g["desc"], path, body, jsonld_for(gg, items, url, (), mod), "img/og/" + ogname, tt=g.get("seo") or h1,
                                                    canonical=None if idx else CANON.get(path), robots="" if idx else NOINDEX))
     if idx:
-        sections[g["group"]].append(f'<li><a href="/{path}">{html.escape(h1)}<small>{_ideas(len(items))}</small></a></li>')
+        sections[g["group"]].append(f'<li><a href="/{path}">{html.escape(h1)}<span class="vh">. </span><small>{_ideas(len(items))}</small></a></li>')
         all_urls.append(path)
     else: NOINDEX_PATHS.add(path)
 
@@ -1002,7 +1011,7 @@ def editorial(slug, title, desc, body_html, faqs, sub, banner_slug=None, cards_h
                                                    canonical=None if idx else (canonical or CANON.get(path)), robots="" if idx else NOINDEX))
     og_jobs.append((slug + ".png", h1, sub))
     if idx:
-        if listed: sections["guide"].insert(0, f'<li><a href="/{path}">{html.escape(h1)}<small>' + (_ideas(len(items)) if items else f"Updated {dlong(mod)}") + '</small></a></li>')
+        if listed: sections["guide"].insert(0, f'<li><a href="/{path}">{html.escape(h1)}<span class="vh">. </span><small>' + (_ideas(len(items)) if items else f"Updated {dlong(mod)}") + '</small></a></li>')
         all_urls.append(path)
     else: NOINDEX_PATHS.add(path)
 
@@ -1011,7 +1020,7 @@ def editorial(slug, title, desc, body_html, faqs, sub, banner_slug=None, cards_h
 bf_answer = ("Black Friday 2026 was on Friday 27 November in the UK, and Cyber Monday was on Monday 30 November. "
              "The next big UK sales are the January sales, which for many shops start on Boxing Day, Saturday 26 December 2026. "
              "The same checks apply in any sale: compare against a price the shop itself charged, check the exact model number, and read the returns policy.")
-bf_body = (f'<div class="answer"><strong>Quick answer</strong>{html.escape(bf_answer)}</div>'
+bf_body = (f'<div class="answer"><strong>Quick answer</strong><span class="vh">. </span>{html.escape(bf_answer)}</div>'
   '<p><strong>Looking for the next sales?</strong> See our <a href="/guides/january-sales-2027.html">January sales 2027 guide</a>.</p>'
   '<h2>Key dates</h2><table class="dates"><tr><th>Event</th><th>Date</th></tr>'
   '<tr><td>Black Friday</td><td>Friday 27 November 2026</td></tr><tr><td>Black Friday weekend</td><td>Saturday 28 – Sunday 29 November 2026</td></tr>'
@@ -1040,16 +1049,32 @@ NOINDEX_PATHS.add(_bfd)
 # ---- card grid used by the editorial product guides (real feed photos or no picture; quiet was-price text) ----
 GRID_CSS = ('<style>.bkl,.btl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:24px}'
             '.bk,.bt{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}'
-            '.bk .cv{background:var(--imgbg);display:grid;place-items:center;aspect-ratio:1/1;padding:16px}.cv.ph span{font:italic 500 18px/1.2 var(--serif);color:var(--muted);text-align:center}.bk .cv img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}'
+            '.bk .cv{background:var(--imgbg);display:grid;place-items:center;aspect-ratio:1/1;padding:16px}.cv.ph{background:linear-gradient(160deg,var(--imgbg),#EFE9E1)}.cv.ph .phin{display:grid;gap:8px;justify-items:center;text-align:center;padding:0 10px}.cv.ph .phshop{font:600 11px/1.2 var(--sans,inherit);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.cv.ph .phshop::after{content:\'\';display:block;width:24px;height:1px;background:var(--accent);opacity:.5;margin:10px auto 0}.cv.ph .phtype{font:400 22px/1.15 var(--serif);color:var(--ink)}.cv.ph{position:relative;text-decoration:none;color:var(--ink)}.cv.ph .phsee{position:absolute;left:8px;right:8px;bottom:12px;text-align:center;font-size:12px;line-height:1.3;color:var(--muted)}.cv.ph:hover .phsee{color:var(--accent);text-decoration:underline}.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.bk .cv img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}'
             '.bk .tx,.bt .tx{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}.bk h3,.bt h3{font-size:16px;line-height:1.3;margin:0}'
             '.bk p,.bt p{margin:0}.bkp{font-size:15px;margin-top:auto!important}.bk .cta,.bt .cta{margin-top:10px;display:block;text-align:center;background:var(--accent);color:#fff;border-radius:8px;padding:12px 14px;text-decoration:none;font-weight:600;font-size:14px}'
             '.bk .cta:hover,.bt .cta:hover{background:var(--accent-hover)}.bkp strong{font-size:20px;font-variant-numeric:tabular-nums}'
             '@media(max-width:560px){.bkl,.btl{grid-template-columns:1fr 1fr;gap:20px 14px}.bk .cv{padding:12px}.bk h3,.bt h3{font-size:14px}.bk .tx,.bt .tx{padding:12px}}</style>')
+PH_TYPE = [(r"\bgift set\b|\bset\b|\bbox\b|cracker", "Gift set"), (r"kettle|toaster|blender|coffee|fryer", "For the kitchen"),
+           (r"watch\b", "Watch"), (r"necklace|pendant|bracelet|earring|ring\b|bangle", "Jewellery"), (r"parfum|toilette|fragrance|perfume", "Fragrance")]
+CAT_TXT = {"beauty": "Beauty", "home": "For the home", "kitchen": "For the kitchen", "tech": "Tech", "toys": "Toys & games", "fashion": "Fashion"}
+def ph_type(x):
+    """The product type shown in the no-photo square (same rule as seo.py and index.html JS)."""
+    for rx, lab in PH_TYPE:
+        if re.search(rx, x["title"], re.I): return lab
+    return CAT_TXT.get(x.get("category") or "", "Gift idea")
+VH_SEP = '<span class="vh">. </span>'  # visually hidden separator: text extraction reads "Shop. Type. See the photo at Shop"
+def ph_link(x, link):
+    """No partner photo: the tinted square links to the product like the card's button (duplicate link, so out of the tab order
+    and hidden from screen readers). Awin links become /go/out/ + data-aw in _track, the same as the button."""
+    r = html.escape(x["retailer"])
+    return (f'<a class="cv ph" href="{html.escape(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer" tabindex="-1" aria-hidden="true">'
+            f'<span class="phin"><span class="phshop">{r}</span>{VH_SEP}<span class="phtype">{html.escape(ph_type(x))}</span>{VH_SEP}</span>'
+            f'<span class="phsee">See the photo at {r}</span></a>')
 def grid_li(x, extra=""):
     """A card for the editorial grids: photo (only the deal's feed image), title, note, price + neutral pill, one check line, button."""
     link = aff(x); im = feed_img(x)
     img = (f'<div class="cv"><img src="{html.escape(im)}" alt="{html.escape(x["title"])}" loading="lazy" onerror="this.remove()"></div>' if im
-           else f'<div class="cv ph" aria-hidden="true"><span>{html.escape(x["retailer"])}</span></div>')
+           else ph_link(x, link))
     return (f'<li class="bk">{img}<div class="tx"><h3>{html.escape(x["title"])}</h3>{extra}{why_html(x)}'
             + bk_price(x)
             + f'<a class="cta" href="{html.escape(link)}" target="_blank" rel="sponsored noopener noreferrer">{html.escape(cta_text(x, link))}</a></div></li>')
@@ -1086,10 +1111,10 @@ if os.path.exists(_BOOKS):
 if _lego:
     _u20 = [x for x in _lp if float(x["price"]) <= 20]; _u50 = [x for x in _lp if 20 < float(x["price"]) <= 50]; _o50 = [x for x in _lp if float(x["price"]) > 50]
     _lbody = (GRID_CSS
-             + (f'<h2>LEGO under £20</h2><ul class="bkl">{"".join(grid_li(x) for x in _u20)}</ul>' if _u20 else "")
-             + (f'<h2>LEGO from £20 to £50</h2><ul class="bkl">{"".join(grid_li(x) for x in _u50)}</ul>' if _u50 else "")
-             + (f'<h2>Bigger LEGO sets</h2><ul class="bkl">{"".join(grid_li(x) for x in _o50)}</ul>' if _o50 else "")
-             + (f'<h2>{"More LEGO sets" if _lp else "LEGO sets"}: see today\'s price</h2><ul class="bkl">{"".join(grid_li(x) for x in _lst)}</ul>' if _lst else ""))
+             + (f'<h2>LEGO under £20</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_u20))}</ul>' if _u20 else "")
+             + (f'<h2>LEGO from £20 to £50</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_u50))}</ul>' if _u50 else "")
+             + (f'<h2>Bigger LEGO sets</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_o50))}</ul>' if _o50 else "")
+             + (f'<h2>{"More LEGO sets" if _lp else "LEGO sets"}: see today\'s price</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_lst))}</ul>' if _lst else ""))
     _lfaq = std_faqs("LEGO sets on sale", _litems)
     editorial("lego-deals", "LEGO sets on sale (UK): under £20, £50 and more",
               "LEGO sets on sale in the UK, from Speed Champions and Minecraft to Botanicals flowers, each with the date we last checked its price on the shop's own website.",
@@ -1107,10 +1132,10 @@ if len(_beauty) >= 3:
     _bb = GRID_CSS
     for lab, lo, hi in (("under £20", 0, 20), ("from £20 to £50", 20, 50), ("from £50 to £100", 50, 100)):
         b = _band(lo, hi, _her)
-        if b: _bb += f'<h2>Beauty gift sets for her {lab}</h2><ul class="bkl">{"".join(grid_li(x) for x in b)}</ul>'
-    if _him: _bb += f'<h2>Grooming gift sets for him</h2><ul class="bkl">{"".join(grid_li(x) for x in _him)}</ul>'
+        if b: _bb += f'<h2>Beauty gift sets for her {lab}</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(b))}</ul>'
+    if _him: _bb += f'<h2>Grooming gift sets for him</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_him))}</ul>'
     _bst_her = [x for x in _bst if not _HIM.search(x["title"])]
-    if _bst_her: _bb += f'<h2>More beauty gift sets for her: see today\'s price</h2><ul class="bkl">{"".join(grid_li(x) for x in _bst_her)}</ul>'
+    if _bst_her: _bb += f'<h2>More beauty gift sets for her: see today\'s price</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_bst_her))}</ul>'
     _bb += ('<h2>How we choose</h2><p>We look for gift sets people actually want: big-name skincare, make-up and fragrance. '
             'We only show a was-price when the shop shows one for that exact set on its own website, never a "worth" value, and we take a set down when the price goes back up.</p>')
     _bfaq = std_faqs("Beauty gift sets on sale", _bitems_b)
@@ -1125,9 +1150,9 @@ if len(_jitems) >= 6:
     _watch = [x for x in _jew if re.search(r"\bwatch\b", x["title"], re.I)]
     _jwl = [x for x in _jew if x not in _watch]
     _jb = GRID_CSS
-    _jb += f'<h2>Jewellery gifts for her</h2><ul class="bkl">{"".join(grid_li(x) for x in _jwl)}</ul>'
-    if _watch: _jb += f'<h2>Watches for her</h2><ul class="bkl">{"".join(grid_li(x) for x in _watch)}</ul>'
-    if _jhim: _jb += f'<h2>Watches and jewellery for him</h2><ul class="bkl">{"".join(grid_li(x) for x in _jhim)}</ul>'
+    _jb += f'<h2>Jewellery gifts for her</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_jwl))}</ul>'
+    if _watch: _jb += f'<h2>Watches for her</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_watch))}</ul>'
+    if _jhim: _jb += f'<h2>Watches and jewellery for him</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(_jhim))}</ul>'
     _jb += ('<h2>How we choose</h2><p>Pieces people will actually wear: names they know and everyday pieces rather than novelty. '
             'We check each price on the shop\'s own product page, show a was-price only when the shop shows one, and take a piece down when the saving ends.</p>')
     def _jnm(x): return _short(x["title"]) + (f' ({money(x["price"])}' + (f', was {money(x["was"])}' if pct(x) else "") + ')' if priced(x) else "")
@@ -1165,8 +1190,8 @@ if _lb_items:
     _lbb = (GRID_CSS
             + '<p>Flowers, sweets, afternoon tea, solid perfume and pampering sets for £30 or less, from UK shops we work with. '
               'We call a gift a letterbox gift only when the shop itself describes it that way; the others are simply small gifts.</p>'
-            + (f'<h2 id="letterbox">Letterbox gifts</h2><p>The shop describes each of these as a letterbox gift, letterbox-friendly, or designed to fit through the letterbox.</p><ul class="bkl">{"".join(grid_li(x) for x in _lbl)}</ul>' if _lbl else "")
-            + (f'<h2 id="small">{"More small gifts" if _lbl else "Small gifts"} under £30</h2><p>Small gifts that the shop doesn\'t sell as letterbox gifts.</p><ul class="bkl">{"".join(grid_li(x) for x in _lbs)}</ul>' if _lbs else "")
+            + (f'<h2 id="letterbox">Letterbox gifts</h2><p>The shop describes each of these as a letterbox gift, letterbox-friendly, or designed to fit through the letterbox.</p><ul class="bkl">{"".join(grid_li(x) for x in pf(_lbl))}</ul>' if _lbl else "")
+            + (f'<h2 id="small">{"More small gifts" if _lbl else "Small gifts"} under £30</h2><p>Small gifts that the shop doesn\'t sell as letterbox gifts.</p><ul class="bkl">{"".join(grid_li(x) for x in pf(_lbs))}</ul>' if _lbs else "")
             + '<h2>Buying tips</h2><ul class="tips">'
               '<li>Check the delivery cost and dates on the shop\'s own website before you order: we show delivery only where the shop\'s product feed gives it.</li>'
               '<li>These are normal prices, not sale prices, so there is no saving to compare.</li>'
@@ -1201,8 +1226,8 @@ if _b50_items:
                 + (f"We list {len(_b50_deals)} reduced gift sets checked on {_and(_poss(r) for r in _bshops_d)} own {_site(_bshops_d)}" if _b50_deals else "")
                 + (f"{', plus ' if _b50_deals else 'We list '}{len(_b50_feed)} fragrance gifts from {_and(_bshops_f)} at their normal prices." if _b50_feed else "."))
     _b50b = (GRID_CSS
-             + (f'<h2 id="sets">Beauty gift sets reduced now</h2><p>Each was-price is the one the shop shows on its own website for that exact set.</p><ul class="bkl">{"".join(grid_li(x) for x in _b50_deals)}</ul>' if _b50_deals else "")
-             + (f'<h2 id="fragrance">Fragrance gifts at normal prices</h2><p>Discovery sets, small bottles and solid perfumes from {_and(_bshops_f)}. These are full-price picks, so no saving is shown.</p><ul class="bkl">{"".join(grid_li(x) for x in _brand_mix(_b50_feed))}</ul>' if _b50_feed else "")
+             + (f'<h2 id="sets">Beauty gift sets reduced now</h2><p>Each was-price is the one the shop shows on its own website for that exact set.</p><ul class="bkl">{"".join(grid_li(x) for x in pf(_b50_deals))}</ul>' if _b50_deals else "")
+             + (f'<h2 id="fragrance">Fragrance gifts at normal prices</h2><p>Discovery sets, small bottles and solid perfumes from {_and(_bshops_f)}. These are full-price picks, so no saving is shown.</p><ul class="bkl">{"".join(grid_li(x) for x in pf(_brand_mix(_b50_feed)))}</ul>' if _b50_feed else "")
              + '<h2>Buying tips</h2><ul class="tips">'
                '<li>Eau de parfum (EDP) usually lasts longer than eau de toilette (EDT), which is why it costs more.</li>'
                '<li>Not sure of their taste? A discovery set or a small bottle is an easier way to give fragrance.</li>'
@@ -1259,7 +1284,7 @@ if BUILD_DATE < _BOXING:
              '<li>Some shops cut prices further as January goes on.</li></ul>'
            + _jan_tips
            + (('<h2 id="now">Reduced now, before the sales</h2><p>These gifts were already reduced when we last checked them on the shop\'s own website. They are not January sale prices.</p>'
-               f'<ul class="bkl">{"".join(grid_li(x) for x in _janall)}</ul>') if _janall else "")
+               f'<ul class="bkl">{"".join(grid_li(x) for x in pf(_janall))}</ul>') if _janall else "")
            + (f'<h2 id="brands">Shops we follow</h2><ul class="cards">{_shop_cards(_janall)}</ul>' if _shop_cards(_janall) else ""))
     editorial("january-sales-2027", "January sales 2027 (UK): what to expect and when",
               "When the UK January sales 2027 start, what to expect, and how to check a sale price, plus a few gifts already reduced before the sales.",
@@ -1285,7 +1310,7 @@ else:
     _jb = (GRID_CSS
            + '<ul class="jtoc">' + "".join(f'<li><a href="#{a_}">{b_}</a></li>' for a_, b_, _ in _jsec) + '</ul>'
            + _jan_when
-           + "".join(f'<h2 id="{a_}">{b_}</h2><ul class="bkl">{"".join(grid_li(x) for x in its)}</ul>' for a_, b_, its in _jsec)
+           + "".join(f'<h2 id="{a_}">{b_}</h2><ul class="bkl">{"".join(grid_li(x) for x in pf(its))}</ul>' for a_, b_, its in _jsec)
            + (f'<h2 id="brands">Shop the sales by shop</h2><ul class="cards">{_shop_cards(_janall)}</ul>' if _shop_cards(_janall) else "")
            + _jan_tips)
     editorial("january-sales-2027", "January sales 2027 (UK): our picks",
@@ -1317,7 +1342,7 @@ else:
     xm_answer = (f"Royal Mail's last posting dates for Christmas 2026 (UK inland) are {_rm('2nd Class')} for 2nd Class, {_rm('Tracked 48')} for Tracked 48, "
                  f"{_rm('1st Class')} for 1st Class and Tracked 24, and {_rm('Special Delivery')} for Special Delivery Guaranteed. "
                  + (f"Below are the last order dates for {_n_ret} big UK shops, each with its source." if _n_ret else ""))
-xm_body = (f'<div class="answer"><strong>Quick answer</strong>{html.escape(xm_answer)}' + (' For what comes next, see our <a href="/guides/january-sales-2027.html">January sales 2027 page</a>.' if _XMAS_OVER else "") + '</div>'
+xm_body = (f'<div class="answer"><strong>Quick answer</strong><span class="vh">. </span>{html.escape(xm_answer)}' + (' For what comes next, see our <a href="/guides/january-sales-2027.html">January sales 2027 page</a>.' if _XMAS_OVER else "") + '</div>'
   + ('<p>For reference, these were the 2026 dates.</p>' if _XMAS_OVER else "")
   + '<h2>Royal Mail last posting dates (UK inland)</h2><table class="dates"><tr><th>Service</th><th>Last posting date</th></tr>' + crow + '</table>'
   + (f'<p class="meta">Source: {_src(_cs)}. Royal Mail says its dates can change, so check before you post.</p>' if _cs else "")
@@ -1410,7 +1435,7 @@ for x in live_deals:
     body = (f'<p class="meta"><a href="/">All gift ideas</a> › {html.escape(x.get("category", "").title() or "Gift")}</p><h1>{html.escape(x["title"])}</h1>' + why_html(x)
             + f'<p class="meta">Price checked on <time datetime="{cd.isoformat() if cd else ""}">{dlong(cd) if cd else "–"}</time> on {_poss(x["retailer"])} own website</p>'
             + (f'<p class="pimg"><img src="{html.escape(im)}" alt="{html.escape(x["title"])}" onerror="this.style.display=&#39;none&#39;" width="320" height="320" loading="lazy" style="width:min(220px,100%);height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:14px"></p>' if im else "")
-            + f'<div class="answer"><strong>Quick answer</strong>{html.escape(ans)}</div>'
+            + f'<div class="answer"><strong>Quick answer</strong><span class="vh">. </span>{html.escape(ans)}</div>'
             + (f'<p class="chk">Our check record: {html.escape(chk)}</p>' if chk else "")
             + '<h2>Where to buy</h2>' + AD_LINE + '<div class="tw"><table class="dates"><tr><th>Shop</th><th>Price</th><th>Checked</th><th></th></tr>' + "".join(rows) + '</table></div>'
             + ("" if xst else hist_svg(x["id"], x["retailer"]))
@@ -1468,7 +1493,7 @@ for it, offs, path in TWATCH:
     desc = f'{it["title"]}: {money(low["price"])} at {low["retailer"]} when we checked on {dshort(low.get("checked"))}.'[:300]
     body = (f'<p class="meta"><a href="/">All gift ideas</a> › <a href="/guides/{"most-wanted-toys-2026" if it.get("group") == "toys" else "video-game-prices"}.html">{"Most-wanted toys 2026" if it.get("group") == "toys" else "Video game price watch"}</a></p>'
             f'<h1>{html.escape(it["title"])} {pegi_badge(pegi)}</h1><p class="meta">Prices checked on each shop\'s own website · {html.escape(it.get("source") or "")}</p>' + kidsnote
-            + f'<div class="answer"><strong>Quick answer</strong>{html.escape(ans)}</div>'
+            + f'<div class="answer"><strong>Quick answer</strong><span class="vh">. </span>{html.escape(ans)}</div>'
             + '<h2>Where to buy</h2>' + AD_LINE + '<div class="tw"><table class="dates"><tr><th>Shop</th><th>Price</th><th>Stock</th><th></th></tr>' + trs + '</table></div>'
             + '<p class="meta">Price watch: we track this item because it\'s one of the most wanted this Christmas, whether or not it\'s reduced.</p>'
             + '<h2>Questions</h2><div class="faq">' + "".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faqs) + '</div>')
@@ -1495,7 +1520,7 @@ def watch_list(group, slug, title, desc, intro):
         low = min(instock, key=lambda o: float(o["price"]))
         red = float(low.get("was") or 0) > float(low["price"])
         lis.append(f'<li><div><div class="t"><a href="/{ppath}">{html.escape(it["title"])}</a> {pegi_badge(it.get("pegi"))}' + ('<span class="badge b-end">Reduced</span>' if red else "") + f'</div><div class="r">{html.escape(it.get("source") or "")}</div></div>'
-                   f'<div class="p"><span class="now">{money(low["price"])}</span>' + (f'<span class="was">{money(low["was"])}</span>' if red else "") + f'<div class="r">at {html.escape(low["retailer"])}</div></div>'
+                   f'<div class="p"><span class="now">{money(low["price"])}</span>' + (f'<span class="vh">, </span><span class="was">{money(low["was"])}</span>' if red else "") + f'<div class="r">at {html.escape(low["retailer"])}</div></div>'
                    f'<a class="go" href="/{ppath}">Compare {len(offs)} price{"s" if len(offs) != 1 else ""}</a></li>')
     body = (f'<h1>{html.escape(title)}</h1><p class="meta">Prices checked on each shop\'s own website; each item shows when.</p>'
             + "".join(f"<p>{html.escape(t)}</p>" for t in intro) + AD_LINE + f'<ol class="deals">{"".join(lis)}</ol>'
@@ -1503,7 +1528,7 @@ def watch_list(group, slug, title, desc, intro):
     ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": "https://underaton.co.uk/" + path, "numberOfItems": len(rows),
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": "https://underaton.co.uk/" + pp, "name": it["title"]} for i, (it, _, pp) in enumerate(rows)]}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     open(os.path.join(ROOT, path), "w").write(page(title, desc, path, body, ld))
-    sections["guide"].insert(0, f'<li><a href="/{path}">{html.escape(title)}<small>{_ideas(len(rows))}</small></a></li>')
+    sections["guide"].insert(0, f'<li><a href="/{path}">{html.escape(title)}<span class="vh">. </span><small>{_ideas(len(rows))}</small></a></li>')
     all_urls.append(path)
 watch_list("toys", "most-wanted-toys-2026", "Most-wanted toys for Christmas 2026: lowest UK prices",
            "The most-wanted toys for Christmas 2026, including the DreamToys list and Pokémon, with the lowest UK price we found for each.",
@@ -1538,7 +1563,7 @@ def _deal_cards(items):
     out = []
     for x in items:
         out.append(f'<li><a href="/{PAGES[x["id"]]}"><strong>{html.escape(x["title"])}</strong>'
-                   + f'<small>{(money(x["price"]) + " · ") if priced(x) else ""}{check_line(x)}</small></a></li>')
+                   + f'<span class="vh">. </span><small>{(money(x["price"]) + " · ") if priced(x) else ""}{check_line(x)}</small></a></li>')
     return '<ul class="cards">' + "".join(out) + '</ul>'
 def _similar(title, retailer=""):
     words = {w for w in re.findall(r"[a-z0-9]+", title.lower()) if len(w) > 3}
@@ -1678,10 +1703,17 @@ def _hsub(src, name, content):
     if a_ not in src: return src
     return re.sub(re.escape(a_) + r".*?" + re.escape(b_), lambda m: a_ + content + b_, src, flags=re.S)
 def _tile_ok(path): return is_indexable(path) and os.path.exists(os.path.join(ROOT, path)) and COUNT_OF.get(path, 1)
-WHO_TILES = [("For her", "guides/gifts-for-her-under-100.html"), ("For him", "guides/gifts-for-him-under-100.html"), ("Treat yourself", "guides/beauty-gift-sets.html"),
-             ("For kids", "guides/gifts-for-kids-under-100.html"), ("For the home", "guides/home-and-kitchen-gifts-under-100.html")]
-_who = [f'<a class="whotile" href="/{pth}"><span><b>{lab}</b><small>{_ideas(COUNT_OF[pth])}</small></span></a>' for lab, pth in WHO_TILES if _tile_ok(pth)]
-who_html = ('<section class="block wrap" id="who-wrap"><div class="sechead"><h2>Who are you shopping for?</h2></div><div class="who" id="who">' + "".join(_who) + '</div></section>') if _who else ""
+def _has_items(path):
+    """A real page with gifts on it (indexed or not): not a redirect stub, and its own item count is above 0."""
+    fp = os.path.join(ROOT, path)
+    return COUNT_OF.get(path, 0) > 0 and os.path.exists(fp) and 'http-equiv="refresh"' not in open(fp, encoding="utf-8").read()
+# "Who are you shopping for?": one tile per recipient, each linking to the best existing page for it; omitted only if that page has 0 items.
+# Counts come from COUNT_OF, the same numbers the pages themselves show.
+WHO_TILES = [("For her", "guides/gifts-for-her-under-100.html"), ("For him", "guides/gifts-for-him-under-100.html"),
+             ("Treat yourself", "guides/beauty-and-fragrance-gifts-under-50.html"), ("For the home", "guides/home-and-kitchen-gifts-under-100.html"),
+             ("For kids", "guides/gifts-for-kids-under-100.html")]
+_who = [f'<a class="whotile" href="/{pth}"><span><b>{lab}</b><span class="vh">. </span><small>{_ideas(COUNT_OF[pth])}</small></span></a>' for lab, pth in WHO_TILES if _has_items(pth)]
+who_html = ('<section class="block wrap" id="who-wrap"><div class="sechead"><h2>Who are you shopping for?</h2></div><div class="who" id="who">' + " ".join(_who) + '</div></section>') if _who else ""
 def _until(m, dd): return BUILD_DATE <= datetime.date(2026 if m >= 10 else 2027, m, dd)
 OCC_TILES = [("Christmas gifts for her", "guides/christmas-gifts-for-her-under-100.html", "#e8364f", (12, 25)),
              ("Christmas gifts for him", "guides/christmas-gifts-for-him-under-100.html", "#3a52d9", (12, 25)),
@@ -1693,16 +1725,16 @@ _occ = []
 for label, pth, color, (m_, dd_) in OCC_TILES:
     if not _until(m_, dd_) or not _tile_ok(pth): continue
     small = _ideas(COUNT_OF[pth]) if pth in COUNT_OF else ("Royal Mail and shop cut-offs" if "order-dates" in pth else "What to expect and when")
-    _occ.append(f'<a class="occbtn" href="/{pth}"><span class="bar" style="background:{color}"></span><b>{label}</b><small>{small}</small></a>')
-occ_html = ('<section class="block wrap" id="occ-wrap"><div class="sechead"><h2>Shop by occasion</h2></div><div class="occ" id="occ">' + "".join(_occ) + '</div></section>') if _occ else ""
+    _occ.append(f'<a class="occbtn" href="/{pth}"><span class="bar" style="background:{color}"></span><b>{label}</b><span class="vh">. </span><small>{small}</small></a>')
+occ_html = ('<section class="block wrap" id="occ-wrap"><div class="sechead"><h2>Shop by occasion</h2></div><div class="occ" id="occ">' + " ".join(_occ) + '</div></section>') if _occ else ""
 GUIDE_TILES = [("Jewellery &amp; watches", "guides/jewellery-gifts-for-her.html", "#d0346a"), ("Beauty gift sets", "guides/beauty-gift-sets.html", "#e58fb1"),
                ("LEGO sets", "guides/lego-deals.html", "#ff8a3d"), ("Book gifts under £20", "guides/book-gifts-under-20.html", "#13866f"),
                ("Gifts for her under £50", "guides/gifts-for-her-under-50.html", "#d0346a"), ("Gifts for him under £50", "guides/gifts-for-him-under-50.html", "#3a52d9"),
                ("Tech gifts", "guides/tech-gifts-under-100.html", "#6d4aff"), ("Home &amp; kitchen", "guides/home-and-kitchen-gifts-under-100.html", "#13866f")]
-_gt = [f'<a class="occbtn" href="/{pth}"><span class="bar" style="background:{c_}"></span><b>{lab}</b><small>{_ideas(COUNT_OF[pth])}</small></a>' for lab, pth, c_ in GUIDE_TILES if _tile_ok(pth) and pth in COUNT_OF]
-guides_html = ('<section class="block wrap" id="guides-wrap"><div class="sechead"><h2>Gift guides</h2><p><a href="/guides/">See all guides →</a></p></div><div class="occ">' + "".join(_gt) + '</div></section>') if _gt else ""
+_gt = [f'<a class="occbtn" href="/{pth}"><span class="bar" style="background:{c_}"></span><b>{lab}</b><span class="vh">. </span><small>{_ideas(COUNT_OF[pth])}</small></a>' for lab, pth, c_ in GUIDE_TILES if _tile_ok(pth) and pth in COUNT_OF]
+guides_html = ('<section class="block wrap" id="guides-wrap"><div class="sechead"><h2>Gift guides</h2><p><a href="/guides/">See all guides →</a></p></div><div class="occ">' + " ".join(_gt) + '</div></section>') if _gt else ""
 _tl = [(pth, TITLE_OF.get(pth, pth).replace(" (UK)", "")) for pth in ("guides/jewellery-gifts-for-her.html", "guides/gifts-for-her-under-50.html", "guides/january-sales-2027.html", "guides/lego-deals.html") if _tile_ok(pth)][:5]
-trend_html = ('<div class="trend"><span>Popular guides:</span>' + "".join(f'<a href="/{pth}">{html.escape(lab)}</a>' for pth, lab in _tl) + '</div>') if _tl else ""
+trend_html = ('<div class="trend"><span>Popular guides:</span> ' + " ".join(f'<a href="/{pth}">{html.escape(lab)}</a>' for pth, lab in _tl) + '</div>') if _tl else ""
 _rets = sorted([g for g in GUIDES if g.get("group") == "retailer" and is_indexable(g["path"])], key=lambda g: g["retailer"].lower())
 retailers_html = ('<nav id="retailers" aria-label="Gifts by shop"><strong>Gifts by shop</strong><ul class="shopgrid">' + "".join(f'<li><a href="/{g["path"]}">{html.escape(g["retailer"])}</a></li>' for g in _rets) + '</ul></nav>') if _rets else ""
 _ip = os.path.join(ROOT, "index.html"); _src = open(_ip, encoding="utf-8").read()

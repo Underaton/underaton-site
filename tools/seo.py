@@ -82,12 +82,19 @@ def split_public(dj):
         ex = {k: v for k, v in x.items() if k not in PUBLIC_FIELDS}
         if ex and x.get("id") and any(extras.get(x["id"], {}).get(k) != v for k, v in ex.items()):
             extras.setdefault(x["id"], {}).update(ex); changed = True
+    # photos only from approved partners' feeds: a non-partner shop's image URL is never published or hotlinked
+    _pn = {r.get("name") for r in settings.get("retailers", []) if r.get("approved") and r.get("template")}
+    for x in dj.get("deals", []):
+        if x.get("image") and x.get("retailer") not in _pn:
+            if x.get("id"): extras.setdefault(x["id"], {})["image_not_partner"] = x["image"]; changed = True
+            x.pop("image")
     if changed: private_save("deal-extras.json", extras)
     return {"updated": dj.get("updated", ""), "deals": [{k: x[k] for k in PUBLIC_FIELDS if k in x} for x in dj.get("deals", [])]}
 _dp = os.path.join(ROOT, "deals.json")
-_raw = json.load(open(_dp, encoding="utf-8"))
+_raw_txt = open(_dp, encoding="utf-8").read(); _raw = json.loads(_raw_txt)
 d = split_public(_raw)
-if d != _raw: open(_dp, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+_d_txt = json.dumps(d, ensure_ascii=False, indent=1) + "\n"
+if _d_txt != _raw_txt and d != json.loads(_raw_txt): open(_dp, "w", encoding="utf-8").write(_d_txt)
 
 now = datetime.datetime.now(datetime.timezone.utc)
 updated = d.get("updated", "") or now.isoformat()
@@ -208,9 +215,12 @@ def kind(x):
     if x.get("category") == "fashion" and JEWEL_RE.search(x["title"]): return "jewellery"
     if "LEGO" in x["title"]: return "lego"
     return x.get("category") or "other"
-def curated_key(x): return (stale(x), not (partner(x["retailer"]) and x.get("image")), brand_rank(x), float(x["price"]), x["title"])
-def curated_mix(items):
-    """Brand-first order, mixed across kinds of gift so the first row isn't six of one thing."""
+def photo(x):
+    """A real product photo: only from an approved partner's feed (never copied or hotlinked from other shops)."""
+    im = x.get("image") or ""
+    return im if (im.startswith("https://") and partner(x["retailer"])) else ""
+def curated_key(x): return (not photo(x), stale(x), brand_rank(x), float(x["price"]), x["title"])
+def _mix(items):
     groups = {}
     for x in sorted(items, key=curated_key): groups.setdefault(kind(x), []).append(x)
     order = sorted(groups, key=lambda k: curated_key(groups[k][0]))
@@ -219,6 +229,9 @@ def curated_mix(items):
         for k in order:
             if groups[k]: out.append(groups[k].pop(0))
     return out
+def curated_mix(items):
+    """Gifts with a real feed photo first (so the first rows are photo-led), then the rest; each part brand-first and mixed across kinds."""
+    return _mix([x for x in items if photo(x)]) + _mix([x for x in items if not photo(x)])
 deals = curated_mix(deals)
 top = deals[:24]
 tiers = {t: len([x for x in deals if lo < float(x["price"]) <= t]) for lo, t in ((0, 20), (20, 50), (50, 100))}
@@ -268,23 +281,38 @@ def check_line(x):
     return f"At {r} · checked {dd}" if dd else f"At {r}"
 def price_html(x):
     if stale(x): return ""
-    return f'<div class="price"><span class="now">{money(x["price"])}</span>' + (f'<span class="pill">{pct(x)}% off</span>' if pct(x) else "") + '</div>'
+    return f'<div class="price"><span class="now">{money(x["price"])}</span>' + (f'<span class="vh">, </span><span class="pill">{pct(x)}% off</span>' if pct(x) else "") + '</div>'
+# No partner photo: an intentional tinted square, shop name set small, product type in the serif (no invented image)
+PH_TYPE = [(r"\bgift set\b|\bset\b|\bbox\b|cracker", "Gift set"), (r"kettle|toaster|blender|coffee|fryer", "For the kitchen"),
+           (r"watch\b", "Watch"), (r"necklace|pendant|bracelet|earring|ring\b|bangle", "Jewellery"), (r"parfum|toilette|fragrance|perfume", "Fragrance")]
+CAT_TXT = {"beauty": "Beauty", "home": "For the home", "kitchen": "For the kitchen", "tech": "Tech", "toys": "Toys & games", "fashion": "Fashion"}
+def ph_type(x):
+    for rx, lab in PH_TYPE:
+        if re.search(rx, x["title"], re.I): return lab
+    return CAT_TXT.get(x.get("category") or "", "Gift idea")
+VH_SEP = '<span class="vh">. </span>'  # visually hidden separator: text extraction reads "Shop. Type. See the photo at Shop"
+def ph_html(x, attrs):
+    """The whole square links to the product like the card's button (duplicate link: out of the tab order and hidden from screen readers)."""
+    r = html.escape(x["retailer"])
+    return (f'<a class="art ph" {attrs} target="_blank" rel="sponsored nofollow noopener noreferrer" tabindex="-1" aria-hidden="true">'
+            f'<span class="phin"><span class="phshop">{r}</span>{VH_SEP}<span class="phtype">{html.escape(ph_type(x))}</span>{VH_SEP}</span>'
+            f'<span class="phsee">See the photo at {r}</span></a>')
 def card_html(x, ref="home"):
     link = aff(x); star = "*" if "awin1.com" in link else ""; st = stale(x)
-    img = x.get("image") or ""
-    art = (f'<div class="art photo"><img src="{html.escape(img)}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>' if img.startswith("https://")
-           else f'<div class="art ph" aria-hidden="true"><span>{html.escape(x["retailer"])}</span></div>')  # no feed photo: same tinted square, shop name only
+    img = photo(x)
+    art = (f'<div class="art photo"><img src="{html.escape(img)}" alt="{html.escape(x["title"])}" loading="lazy" decoding="async"></div>' if img
+           else ph_html(x, cta_attrs(link, ref, x["retailer"])))
     return (f'<article class="deal ssr">{art}<div class="dbody"><h3>{html.escape(x["title"])}</h3>{why_html(x)}'
             + price_html(x) + f'<p class="ckl">{check_line(x)}</p>'
             + f'<div><a class="cta" {cta_attrs(link, ref, x["retailer"])} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{star}</a>'
-            + (f'<a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
+            + (f'<span class="vh">. </span><a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
             + '</div></div></article>')
 
 # ---- homepage content date: changes only when the listed gifts or their prices change ----
 HOME_DATE = content_date("index.html", item_sig(deals))
 
 # ---- standout gift: a partner gift with a real feed photo, best-known brand first; price only if not stale ----
-_sp = [x for x in deals if partner(x["retailer"]) and (x.get("image") or "").startswith("https://")]
+_sp = [x for x in deals if photo(x)]
 _sp.sort(key=curated_key)
 spot_html = ""
 if _sp:
@@ -295,7 +323,7 @@ if _sp:
                  + f'<div class="body"><h3>{html.escape(x["title"])}</h3>{why_html(x)}'
                  + price_html(x) + f'<p class="ckl">{check_line(x)}</p>'
                  + f'<a class="cta" {cta_attrs(link, "home-spot", x["retailer"])} target="_blank" rel="sponsored noopener noreferrer">{html.escape(see_price(x)) if st else "See it at " + html.escape(x["retailer"])}{"*" if "awin1.com" in link else ""}</a>'
-                 + (f'<a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
+                 + (f'<span class="vh">. </span><a class="share" href="/{PAGES[x["id"]]}">{more_label(x)}</a>' if x.get("id") in PAGES else "")
                  + '</div></div></div></section>')
 
 # ---- static gift grid (JS replaces it on load); the standout gift is shown on its own, not twice ----
@@ -305,9 +333,9 @@ top = [x for x in deals if not (_spot_id and x.get("id") == _spot_id)][:24]
 # spans the whole grid row; the page JS keeps it in the same place when it re-draws the grid.
 STORY_HTML = ('<aside class="story" id="story" aria-labelledby="story-h"><div class="storyin"><h2 id="story-h">Beautiful things, perfectly timed</h2>'
               '<p class="lead">The watch she’s had her eye on. The perfume you’ve been meaning to try. We bring the brands you love together at their most tempting moment.</p>'
-              '<ul class="three"><li><b>The best UK shops</b><span>BOSS, Swarovski, Lucy &amp; Yak and more, in one place.</span></li>'
-              '<li><b>Checked on the shop’s own site</b><span>Real prices, never an inflated RRP.</span></li>'
-              '<li><b>Found in seconds</b><span>For her, him, kids, the home or you.</span></li></ul></div></aside>')
+              '<ul class="three"><li><b>The best UK shops</b><span class="vh">. </span><span>BOSS, Swarovski, Lucy &amp; Yak and more, in one place.</span></li>'
+              '<li><b>Checked on the shop’s own site</b><span class="vh">. </span><span>Real prices, never an inflated RRP.</span></li>'
+              '<li><b>Found in seconds</b><span class="vh">. </span><span>For her, him, kids, the home or you.</span></li></ul></div></aside>')
 _cards = [card_html(x) for x in top]
 grid = "".join(_cards[:2]) + (STORY_HTML if _cards else "") + "".join(_cards[2:])
 gridhead = (f'<div class="sechead"><h2>Gift ideas</h2><p>{_ideas(len(deals))} under £100. Each one shows the date we last checked its price.</p></div>' if top else "")
@@ -354,7 +382,7 @@ ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "name": "Under a Ton – Beautiful gifts, made simple", "url": "https://underaton.co.uk/", "dateModified": HOME_DATE.isoformat(), "isPartOf": {"@id": "https://underaton.co.uk/#site"}},
     {"@type": "ItemList", "name": "Gift ideas under £100", "numberOfItems": len(deals), "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **_brand(x), **({} if stale(x) else {"offers": _offer(x)}),
-                                                          **({"image": x["image"]} if (x.get("image") or "").startswith("https://") else {})}} for i, x in enumerate(deals)]},
+                                                          **({"image": photo(x)} if photo(x) else {})}} for i, x in enumerate(deals)]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]}
 STALE_IDS = {x.get("id") for x in d.get("deals", []) if stale(x)}
 ld_html = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
