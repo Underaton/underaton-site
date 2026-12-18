@@ -1126,10 +1126,22 @@ if len(_jitems) >= 6:
     if _jhim: _jb += f'<h2>Watches and jewellery for him</h2><ul class="bkl">{"".join(grid_li(x) for x in _jhim)}</ul>'
     _jb += ('<h2>How we choose</h2><p>Pieces people will actually wear: names they know and everyday pieces rather than novelty. '
             'We check each price on the shop\'s own product page, show a was-price only when the shop shows one, and take a piece down when the saving ends.</p>')
-    _jfaq = std_faqs("Jewellery and watch gifts", _jitems)
+    def _jnm(x): return _short(x["title"]) + (f' ({money(x["price"])}' + (f', was {money(x["was"])}' if pct(x) else "") + ')' if priced(x) else "")
+    _jtop = _jitems[:3]
+    _jshops = sorted({x["retailer"] for x in _jitems}, key=str.lower)
+    _jpi = [x for x in _jitems if priced(x)]
+    _janswer_j = (f"Our top jewellery and watch gifts under £100 are {_and(_jnm(x) for x in _jtop)}, {'all at' if len(_jshops) == 1 else 'at'} {_and(_jshops)}. "
+                  "If you don't know their size, choose earrings or an adjustable bracelet; rings and rigid bangles need a size. "
+                  + (f"Each price shown was checked on the shop's own website {_chk_range(_jpi)}." if _jpi else "See today's price on the shop's own website."))
+    _jstd = std_faqs("Jewellery and watch gifts", _jitems)
+    _jfaq = [_jstd[0],
+             ("What's the safest jewellery gift if I don't know their size?",
+              "Stud or hoop earrings and adjustable bracelets avoid sizing. Rings and rigid bangles need a size, so check the size details on the shop's product page, or ask for a gift receipt so it can be exchanged."),
+             _jstd[1], _jstd[3]]
     editorial("jewellery-gifts-for-her", "Jewellery and watch gifts: BOSS, Michael Kors, Swarovski and more under £100",
-              "Jewellery and watch gifts under £100 in the UK, from BOSS, Michael Kors, Swarovski and more, each with the date we last checked its price on the shop's own website.",
-              _jb, _jfaq, "BOSS, Michael Kors, Swarovski and more", items=_jitems, h1="Jewellery and watch gifts (UK): BOSS, Michael Kors, Swarovski and more", tt="Jewellery and watch gifts (UK)", phrase="Jewellery and watch gifts", noun="gift ideas")
+              "Jewellery and watch gifts under £100 from BOSS, Michael Kors and Swarovski, each with its price check date, and what to buy if you don't know their size.",
+              _jb, _jfaq, "BOSS, Michael Kors, Swarovski and more", items=_jitems, h1="Jewellery and watch gifts (UK): BOSS, Michael Kors, Swarovski and more", tt="Jewellery and watch gifts (UK)", phrase="Jewellery and watch gifts", noun="gift ideas",
+              answer=_janswer_j)
     os.makedirs(os.path.join(ROOT, "jewellery"), exist_ok=True)
     open(os.path.join(ROOT, "jewellery", "index.html"), "w").write('<!doctype html><meta charset="utf-8"><title>Jewellery and watch gifts – Under a Ton</title><link rel="canonical" href="https://underaton.co.uk/guides/jewellery-gifts-for-her.html"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=/guides/jewellery-gifts-for-her.html?utm_source=tiktok&amp;utm_medium=organic&amp;utm_campaign=jewellery"><a href="/guides/jewellery-gifts-for-her.html">Jewellery and watch gifts</a>')
 
