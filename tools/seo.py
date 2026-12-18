@@ -380,10 +380,10 @@ def _offer(x):
     return {"@type": "Offer", "price": "%.2f" % float(x["price"]), "priceCurrency": "GBP", "url": x["url"], "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": x["retailer"]}}
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": "https://underaton.co.uk/#org", "name": "Under a Ton", "url": "https://underaton.co.uk/", "logo": "https://underaton.co.uk/img/logo.png",
-     "email": "hello@underaton.co.uk", "description": "Hand-picked gifts from UK shops, brought together in one place. " + CHECK_CLAIM,
+     "email": "hello@underaton.co.uk", "description": "Under a Ton is a UK gift guide: hand-picked gifts for her, for him, for kids and for the home, from UK shops such as Goldsmiths, Lucy & Yak, TG Jones and John Lewis, sorted by budget and occasion. " + CHECK_CLAIM,
      "areaServed": "GB", "sameAs": [u for n, u in social_links() if n in ("TikTok", "YouTube", "Pinterest")]},
     {"@type": "WebSite", "@id": "https://underaton.co.uk/#site", "name": "Under a Ton", "url": "https://underaton.co.uk/", "inLanguage": "en-GB",
-     "description": "Beautiful gifts from the UK's best shops, made simple.", "publisher": {"@id": "https://underaton.co.uk/#org"}},
+     "description": "UK gift guides and hand-picked gift ideas by budget, recipient and occasion.", "publisher": {"@id": "https://underaton.co.uk/#org"}},
     {"@type": "WebPage", "name": "Under a Ton – Beautiful gifts, made simple", "url": "https://underaton.co.uk/", "dateModified": HOME_DATE.isoformat(), "isPartOf": {"@id": "https://underaton.co.uk/#site"}},
     {"@type": "ItemList", "name": "Gift ideas under £100", "numberOfItems": len(deals), "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": x["title"], **_brand(x), **({} if stale(x) else {"offers": _offer(x)}),
