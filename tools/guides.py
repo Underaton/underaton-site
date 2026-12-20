@@ -121,7 +121,7 @@ def stale(x):
     if x.get("src") == "feed":
         try: return (BUILD_DATE - datetime.date.fromisoformat(x["feed_date"])).days > FEED_STALE_DAYS
         except Exception: return True
-    if x.get("retailer") not in NOCHECK_PARTNERS: return False
+    if x.get("retailer") not in NOCHECK_PARTNERS and not x.get("sv"): return False  # 20 Dec 2026: Sovrn-linked deals ("sv") follow the same 3-day rule
     c = ldate(x.get("checked"))
     return True if c is None else (BUILD_DATE - c).days > STALE_DAYS
 def priced(x): return not stale(x)

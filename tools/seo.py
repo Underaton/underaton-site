@@ -113,7 +113,7 @@ def ldate(s):
     try: return _pt(s).astimezone(LONDON).date()
     except Exception: return None
 def stale(x):
-    if x.get("retailer") not in NOCHECK_PARTNERS: return False
+    if x.get("retailer") not in NOCHECK_PARTNERS and not x.get("sv"): return False  # 20 Dec 2026: Sovrn-linked deals ("sv") follow the same 3-day rule
     c = ldate(x.get("checked"))
     return True if c is None else (BUILD_DATE - c).days > STALE_DAYS
 def see_price(x): return f"See today's price at {x['retailer']}"
@@ -234,7 +234,7 @@ def curated_mix(items):
     """Gifts with a real feed photo first (so the first rows are photo-led), then the rest; each part brand-first and mixed across kinds."""
     out = _mix([x for x in items if photo(x)]) + _mix([x for x in items if not photo(x)])
     # Sovrn-linked gifts (deal field "sv") go in the first row, third place, so they are seen
-    sv = [x for x in out if (x.get("sv") or "").startswith("https://sovrn.co/") and not stale(x)]
+    sv = [x for x in out if (x.get("sv") or "").startswith("https://sovrn.co/")]  # pinned even when stale (shows "See today's price")
     rest = [x for x in out if x not in sv]
     return rest[:2] + sv + rest[2:]
 deals = curated_mix(deals)
