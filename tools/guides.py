@@ -693,7 +693,8 @@ for r in retailers:
         "desc": f"{r} gift ideas under £100, hand-picked. Every gift shows the date we last checked its price on {_poss(r)} own website.",
         "intro": [f"Our picks from {r}, all under £100. Each one shows the date we last checked its price on {_poss(r)} own website, and a was-price only appears when {r} shows one for that exact item.",
                   "You buy directly from the shop, so its own delivery, returns and Christmas returns policies apply."],
-        "tips": [f"Check {_poss(r)} delivery options before Christmas: see our Christmas last order dates page.", "Prices can change during the day, so check the price at checkout."],
+        "tips": [(f"Check {_poss(r)} delivery options before Christmas: see our Christmas last order dates page." if BUILD_DATE < datetime.date(2026, 12, 24)
+                  else f"Christmas delivery cut-offs have passed for most shops: check {_poss(r)} own website for delivery dates before you order."), "Prices can change during the day, so check the price at checkout."],
         "filter": (lambda rr: (lambda x: x["retailer"] == rr))(r),
         "limit": 30, "retailer": r, "phrase": f"{r} gift ideas under £100", "h1": f"{r} gift ideas under £100",
     })
@@ -1196,7 +1197,7 @@ if _lb_items:
             + '<h2>Buying tips</h2><ul class="tips">'
               '<li>Check the delivery cost and dates on the shop\'s own website before you order: we show delivery only where the shop\'s product feed gives it.</li>'
               '<li>These are normal prices, not sale prices, so there is no saving to compare.</li>'
-              + ('<li>Ordering for Christmas? See our <a href="/guides/christmas-last-order-dates-2026.html">Christmas last order dates</a>.</li>' if BUILD_DATE <= datetime.date(2026, 12, 24) else "")
+              + ('<li>Ordering for Christmas? See our <a href="/guides/christmas-last-order-dates-2026.html">Christmas last order dates</a>.</li>' if BUILD_DATE < datetime.date(2026, 12, 24) else "")
             + '</ul>')
     _dl = {}
     for x in _lb_items:
@@ -1331,13 +1332,24 @@ def _passed(iso):
     except Exception: return False
 _cs = XD.get("carrierSource"); _rs = XD.get("retailerSource")
 crow = "".join(f'<tr><td>{html.escape(c["service"])}</td><td>{fdate(c["date"])}' + (' <small>(passed)</small>' if _passed(c["date"]) else "") + '</td></tr>' for c in XD.get("carriers", []))
-def _cell(v): return html.escape(v) if v else '<span style="color:#5d6270">No option listed</span>'
+def _seg_passed(seg):
+    ds = re.findall(r"\b(\d{1,2}) December\b", seg)
+    return bool(ds) and all(datetime.date(2026, 12, int(d)) < BUILD_DATE for d in ds)
+def _cell(v):
+    if not v: return '<span style="color:#5d6270">No option listed</span>'
+    return "; ".join(html.escape(g.strip()) + (' <small>(passed)</small>' if _seg_passed(g) else "") for g in v.split(";"))
 rrow = "".join(f'<tr><td>{html.escape(r["name"])}</td><td>{_cell(r.get("standard"))}</td><td>{_cell(r.get("nextDay"))}</td><td>{_cell(r.get("clickCollect"))}</td>'
                f'<td><a href="{html.escape((r.get("source") or _rs or {}).get("url", ""))}" target="_blank" rel="noopener">Source</a></td></tr>' for r in XD.get("retailers", []))
 _cmap = {c["service"]: c["date"] for c in XD.get("carriers", [])}
 def _rm(word): return next((fdate(v) for k, v in _cmap.items() if word in k), "")
 _n_ret = len(XD.get("retailers", []))
-if _XMAS_OVER:
+_RM_ALL_PASSED = bool(XD.get("carriers")) and all(_passed(c["date"]) for c in XD.get("carriers", []))
+_XMAS_LATE = _RM_ALL_PASSED and not _XMAS_OVER
+if _XMAS_LATE:
+    xm_answer = ("All of Royal Mail's Christmas 2026 last posting dates have passed, and so have most shop delivery cut-offs: the tables below mark each passed date. "
+                 "A few shops listed click and collect or same-day options up to Thursday 24 December, but those were the dates they published in mid-December, not a promise that anything will arrive in time. "
+                 "Check the shop's own website before you rely on it; a gift card or e-gift card sent by email is the safe choice now.")
+elif _XMAS_OVER:
     xm_answer = ("The Christmas 2026 delivery deadlines have passed. If you still need a gift, many shops sell gift cards and e-gift cards that can be sent by email straight away.")
 else:
     xm_answer = (f"Royal Mail's last posting dates for Christmas 2026 (UK inland) are {_rm('2nd Class')} for 2nd Class, {_rm('Tracked 48')} for Tracked 48, "
@@ -1350,9 +1362,11 @@ xm_body = (f'<div class="answer"><strong>Quick answer</strong><span class="vh">.
   + (('<h2>Shop last order dates for Christmas 2026</h2><div class="tw"><table class="dates"><tr><th>Shop</th><th>Standard delivery</th><th>Next day</th><th>Click &amp; collect</th><th></th></tr>' + rrow + '</table></div>'
       + (f'<p class="meta">Source: {_src(_rs)}. These are the shops\' own cut-offs, not guarantees; check the shop\'s delivery page before you order. '
          'Shops not listed here, including our partner shops, publish their dates on their own websites.</p>' if _rs else "")) if rrow else "")
-  + ('<h2>Tips to beat the Christmas cut-off</h2><ul class="tips"><li>Large items usually have the earliest cut-off.</li><li>Click &amp; collect often runs later than home delivery.</li><li>If you miss the date, a gift card or e-gift card can be sent by email.</li></ul>' if not _XMAS_OVER else ""))
-xm_faq = [("What is the last day to post for Christmas 2026?", "Royal Mail's last posting dates for UK inland mail are " + "; ".join(f'{c["service"]}: {fdate(c["date"])}' for c in XD.get("carriers", [])) + "."),
-          ("Is click and collect later than home delivery?", "Often, yes: several of the shops above offer click and collect until 23 or 24 December. Check the shop's own delivery page for times."),
+  + ('<h2>If you have missed the cut-off</h2><ul class="tips"><li>A gift card or e-gift card can be sent by email straight away.</li><li>Some shops listed click &amp; collect until 24 December: check the shop\'s own website for what is still available before you set off.</li></ul>' if _XMAS_LATE
+     else '<h2>Tips to beat the Christmas cut-off</h2><ul class="tips"><li>Large items usually have the earliest cut-off.</li><li>Click &amp; collect often runs later than home delivery.</li><li>If you miss the date, a gift card or e-gift card can be sent by email.</li></ul>' if not _XMAS_OVER else ""))
+xm_faq = [("What is the last day to post for Christmas 2026?", "Royal Mail's last posting dates for UK inland mail are " + "; ".join(f'{c["service"]}: {fdate(c["date"])}' for c in XD.get("carriers", [])) + "." + (" All of these dates have now passed." if _RM_ALL_PASSED else "")),
+          ("Is click and collect later than home delivery?", ("It often was: several of the shops above listed click and collect until 23 or 24 December. Check the shop's own website for what is still available." if _RM_ALL_PASSED
+                                                              else "Often, yes: several of the shops above offer click and collect until 23 or 24 December. Check the shop's own delivery page for times.")),
           ("What if I miss the last order date?", "Many shops sell gift cards or e-gift cards that can be sent by email straight away, and some offer same-day delivery or collection in selected areas.")]
 editorial("christmas-last-order-dates-2026", "Christmas last order dates 2026 (UK): shops and Royal Mail",
           "Christmas 2026 last posting dates from Royal Mail and last order dates for Argos, Boots, Currys, John Lewis, M&S, Next and Very, each with its source.",
