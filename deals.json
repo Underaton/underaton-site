@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:25:00Z",
+ "updated": "2026-12-26T06:25:00Z",
  "deals": [
   {
    "id": "tgjones-lego-speed-champions-ferrari-sf-24-f1-race-car-77242",
@@ -211,24 +211,6 @@
    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020179%2F5702017901213.jpg&feedId=96702&k=c10a009014b2a58b5d4cc38e29453132e37d5376"
   },
   {
-   "id": "sephora-laneige-hydration-heroes-set",
-   "title": "Laneige Hydration Heroes Day & Night Routine Set",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/laneige-hydration-heroes-day-night-hydrating-routine-set",
-   "price": 22.1,
-   "was": 34,
-   "checked": "2026-12-24T06:25:00Z",
-   "added": "2026-12-08T06:31:36Z",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
-  },
-  {
    "id": "tgjones-lego-speed-champions-disney-cars-lightning-mcqueen-77255",
    "title": "LEGO Speed Champions Disney Cars Lightning McQueen 77255",
    "retailer": "TGJones",
@@ -303,43 +285,6 @@
     "birthday"
    ],
    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awhs.dmmserver.com%2Fmedia%2F640%2F57020178%2F5702017814643.jpg&feedId=96702&k=e03d65b81e981b36179ea6cd2071b2440f4432d8"
-  },
-  {
-   "id": "sephora-benefit-porefessional-pour-set",
-   "title": "Benefit The Porefessional Pour Priming & Setting Christmas Set",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/benefit-cosmetics-the-porefessional-pour-priming-setting-christmas-beauty-set",
-   "price": 13.4,
-   "was": 20.0,
-   "checked": "2026-12-24T06:25:00Z",
-   "added": "2026-12-11T06:28:00Z",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "secret-santa",
-    "birthday"
-   ]
-  },
-  {
-   "id": "sephora-bobbi-brown-surprise-for-eyes-cracker",
-   "title": "Bobbi Brown Surprise for Eyes Holiday Cracker Gift Set",
-   "retailer": "Sephora",
-   "url": "https://www.sephora.co.uk/p/bobbi-brown-holiday-cracker",
-   "price": 31.5,
-   "was": 45.0,
-   "checked": "2026-12-24T06:25:00Z",
-   "added": "2026-12-11T06:28:00Z",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday"
-   ]
   },
   {
    "id": "goldsmiths-guess-g-lace-34mm-ladies-watch-gold",
@@ -990,26 +935,6 @@
     "treat-yourself"
    ],
    "image": "https://cdn.shopify.com/s/files/1/1979/9235/files/MICAH_DRESS_DITSY_FLORAL_CHECKERBOARD_2.jpg?v=1785533724"
-  },
-  {
-   "id": "johnlewis-jimmy-choo-flash-edp-60ml",
-   "title": "Jimmy Choo Flash Eau de Parfum 60ml",
-   "retailer": "John Lewis",
-   "url": "https://www.johnlewis.com/jimmy-choo-flash-eau-de-parfum/p112767421",
-   "price": 28.5,
-   "was": 57,
-   "checked": "2026-12-21T06:25:54Z",
-   "added": "2026-12-18T19:43:00Z",
-   "category": "beauty",
-   "for": [
-    "her"
-   ],
-   "occasions": [
-    "christmas",
-    "birthday",
-    "valentines"
-   ],
-   "sv": "https://sovrn.co/1cinqaq"
   }
  ]
 }

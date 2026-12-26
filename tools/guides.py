@@ -391,7 +391,7 @@ def std_faqs(phrase, items, retailer=None):
     ph = lc_phrase(phrase); out = []
     if items:
         x = items[0]
-        a = f'Our top pick is {x["title"]} at {x["retailer"]}' + ((f', {money(x["price"])}' + (f' (the shop shows a was-price of {money(x["was"])} on its own website)' if pct(x) else "") + f', checked {dshort(x["checked"])}') if priced(x) else "") + ". "
+        a = f'Our top pick is {x["title"]} at {x["retailer"]}' + ((f', {money(x["price"])}' + (f' (the shop shows a was-price of {money(x["was"])} on its own website)' if pct(x) else "") + (f', price from the shop on {dshort(x["feed_date"])}' if x.get("src") == "feed" else f', checked {dshort(x.get("checked"))}')) if priced(x) else "") + ". "
         a += f"We list {_ideas(len(items))} on this page. {CHECK_CLAIM}"
         out.append((f"What are the best {ph} in the UK?", a))
     out.append(((f"Where do the {retailer} was-prices come from?" if retailer else "Where do the was-prices come from?"),
@@ -1146,6 +1146,8 @@ if len(_beauty) >= 3:
               _bb, _bfaq, _ideas(len(_bitems_b)), items=_bitems_b, h1="Beauty gift sets on sale (UK): skincare, make-up and fragrance", tt="Beauty gift sets on sale (UK)", phrase="Beauty gift sets on sale", noun="gift sets")
     os.makedirs(os.path.join(ROOT, "beauty"), exist_ok=True)
     open(os.path.join(ROOT, "beauty", "index.html"), "w").write('<!doctype html><meta charset="utf-8"><title>Beauty gift sets – Under a Ton</title><link rel="canonical" href="https://underaton.co.uk/guides/beauty-gift-sets.html"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=/guides/beauty-gift-sets.html?utm_source=tiktok&amp;utm_medium=organic&amp;utm_campaign=beauty"><a href="/guides/beauty-gift-sets.html">Beauty gift sets</a>')
+elif os.path.exists(os.path.join(ROOT, "guides", "beauty-gift-sets.html")):  # 26 Dec 2026: too few beauty deals: never leave an old page with removed deals on it
+    redirect_stub("guides/beauty-gift-sets.html", *(("guides/beauty-and-fragrance-gifts-under-50.html", "Beauty and fragrance gifts under £50") if _b50_items else ()))
 
 # ---- Jewellery and watch gifts guide (URL kept: /guides/jewellery-gifts-for-her.html): jewellery and watches only ----
 if len(_jitems) >= 6:
