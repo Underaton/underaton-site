@@ -1652,6 +1652,42 @@ def _track(fp, ref):
     h2 = re.sub(r"<script>\(function\(\)\{.*?uat_src.*?</script>", "", h2, flags=re.S)
     h2 = h2.replace("</body>", _SRC_JS + "</body>", 1)
     if h2 != h: open(fp, "w", encoding="utf-8").write(h2)
+# ---- Approved voucher codes (tools/data/promos.json): shown only between start and end (UK date), only on pages that list that shop ----
+import datetime as _dt, urllib.parse as _up
+try:
+    _PROMOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "promos.json"), encoding="utf-8")).get("promos", [])
+except Exception:
+    _PROMOS = []
+_today = _dt.datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+def _promo_box(pr, ref):
+    aw = ("https://www.awin1.com/cread.php?awinmid=" + pr["awinmid"] + "&amp;awinaffid=" + str(settings.get("awinPublisherId", ""))
+          + "&amp;ued=" + _up.quote(pr["url"], safe="") + "&amp;clickref=nj." + ref)
+    e = html.escape
+    return ('<div class="promo" data-promo="' + e(pr["id"]) + '" style="border:1px solid var(--accent,#1B4332);border-radius:10px;padding:12px 14px;margin:12px 0;background:#fff">'
+            + '<p style="margin:0 0 4px"><strong>' + e(pr["headline"]) + '</strong></p>'
+            + '<p style="margin:0 0 4px">' + e(pr["detail"]) + '</p>'
+            + '<p style="margin:0 0 8px;font-size:.9em;opacity:.8">' + e(pr["source"]) + '</p>'
+            + '<a class="qbtn" href="/go/out/' + e(pr["shop_slug"]) + '/" data-aw="' + aw + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' + e(pr["button"]) + '*</a></div>')
+def _apply_promos(fp, ref):
+    h = open(fp, encoding="utf-8").read()
+    h2 = re.sub(r'<div class="promo" data-promo="[^"]*".*?</a></div>', "", h, flags=re.S)
+    ref = re.sub(r"[^a-z0-9_-]", "-", ref.lower())[:40]
+    for pr in _PROMOS:
+        if not (pr["start"] <= _today <= pr["end"]): continue
+        shop_h = html.escape(pr["shop"])
+        if ("at " + shop_h + "*") not in h2 and ("at " + pr["shop"] + "*") not in h2: continue
+        m = re.search(r'<p class="adline">.*?</p>', h2, flags=re.S)
+        if not m: continue
+        h2 = h2[:m.end()] + _promo_box(pr, ref + "-promo") + h2[m.end():]
+    if h2 != h: open(fp, "w", encoding="utf-8").write(h2)
+_promoed = 0
+for d in ("", "guides", "deals"):
+    dd = os.path.join(ROOT, d) if d else ROOT
+    for f in os.listdir(dd):
+        if f.endswith(".html"):
+            _apply_promos(os.path.join(dd, f), (d[:1] + "-" + f[:-5]) if d else ("home" if f == "index.html" else f[:-5])); _promoed += 1
+print("promo check on", _promoed, "pages")
+
 _tracked = 0
 for d in ("guides", "deals", "p"):
     dd = os.path.join(ROOT, d)
